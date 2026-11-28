@@ -938,6 +938,30 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64-052-OG",
+      "name": "Tarmac Works 1:64 Datsun 510 OG",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-datsun-510-og?variant=46144554893568",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-060-WB",
+      "name": "Tarmac Works 1:64 Toyota Sprinter Trueno AE86 Widebody TRD JONSIBAL in White with Trading Cards",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-trd-jonsibal-in-white-with-trading-cards?variant=45811791102208",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -3787,6 +3811,46 @@
       "variant": "Default Title",
       "vendor": "Tarmac Works",
       "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-nissan-s-cargo-presentation-with-tarmac-cards-combo-set-global64?variant=46968154816769"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R32TS-STGR",
+      "variant_id": 46693402706176,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R32) TOP SECRET in Stealth Gray",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r32-top-secret-in-stealth-gray?variant=46693402706176"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-MR2SW20-RED",
+      "variant_id": 46574546092288,
+      "title": "INNO64 1:64 Toyota MR2 (SW20) in Red",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-mr2-sw20-in-red?variant=46574546092288"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64-067-TC",
+      "variant_id": 46380608389377,
+      "title": "1/64 NISMO GT-R LM (1995 Launch Ver.) - Tarmac Works HOBBY64",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-nismo-gt-r-lm-1995-launch-ver-hobby64?variant=46380608389377"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R33R-RAZO",
+      "variant_id": 46394467483904,
+      "title": "INNO64 1:64 Nissan GT-R (R33) #11 \"RAZO TRAMPIO\" N1 Super Endurance Series - Sendan Highland 1995 Winner",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r33-11-razo-trampio-n1-super-endurance-series-sendan-highland-1995-winner?variant=46394467483904"
     }
   ]
 }
