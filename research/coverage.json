@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T01:30:02.085205+07:00",
+  "time": "2026-11-29T03:34:46.570595+07:00",
   "pilot_only": false,
   "version": "6.3",
   "catalog_master_commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
@@ -10,15 +10,14 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2717,
+  "elapsed_research_seconds": 2686,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
     [
-      "Auto World",
-      "page collected",
-      1,
-      106
+      "Tarmac Works",
+      "repeated page; checking variants for changes",
+      1
     ],
     [
       "Tarmac Works",
@@ -159,6 +158,17 @@
       159
     ],
     [
+      "Auto World",
+      "repeated page; checking variants for changes",
+      1
+    ],
+    [
+      "Auto World",
+      "page collected",
+      1,
+      106
+    ],
+    [
       "MINI GT",
       "blocked",
       "robots disallows"
@@ -226,23 +236,7 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       44
@@ -250,58 +244,15 @@
     [
       "wholesale",
       "new listing leads",
-      34,
+      42,
       0,
       "product links",
-      40
+      10
     ],
     [
       "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
+      "no parseable product links",
       43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      35
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      47
     ],
     [
       "hobbysearch",
@@ -311,49 +262,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1989guide.html",
+      "https://southtexasdiecast.com/hwguide/1996guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
+      "https://southtexasdiecast.com/hwguide/1997guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1990guide.html",
+      "https://southtexasdiecast.com/hwguide/1998guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1991guide.html",
+      "https://southtexasdiecast.com/hwguide/1999guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1992guide.html",
+      "https://southtexasdiecast.com/hwguide/2000_2009_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1993guide.html",
+      "https://southtexasdiecast.com/hwguide/2000guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1994guide.html",
+      "https://southtexasdiecast.com/hwguide/2001guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1995guide.html",
+      "https://southtexasdiecast.com/hwguide/2002guide.html",
       0
     ],
     [
@@ -369,15 +320,35 @@
       1852
     ],
     [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
       "V4.1",
       "new page inspections",
-      0,
+      4,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      29681,
+      30068,
       "exact scale/SKU matches",
       222
     ],
@@ -386,21 +357,21 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      1774
+      1787
     ],
     [
       "V4.5",
       "independent storefront searches",
-      331,
+      324,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      331
+      324
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      77,
+      78,
       "excluded or duplicate",
       145
     ],
@@ -446,7 +417,7 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46176165306",
+  "run_id": "46187117790",
   "run_attempt": "1",
   "commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
   "published": 0,

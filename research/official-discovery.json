@@ -16765,5 +16765,40 @@
       }
     ],
     "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|T64-043-10TH": {
+    "checked": "2026-11-29T03:34:46.570595+07:00",
+    "hits": [
+      {
+        "available": true,
+        "body": "<p>1/64 scale die-cast<br></p>\n<p>Limited production run and will never be produced again<br></p>\n<p>Detailed rims &amp; rubber wheels<br></p>\n<p>Detailed front and rear lights<br></p>\n<p>Display base and acrylic cover with a paper sleeve box</p>\n<p>Fully licensed product</p>",
+        "compare_at_price_max": "0.00",
+        "compare_at_price_min": "0.00",
+        "handle": "tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-tarmac-works-10th-anniversary-hobby64",
+        "id": 8975139930369,
+        "image": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-10TH_M02_ef006921-283f-4b85-a90b-6bc9fd8aad5b.jpg?v=1764833784",
+        "price": "21.90",
+        "price_max": "21.90",
+        "price_min": "21.90",
+        "tags": [
+          "1/64",
+          "HOBBY64/64+",
+          "New Release"
+        ],
+        "title": "1/64 Audi R8 LMS GT3 evo II Tarmac Works 10th Anniversary - Tarmac Works HOBBY64",
+        "type": "1/64 Diecast",
+        "url": "/products/tarmac-works-1-64-audi-r8-lms-gt3-evo-ii-tarmac-works-10th-anniversary-hobby64?_pos=1&_psq=T64-043-10TH&_psid=f7b813d44&_ss=e",
+        "variants": [],
+        "vendor": "Tarmac Works",
+        "featured_image": {
+          "alt": "1/64 Audi R8 LMS GT3 evo II Tarmac Works 10th Anniversary - Tarmac Works HOBBY64",
+          "aspect_ratio": 1.5,
+          "height": 3958,
+          "url": "https://cdn.shopify.com/s/files/1/0762/0201/files/T64-043-10TH_M02_ef006921-283f-4b85-a90b-6bc9fd8aad5b.jpg?v=1764833784",
+          "width": 5937
+        }
+      }
+    ],
+    "status": "official discovery only; exact variant verification pending"
   }
 }
