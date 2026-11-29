@@ -64,10 +64,13 @@
     "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517",
     "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517",
     "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517",
+    "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517",
     "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517"
   ],
   "https://www.tarmacworks.com/collections/1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project fingerprints": [
+    "362a0b8452eec2eb9cafde1572638961d87e34f4b77a0f2edaa9b22fea702f0e",
+    "7af460c34ccc81f85f4a8c18937648d42a60ee041ef1218c519aab00d5aa44a7",
     "362a0b8452eec2eb9cafde1572638961d87e34f4b77a0f2edaa9b22fea702f0e",
     "7af460c34ccc81f85f4a8c18937648d42a60ee041ef1218c519aab00d5aa44a7",
     "362a0b8452eec2eb9cafde1572638961d87e34f4b77a0f2edaa9b22fea702f0e",
@@ -199,6 +202,7 @@
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
+    "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d"
   ],
   "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": 1,
@@ -251,11 +255,14 @@
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
+    "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb"
   ],
   "https://www.autoworldstore.com/collections/auto-world-1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/pgm": 1,
   "https://www.modelcarshouston.com/collections/mini-gt fingerprints": [
+    "65224b87829f85338f4f47ea0b481671db2e1d474001d4220d7d4202408ae55b",
+    "52a522dd51610f0bde9b05a371476b13330ca7012402f036db51a3a68ad7eed2",
     "65224b87829f85338f4f47ea0b481671db2e1d474001d4220d7d4202408ae55b",
     "52a522dd51610f0bde9b05a371476b13330ca7012402f036db51a3a68ad7eed2",
     "65224b87829f85338f4f47ea0b481671db2e1d474001d4220d7d4202408ae55b",
@@ -446,10 +453,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 3,
-  "v61 extra last wholesale": "a81f95d0088872769cca4e4052dbcf0437561a133dc21011f04f2c26510f8b03",
-  "v61 extra wholesale": 21,
-  "v61 historical cursor": 59,
+  "collection_rotation": 4,
+  "v61 extra last wholesale": "7b0bd26b45c0f29b48f477006d0f5ebecc175d105b12f33f159b77dc7749fe3d",
+  "v61 extra wholesale": 31,
+  "v61 historical cursor": 67,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -491,7 +498,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1624,
+  "wholesale search cursor": 161,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 15,
   "Panzerkampf verify cursor": 0,
@@ -509,39 +516,39 @@
   "Code 3 verify cursor": 0,
   "v63_source_health": {
     "https://www.modelcarshouston.com/collections/ignition-model": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 201
     },
     "https://www.kaidohouse.com/collections/diecast": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 82
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 159
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 106
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 246
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 149
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 132
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 101
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
-      "checked": "2026-11-29T07:32:10.678645+07:00",
+      "checked": "2026-11-29T09:43:01.055523+07:00",
       "products": 62
     },
     "https://www.modelcarshouston.com/collections/m2-machines": {
@@ -582,6 +589,7 @@
     "773d59d6e39250011c8f7a4891725bc0022d438a4ae836c53316185ee95c9575",
     "773d59d6e39250011c8f7a4891725bc0022d438a4ae836c53316185ee95c9575",
     "773d59d6e39250011c8f7a4891725bc0022d438a4ae836c53316185ee95c9575",
+    "773d59d6e39250011c8f7a4891725bc0022d438a4ae836c53316185ee95c9575",
     "773d59d6e39250011c8f7a4891725bc0022d438a4ae836c53316185ee95c9575"
   ],
   "https://www.kaidohouse.com/collections/diecast": 1,
@@ -602,6 +610,7 @@
     "c083bac1b0b5f87041fe9398295595d8ce5fc7eb0bdfa2e589c5294b030a38ea",
     "c083bac1b0b5f87041fe9398295595d8ce5fc7eb0bdfa2e589c5294b030a38ea",
     "c083bac1b0b5f87041fe9398295595d8ce5fc7eb0bdfa2e589c5294b030a38ea",
+    "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
@@ -630,10 +639,11 @@
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
+    "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f"
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 84,
-  "v63_retailer_rotation": 5,
+  "v63_retailer_rotation": 1,
   "Forces of Valor verify cursor": 0
 }
