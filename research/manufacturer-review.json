@@ -961,6 +961,30 @@
       "photo": null
     },
     {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSS003",
+      "name": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320",
+      "vendor": "JohnnyLightning",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSS002",
+      "name": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208",
+      "vendor": "JohnnyLightning",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -1547,20 +1571,6 @@
       "name": "1/64 PANDEM Supra (A90) Matte Purple - Ignition Model",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?variant=38081843298464"
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSS002",
-      "name": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208"
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSS003",
-      "name": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320"
     },
     {
       "manufacturer": "Johnny Lightning",
