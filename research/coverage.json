@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T19:43:32.682102+07:00",
+  "time": "2026-11-29T21:33:34.128072+07:00",
   "pilot_only": false,
   "version": "6.4",
   "catalog_master_commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
@@ -10,15 +10,10 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2652,
+  "elapsed_research_seconds": 2664,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
-    [
-      "Ignition Model",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/ignition-model"
-    ],
     [
       "GreenLight",
       "exhausted collection cooldown",
@@ -90,6 +85,11 @@
       "https://www.modelcarshouston.com/collections/kaido-house"
     ],
     [
+      "Ignition Model",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/ignition-model"
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "robots disallows"
@@ -112,23 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       44
@@ -136,58 +120,15 @@
     [
       "wholesale",
       "new listing leads",
-      34,
+      42,
       0,
       "product links",
-      40
+      9
     ],
     [
       "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      38
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      36
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
+      "no parseable product links",
       43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      47
     ],
     [
       "hobbysearch",
@@ -197,49 +138,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1940_1949_guide.html",
+      "https://southtexasdiecast.com/hwguide/1972guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1950_1959_guide.html",
+      "https://southtexasdiecast.com/hwguide/1973guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1960_1969_guide.html",
+      "https://southtexasdiecast.com/hwguide/1974guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1968guide.html",
+      "https://southtexasdiecast.com/hwguide/1975guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1969guide.html",
+      "https://southtexasdiecast.com/hwguide/1976guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970_1979_guide.html",
+      "https://southtexasdiecast.com/hwguide/1977guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970guide.html",
+      "https://southtexasdiecast.com/hwguide/1978guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1971guide.html",
+      "https://southtexasdiecast.com/hwguide/1979guide.html",
       0
     ],
     [
@@ -263,7 +204,7 @@
     [
       "V4.6",
       "product links inspected",
-      32920,
+      33474,
       "exact scale/SKU matches",
       239
     ],
@@ -272,16 +213,16 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      1948
+      1970
     ],
     [
       "V4.5",
       "independent storefront searches",
-      324,
+      319,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      324
+      319
     ],
     [
       "V4.7",
@@ -332,12 +273,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46263745638",
+  "run_id": "46273472538",
   "run_attempt": "1",
   "commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-29T13:27:45.187030+00:00"
+  "report_completed_at": "2026-11-29T15:17:58.876783+00:00"
 }
