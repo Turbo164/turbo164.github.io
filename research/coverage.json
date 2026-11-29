@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T11:53:35.609304+07:00",
+  "time": "2026-11-29T13:44:08.241279+07:00",
   "pilot_only": false,
   "version": "6.3",
   "catalog_master_commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2698,
+  "elapsed_research_seconds": 2712,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
@@ -112,6 +112,11 @@
       "page collected",
       1,
       106
+    ],
+    [
+      "Tarmac Works",
+      "repeated page; checking variants for changes",
+      1
     ],
     [
       "Tarmac Works",
@@ -231,23 +236,7 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       44
@@ -255,58 +244,15 @@
     [
       "wholesale",
       "new listing leads",
-      34,
+      42,
       0,
       "product links",
-      40
+      9
     ],
     [
       "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      38
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      36
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
+      "no parseable product links",
       43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      47
     ],
     [
       "hobbysearch",
@@ -315,8 +261,56 @@
     ],
     [
       "Hot Wheels",
-      "historical archive blocked",
-      "robots disallows"
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/k_guide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/l_guide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/m_ccguide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/m_guide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive leads",
+      "https://southtexasdiecast.com/hwguide/n_guide.html",
+      0
+    ],
+    [
+      "Hot Wheels",
+      "historical archive index pages",
+      98
     ],
     [
       "V6.1",
@@ -334,32 +328,32 @@
     [
       "V4.6",
       "product links inspected",
-      31253,
+      31541,
       "exact scale/SKU matches",
-      229
+      230
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      1851
+      1873
     ],
     [
       "V4.5",
       "independent storefront searches",
-      324,
+      325,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      324
+      325
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
       80,
       "excluded or duplicate",
-      150
+      151
     ],
     [
       "V5.0",
@@ -403,7 +397,7 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46226739213",
+  "run_id": "46234798338",
   "run_attempt": "1",
   "commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
   "published": 0,
