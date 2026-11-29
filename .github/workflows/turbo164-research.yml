@@ -1,4 +1,4 @@
-name: Turbo164 research V6.3
+name: Turbo164 research V6.4
 on:
   workflow_dispatch:
   push:
@@ -104,6 +104,7 @@ jobs:
             ('Johnny Lightning','https://www.autoworldstore.com/collections/die-cast-1'),
             ('Auto World','https://www.autoworldstore.com/collections/diecast')]
           log=[]
+          cooldown=state.setdefault('v64_cooldown',{})
           def fetch(url):
             if time.monotonic()>=deadline: raise RuntimeError('research deadline reached')
             p=urllib.parse.urlsplit(url)
@@ -134,6 +135,8 @@ jobs:
           state['collection_rotation']=offset+1
           for brand,base in sources:
             page=state.get(base,1)
+            if not retry_due(cooldown.get(base),72):
+              log.append([brand,'exhausted collection cooldown',base]);continue
             if health.get(base,{}).get('error') and not retry_due(health[base],6):
               log.append([brand,'collection cooling down',base]);continue
             try:
@@ -143,15 +146,17 @@ jobs:
                 url=base+'/products.json?limit=250&page='+str(page)
                 products=json.loads(fetch(url))['products']
                 if not products:
-                  state[base]=1;break
+                  state[base]=1;cooldown[base]={'checked':now};save();break
                 digest=hashlib.sha256(json.dumps([p.get('id') for p in products]).encode()).hexdigest()
                 if digest in round_digests:
                   log.append([brand,'repeated within round; restart next round',page])
                   state[base]=1
+                  cooldown[base]={'checked':now};save()
                   break
                 round_digests.add(digest)
                 if digest in state.get(base+' fingerprints',[]):
-                  log.append([brand,'repeated page; checking variants for changes',page])
+                  log.append([brand,'previously seen page; advancing cursor',page])
+                  page+=1;state[base]=page;save();continue
                 for p in products:
                   for v in p.get('variants',[]):
                     sku=str(v.get('sku') or '').strip()
@@ -193,6 +198,7 @@ jobs:
             ('M2 Machines','https://www.m2machines.com/'),
             ('Kaido House','https://kaidohouse.com/')]
           for brand,base in archives:
+            if not retry_due(cooldown.get(base),72): continue
             if time.monotonic()>deadline: break
             try:
               page=state.get(brand+' archive page',1)
@@ -211,8 +217,11 @@ jobs:
                 row.update({'Check Date (Bangkok)':now,'Manufacturer':brand,'Model Name':title,'Source URL':link,'Image Status':'MISSING PHOTO','GitHub Status':'NEEDS VERIFICATION','Verification':'NEEDS VERIFICATION','Notes':'Archive link lead; product identity and scale unverified','First Seen Date':now,'Last Checked Date':now})
                 rows.append(row)
               if brand=='MINI GT': state[brand+' archive page']=page+1 if count else 1
+              if not count: cooldown[base]={'checked':now}
               log.append([brand,'archive links',count]);save()
-            except Exception as e: log.append([brand,'blocked',str(e)])
+            except Exception as e:
+              cooldown[base]={'checked':now};save()
+              log.append([brand,'blocked',str(e)])
           # Wiki category discovery with continuation, not official product codes.
           for brand,host in [('Hot Wheels','hotwheels'),('Matchbox','matchbox'),('Tomica','tomica'),('Majorette','majorette')]:
             if time.monotonic()>deadline: break
@@ -855,7 +864,7 @@ jobs:
             old.unlink()
           shutil.copyfile(master,root/('Turbo164_Pilot_Leads_'+stamp+'.csv'))
           shutil.copyfile(root/'cumulative-master.csv',root/('Turbo164_Master_Catalog_'+stamp+'.csv'))
-          (root/'coverage.json').write_text(json.dumps({'time':now,'pilot_only':False,'version':'6.3','catalog_master_commit':master_commit,'catalog_master_count':len(catalog),'official_exact_candidates':len(final_review),'independent_exact_candidates':len(cross_ready),'new_leads':len(rows)-initial_lead_count,'historical_master_present':historical.exists(),'cumulative_count':len(combined),'review_candidates':len(review),'elapsed_research_seconds':round(time.monotonic()-started),'catalog_count':len(catalog),'lead_count':len(rows),'sources':log,'publication':'pending separate publication step; see publication-result.json'},indent=2))
+          (root/'coverage.json').write_text(json.dumps({'time':now,'pilot_only':False,'version':'6.4','catalog_master_commit':master_commit,'catalog_master_count':len(catalog),'official_exact_candidates':len(final_review),'independent_exact_candidates':len(cross_ready),'new_leads':len(rows)-initial_lead_count,'historical_master_present':historical.exists(),'cumulative_count':len(combined),'review_candidates':len(review),'elapsed_research_seconds':round(time.monotonic()-started),'catalog_count':len(catalog),'lead_count':len(rows),'sources':log,'publication':'pending separate publication step; see publication-result.json'},indent=2))
           print(json.dumps(log))
           PY
       - name: Publish verified missing models
@@ -894,6 +903,7 @@ jobs:
             existing_urls={(norm(x.get('manufacturer')),str(x.get('sourceUrl') or '')) for x in original if x.get('sourceUrl')}
             candidate_claims={}
             blocked={}
+            decisions=[]
             additions=[]
             makes=['Mercedes-Benz','Alfa Romeo','Land Rover','Aston Martin','Volkswagen','Porsche','Ferrari','Nissan','Toyota','Honda','Mitsubishi','Subaru','Mazda','BMW','Audi','Ford','Chevrolet','Dodge','Lamborghini','McLaren','Hyundai','Lancia','Fiat','Peugeot','Renault','Bentley','Lotus','Pagani','Bugatti','Suzuki','Isuzu','Volvo','Acura','Lexus','Datsun','Jaguar','Pontiac','Cadillac']
             candidates=json.loads((root/'final-publication-review.json').read_text())+json.loads((root/'cross-publication-review.json').read_text())
@@ -918,12 +928,14 @@ jobs:
               elif x.get('method')!='official-exact-v63' or not exact_official(key[0],url): continue
               if len(candidate_claims.get(key,()))!=1:
                 blocked[sku]='conflicting candidate identities';continue
-              if key in codes or (key[0],norm(title)) in unresolved_names: continue
+              if key in codes or (key[0],norm(title)) in unresolved_names:
+                decisions.append({'sku':sku,'manufacturer':manufacturer,'reason':'existing SKU or unresolved existing name'});continue
               if (key[0],url) in existing_urls: continue
               if re.search(r'\b(bundle|combo|set of|multipack|assortment|trading.card|gift.set|case of)\b',title,re.I): continue
               found=[m for m in makes if re.search(r'\b'+re.escape(m)+r'\b',title,re.I)]
               if not found and x.get('verifiedMake') in makes and x.get('makeEvidence'): found=[x['verifiedMake']]
-              if len(found)!=1: continue
+              if len(found)!=1:
+                decisions.append({'sku':sku,'manufacturer':manufacturer,'reason':'vehicle make absent or ambiguous','title':title,'source':url});continue
               if re.search(r'\b(random|mystery|chance|assortment|choose|bundle|set of)\b',title+' '+variant,re.I): continue
               # A distinct exact SKU is required; ambiguous shared-SKU chase variants remain pending.
               make=found[0]
@@ -937,6 +949,7 @@ jobs:
               if x.get('corroboratingSource') or x.get('makeEvidence'): addition['verificationSource']=x.get('corroboratingSource') or x.get('makeEvidence')
               additions.append(addition)
               ids.add(ident);codes.add(key);existing_urls.add((key[0],url))
+            report['candidate_decisions']=decisions
             report['eligible']=len(additions)
             report['conflicting_candidates']=blocked
             report['catalog_base_commit']=git('rev-parse','HEAD')
@@ -992,7 +1005,7 @@ jobs:
           PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
         run: |
           python - <<'PY'
-          import json,os,pathlib
+          import json,os,pathlib,datetime
           root=pathlib.Path('research')
           root.mkdir(exist_ok=True)
           cp=root/'coverage.json'
@@ -1013,6 +1026,10 @@ jobs:
           if report.get('catalog_count') is not None: coverage['catalog_count']=report['catalog_count']
           else: coverage['catalog_count']=None
           report.update({'workflow_run':run})
+          coverage['report_completed_at']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          history=root/'run-history'
+          history.mkdir(exist_ok=True)
+          (history/(str(run['run_id'])+'-'+str(run['run_attempt'])+'.json')).write_text(json.dumps({'coverage':coverage,'publication':report},indent=2))
           cp.write_text(json.dumps(coverage,indent=2))
           pp.write_text(json.dumps(report,indent=2))
           print(json.dumps({'publication':coverage['publication'],'published':coverage['published'],'catalog_count':coverage['catalog_count'],'run':run}))
