@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T21:33:34.128072+07:00",
+  "time": "2026-11-29T23:31:53.676381+07:00",
   "pilot_only": false,
   "version": "6.4",
   "catalog_master_commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
@@ -10,15 +10,10 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2664,
+  "elapsed_research_seconds": 2635,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
-    [
-      "GreenLight",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/greenlight"
-    ],
     [
       "M2 Machines",
       "exhausted collection cooldown",
@@ -90,6 +85,11 @@
       "https://www.modelcarshouston.com/collections/ignition-model"
     ],
     [
+      "GreenLight",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/greenlight"
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "robots disallows"
@@ -112,7 +112,63 @@
     [
       "wholesale",
       "new listing leads",
-      41,
+      1,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
       0,
       "product links",
       44
@@ -120,15 +176,18 @@
     [
       "wholesale",
       "new listing leads",
-      42,
+      9,
       0,
       "product links",
-      9
+      46
     ],
     [
       "wholesale",
-      "no parseable product links",
-      43
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      48
     ],
     [
       "hobbysearch",
@@ -138,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1972guide.html",
+      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1973guide.html",
+      "https://southtexasdiecast.com/hwguide/1980guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1974guide.html",
+      "https://southtexasdiecast.com/hwguide/1981guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1975guide.html",
+      "https://southtexasdiecast.com/hwguide/1982guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1978guide.html",
+      "https://southtexasdiecast.com/hwguide/1985guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1979guide.html",
+      "https://southtexasdiecast.com/hwguide/1986guide.html",
       0
     ],
     [
@@ -204,7 +263,7 @@
     [
       "V4.6",
       "product links inspected",
-      33474,
+      34151,
       "exact scale/SKU matches",
       239
     ],
@@ -213,16 +272,16 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      1970
+      1980
     ],
     [
       "V4.5",
       "independent storefront searches",
-      319,
+      330,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      319
+      330
     ],
     [
       "V4.7",
@@ -273,12 +332,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46273472538",
+  "run_id": "46284512656",
   "run_attempt": "1",
   "commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-29T15:17:58.876783+00:00"
+  "report_completed_at": "2026-11-29T17:15:49.522976+00:00"
 }
