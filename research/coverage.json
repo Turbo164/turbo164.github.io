@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-29T13:44:08.241279+07:00",
+  "time": "2026-11-29T15:40:16.173259+07:00",
   "pilot_only": false,
   "version": "6.3",
   "catalog_master_commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
@@ -10,32 +10,10 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2712,
+  "elapsed_research_seconds": 2725,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
-    [
-      "MINI GT",
-      "repeated page; checking variants for changes",
-      1
-    ],
-    [
-      "MINI GT",
-      "page collected",
-      1,
-      250
-    ],
-    [
-      "MINI GT",
-      "repeated page; checking variants for changes",
-      2
-    ],
-    [
-      "MINI GT",
-      "page collected",
-      2,
-      62
-    ],
     [
       "Ignition Model",
       "repeated page; checking variants for changes",
@@ -170,6 +148,28 @@
     ],
     [
       "MINI GT",
+      "repeated page; checking variants for changes",
+      1
+    ],
+    [
+      "MINI GT",
+      "page collected",
+      1,
+      250
+    ],
+    [
+      "MINI GT",
+      "repeated page; checking variants for changes",
+      2
+    ],
+    [
+      "MINI GT",
+      "page collected",
+      2,
+      62
+    ],
+    [
+      "MINI GT",
       "blocked",
       "robots disallows"
     ],
@@ -236,7 +236,63 @@
     [
       "wholesale",
       "new listing leads",
-      41,
+      1,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
       0,
       "product links",
       44
@@ -244,15 +300,18 @@
     [
       "wholesale",
       "new listing leads",
-      42,
+      9,
       0,
       "product links",
-      9
+      46
     ],
     [
       "wholesale",
-      "no parseable product links",
-      43
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      48
     ],
     [
       "hobbysearch",
@@ -262,49 +321,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/number_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_guide.html",
+      "https://southtexasdiecast.com/hwguide/number_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/o_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_guide.html",
+      "https://southtexasdiecast.com/hwguide/o_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/m_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/p_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/m_guide.html",
+      "https://southtexasdiecast.com/hwguide/p_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/q_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/n_guide.html",
+      "https://southtexasdiecast.com/hwguide/r_ccguide.html",
       0
     ],
     [
@@ -320,40 +379,60 @@
       1852
     ],
     [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
       "V4.1",
       "new page inspections",
-      0,
+      4,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      31541,
+      31920,
       "exact scale/SKU matches",
-      230
+      231
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      1873
+      1899
     ],
     [
       "V4.5",
       "independent storefront searches",
-      325,
+      335,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      325
+      335
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
       80,
       "excluded or duplicate",
-      151
+      156
     ],
     [
       "V5.0",
@@ -397,7 +476,7 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46234798338",
+  "run_id": "46243684759",
   "run_attempt": "1",
   "commit": "ea1e52e3e0d437cebaae863676a2a35e5aebabff",
   "published": 0,
