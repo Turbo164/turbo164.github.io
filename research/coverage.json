@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T02:58:49.181728+07:00",
+  "time": "2026-12-01T03:44:06.598441+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1248,
+  "elapsed_research_seconds": 1211,
   "catalog_count": 599,
   "lead_count": 6763,
   "sources": [
@@ -67,12 +67,12 @@
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
     ],
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "https://www.autoworldstore.com/collections/diecast"
     ],
     [
       "Johnny Lightning",
@@ -112,82 +112,15 @@
     [
       "wholesale",
       "new listing leads",
-      31,
+      41,
       0,
       "product links",
-      47
+      42
     ],
     [
       "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
-      39
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      46
+      "no parseable product links",
+      42
     ],
     [
       "hobbysearch",
@@ -197,49 +130,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/m_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_guide.html",
+      "https://southtexasdiecast.com/hwguide/m_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_guide.html",
+      "https://southtexasdiecast.com/hwguide/n_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/number_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_guide.html",
+      "https://southtexasdiecast.com/hwguide/number_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/o_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_guide.html",
+      "https://southtexasdiecast.com/hwguide/o_guide.html",
       0
     ],
     [
@@ -332,12 +265,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46501034639",
+  "run_id": "46509221245",
   "run_attempt": "1",
   "commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T20:19:37.609618+00:00"
+  "report_completed_at": "2026-11-30T21:04:18.137346+00:00"
 }
