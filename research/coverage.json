@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T01:55:55.658929+07:00",
+  "time": "2026-12-01T02:58:49.181728+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1260,
+  "elapsed_research_seconds": 1248,
   "catalog_count": 599,
   "lead_count": 6763,
   "sources": [
@@ -77,12 +77,12 @@
     [
       "Johnny Lightning",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/die-cast-1"
+      "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
     ],
     [
       "Johnny Lightning",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
+      "https://www.autoworldstore.com/collections/die-cast-1"
     ],
     [
       "Tarmac Works",
@@ -112,82 +112,82 @@
     [
       "wholesale",
       "new listing leads",
-      21,
+      31,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      32,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      33,
+      0,
+      "product links",
+      39
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      34,
+      0,
+      "product links",
+      43
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      35,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      36,
+      0,
+      "product links",
+      40
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      37,
+      0,
+      "product links",
+      37
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      38,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      39,
+      0,
+      "product links",
+      43
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      40,
       0,
       "product links",
       46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      22,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      23,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      24,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      25,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      26,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      27,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      28,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      29,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      30,
-      0,
-      "product links",
-      45
     ],
     [
       "hobbysearch",
@@ -197,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/e_guide.html",
+      "https://southtexasdiecast.com/hwguide/i_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/f_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/i_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/f_guide.html",
+      "https://southtexasdiecast.com/hwguide/j_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/g_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/j_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/g_guide.html",
+      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/h_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/k_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/h_guide.html",
+      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/hwcollectible_guide.html",
+      "https://southtexasdiecast.com/hwguide/l_guide.html",
       0
     ],
     [
@@ -332,12 +332,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46489630016",
+  "run_id": "46501034639",
   "run_attempt": "1",
   "commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T19:16:56.519188+00:00"
+  "report_completed_at": "2026-11-30T20:19:37.609618+00:00"
 }

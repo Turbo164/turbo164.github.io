@@ -300030,5 +300030,9 @@
   "https://hotdc.sg|ERTL TOMY|13995": {
     "checked": "2026-11-30T23:52:41.567602+07:00",
     "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|LCD Models|LCD64022CBU": {
+    "checked": "2026-12-01T02:58:49.181728+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }
