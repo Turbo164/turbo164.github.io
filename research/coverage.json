@@ -1,8 +1,8 @@
 {
-  "time": "2026-11-30T16:17:10.818314+07:00",
+  "time": "2026-11-30T17:05:26.365992+07:00",
   "pilot_only": false,
-  "version": "6.4",
-  "catalog_master_commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
+  "version": "6.5",
+  "catalog_master_commit": "c9506a6e9f22496459f3bb158215f3d491436754",
   "catalog_master_count": 522,
   "official_exact_candidates": 197,
   "independent_exact_candidates": 0,
@@ -10,14 +10,44 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2640,
-  "catalog_count": 522,
+  "elapsed_research_seconds": 2647,
+  "catalog_count": 599,
   "lead_count": 6763,
   "sources": [
     [
-      "PGM",
+      "Ignition Model",
       "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pgm"
+      "https://www.modelcarshouston.com/collections/ignition-model"
+    ],
+    [
+      "M2 Machines",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/m2-machines"
+    ],
+    [
+      "Kaido House",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/kaido-house"
+    ],
+    [
+      "Kaido House",
+      "exhausted collection cooldown",
+      "https://www.kaidohouse.com/collections/diecast"
+    ],
+    [
+      "Hobby Japan",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
+    ],
+    [
+      "GreenLight",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/greenlight"
+    ],
+    [
+      "POP RACE",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/pop-race"
     ],
     [
       "MINI GT",
@@ -30,39 +60,9 @@
       "https://www.modelcarshouston.com/collections/inno64"
     ],
     [
-      "POP RACE",
+      "PGM",
       "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pop-race"
-    ],
-    [
-      "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/kaido-house"
-    ],
-    [
-      "Ignition Model",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/ignition-model"
-    ],
-    [
-      "GreenLight",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/greenlight"
-    ],
-    [
-      "M2 Machines",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/m2-machines"
-    ],
-    [
-      "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.kaidohouse.com/collections/diecast"
-    ],
-    [
-      "Johnny Lightning",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/die-cast-1"
+      "https://www.modelcarshouston.com/collections/pgm"
     ],
     [
       "Auto World",
@@ -70,14 +70,14 @@
       "https://www.autoworldstore.com/collections/diecast"
     ],
     [
-      "Tarmac Works",
+      "Auto World",
       "exhausted collection cooldown",
-      "https://www.tarmacworks.com/collections/1-64-scale"
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
     ],
     [
-      "Hobby Japan",
+      "Johnny Lightning",
       "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
+      "https://www.autoworldstore.com/collections/die-cast-1"
     ],
     [
       "Johnny Lightning",
@@ -85,9 +85,9 @@
       "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
     ],
     [
-      "Auto World",
+      "Tarmac Works",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "https://www.tarmacworks.com/collections/1-64-scale"
     ],
     [
       "Hot Wheels",
@@ -112,71 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
-      44
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      39
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
+      41,
       0,
       "product links",
       43
@@ -184,10 +120,15 @@
     [
       "wholesale",
       "new listing leads",
-      40,
+      42,
       0,
       "product links",
-      46
+      2
+    ],
+    [
+      "wholesale",
+      "no parseable product links",
+      43
     ],
     [
       "hobbysearch",
@@ -197,49 +138,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/q_guide.html",
+      "https://southtexasdiecast.com/hwguide/u_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/r_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/v_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/r_guide.html",
+      "https://southtexasdiecast.com/hwguide/v_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/s_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/w_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/s_guide.html",
+      "https://southtexasdiecast.com/hwguide/w_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/wheelguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_guide.html",
+      "https://southtexasdiecast.com/hwguide/x_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/treasurehuntset.html",
+      "https://southtexasdiecast.com/hwguide/y_guide.html",
       0
     ],
     [
@@ -263,7 +204,7 @@
     [
       "V4.6",
       "product links inspected",
-      38257,
+      38550,
       "exact scale/SKU matches",
       240
     ],
@@ -277,11 +218,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      320,
+      333,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      320
+      333
     ],
     [
       "V4.7",
@@ -331,13 +272,13 @@
       0
     ]
   ],
-  "publication": "no eligible additions",
-  "run_id": "46389042976",
+  "publication": "verified readback",
+  "run_id": "46396636318",
   "run_attempt": "1",
-  "commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
-  "published": 0,
-  "eligible_verified": 0,
+  "commit": "c9506a6e9f22496459f3bb158215f3d491436754",
+  "published": 77,
+  "eligible_verified": 77,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T10:01:11.915210+00:00"
+  "report_completed_at": "2026-11-30T10:49:35.355865+00:00"
 }
