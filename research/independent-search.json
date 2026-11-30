@@ -300022,5 +300022,9 @@
       }
     ],
     "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://hotdc.sg|ERTL TOMY|44328": {
+    "checked": "2026-11-30T22:53:44.125794+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }
