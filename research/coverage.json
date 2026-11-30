@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30T18:51:35.703709+07:00",
+  "time": "2026-11-30T19:56:56.644283+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 2115,
+  "elapsed_research_seconds": 1995,
   "catalog_count": 599,
   "lead_count": 6763,
   "sources": [
@@ -112,47 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      11,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      12,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      13,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      14,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      15,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      16,
+      21,
       0,
       "product links",
       46
@@ -160,7 +120,15 @@
     [
       "wholesale",
       "new listing leads",
-      17,
+      22,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      23,
       0,
       "product links",
       45
@@ -168,7 +136,7 @@
     [
       "wholesale",
       "new listing leads",
-      18,
+      24,
       0,
       "product links",
       48
@@ -176,7 +144,7 @@
     [
       "wholesale",
       "new listing leads",
-      19,
+      25,
       0,
       "product links",
       46
@@ -184,10 +152,42 @@
     [
       "wholesale",
       "new listing leads",
-      20,
+      26,
       0,
       "product links",
-      47
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      27,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      28,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      29,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      30,
+      0,
+      "product links",
+      46
     ],
     [
       "hobbysearch",
@@ -197,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970guide.html",
+      "https://southtexasdiecast.com/hwguide/1978guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1971guide.html",
+      "https://southtexasdiecast.com/hwguide/1979guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1972guide.html",
+      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1973guide.html",
+      "https://southtexasdiecast.com/hwguide/1980guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1974guide.html",
+      "https://southtexasdiecast.com/hwguide/1981guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1975guide.html",
+      "https://southtexasdiecast.com/hwguide/1982guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
@@ -263,7 +263,7 @@
     [
       "V4.6",
       "product links inspected",
-      41064,
+      42954,
       "exact scale/SKU matches",
       240
     ],
@@ -277,11 +277,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      316,
+      301,
       "wholesale SKU backlog",
       1776,
       "new search records inspected",
-      316
+      301
     ],
     [
       "V4.7",
@@ -332,12 +332,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46413114960",
+  "run_id": "46423466588",
   "run_attempt": "1",
   "commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T12:26:51.287737+00:00"
+  "report_completed_at": "2026-11-30T13:30:12.121942+00:00"
 }
