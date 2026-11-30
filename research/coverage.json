@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30T17:49:56.506064+07:00",
+  "time": "2026-11-30T18:51:35.703709+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 2038,
+  "elapsed_research_seconds": 2115,
   "catalog_count": 599,
   "lead_count": 6763,
   "sources": [
@@ -55,14 +55,14 @@
       "https://www.modelcarshouston.com/collections/mini-gt"
     ],
     [
-      "INNO64",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/inno64"
-    ],
-    [
       "PGM",
       "exhausted collection cooldown",
       "https://www.modelcarshouston.com/collections/pgm"
+    ],
+    [
+      "INNO64",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/inno64"
     ],
     [
       "Auto World",
@@ -112,23 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      1,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      2,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      3,
+      11,
       0,
       "product links",
       48
@@ -136,23 +120,15 @@
     [
       "wholesale",
       "new listing leads",
-      4,
+      12,
       0,
       "product links",
-      40
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      5,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      6,
+      13,
       0,
       "product links",
       48
@@ -160,7 +136,7 @@
     [
       "wholesale",
       "new listing leads",
-      7,
+      14,
       0,
       "product links",
       48
@@ -168,15 +144,15 @@
     [
       "wholesale",
       "new listing leads",
-      8,
+      15,
       0,
       "product links",
-      44
+      48
     ],
     [
       "wholesale",
       "new listing leads",
-      9,
+      16,
       0,
       "product links",
       46
@@ -184,10 +160,34 @@
     [
       "wholesale",
       "new listing leads",
-      10,
+      17,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      18,
       0,
       "product links",
       48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      19,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      20,
+      0,
+      "product links",
+      47
     ],
     [
       "hobbysearch",
@@ -197,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/z_guide.html",
+      "https://southtexasdiecast.com/hwguide/1970guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1900_1939_guide.html",
+      "https://southtexasdiecast.com/hwguide/1971guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1940_1949_guide.html",
+      "https://southtexasdiecast.com/hwguide/1972guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1950_1959_guide.html",
+      "https://southtexasdiecast.com/hwguide/1973guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1960_1969_guide.html",
+      "https://southtexasdiecast.com/hwguide/1974guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1968guide.html",
+      "https://southtexasdiecast.com/hwguide/1975guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1969guide.html",
+      "https://southtexasdiecast.com/hwguide/1976guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970_1979_guide.html",
+      "https://southtexasdiecast.com/hwguide/1977guide.html",
       0
     ],
     [
@@ -255,35 +255,15 @@
       1852
     ],
     [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
       "V4.1",
       "new page inspections",
-      4,
+      0,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      39823,
+      41064,
       "exact scale/SKU matches",
       240
     ],
@@ -297,11 +277,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      333,
+      316,
       "wholesale SKU backlog",
       1776,
       "new search records inspected",
-      333
+      316
     ],
     [
       "V4.7",
@@ -352,12 +332,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46397356999",
+  "run_id": "46413114960",
   "run_attempt": "1",
-  "commit": "1974af75360e3f24a0ab1288f86068f269dd6772",
+  "commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T11:23:55.224251+00:00"
+  "report_completed_at": "2026-11-30T12:26:51.287737+00:00"
 }
