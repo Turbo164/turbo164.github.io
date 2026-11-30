@@ -1,5 +1,5 @@
 {
-  "time": "2026-11-30T14:02:54.356961+07:00",
+  "time": "2026-11-30T16:17:10.818314+07:00",
   "pilot_only": false,
   "version": "6.4",
   "catalog_master_commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
@@ -10,15 +10,10 @@
   "historical_master_present": false,
   "cumulative_count": 6763,
   "review_candidates": 1214,
-  "elapsed_research_seconds": 2711,
+  "elapsed_research_seconds": 2640,
   "catalog_count": 522,
   "lead_count": 6763,
   "sources": [
-    [
-      "Auto World",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
-    ],
     [
       "PGM",
       "exhausted collection cooldown",
@@ -90,6 +85,11 @@
       "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
     ],
     [
+      "Auto World",
+      "exhausted collection cooldown",
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "robots disallows"
@@ -112,7 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      21,
+      31,
       0,
       "product links",
       46
@@ -120,71 +120,71 @@
     [
       "wholesale",
       "new listing leads",
-      22,
+      32,
       0,
       "product links",
-      48
+      47
     ],
     [
       "wholesale",
       "new listing leads",
-      23,
+      33,
       0,
       "product links",
-      45
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      24,
+      34,
       0,
       "product links",
-      48
+      44
     ],
     [
       "wholesale",
       "new listing leads",
-      25,
+      35,
       0,
       "product links",
-      46
+      39
     ],
     [
       "wholesale",
       "new listing leads",
-      26,
+      36,
       0,
       "product links",
-      48
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      27,
+      37,
       0,
       "product links",
-      48
+      37
     ],
     [
       "wholesale",
       "new listing leads",
-      28,
+      38,
       0,
       "product links",
-      48
+      41
     ],
     [
       "wholesale",
       "new listing leads",
-      29,
+      39,
       0,
       "product links",
-      48
+      43
     ],
     [
       "wholesale",
       "new listing leads",
-      30,
+      40,
       0,
       "product links",
       46
@@ -197,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/q_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/n_guide.html",
+      "https://southtexasdiecast.com/hwguide/r_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/number_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/r_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/number_guide.html",
+      "https://southtexasdiecast.com/hwguide/s_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/o_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/s_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/o_guide.html",
+      "https://southtexasdiecast.com/hwguide/t_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/p_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/t_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/p_guide.html",
+      "https://southtexasdiecast.com/hwguide/treasurehuntset.html",
       0
     ],
     [
@@ -263,7 +263,7 @@
     [
       "V4.6",
       "product links inspected",
-      37156,
+      38257,
       "exact scale/SKU matches",
       240
     ],
@@ -272,16 +272,16 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      2063
+      2064
     ],
     [
       "V4.5",
       "independent storefront searches",
-      318,
+      320,
       "wholesale SKU backlog",
       1782,
       "new search records inspected",
-      318
+      320
     ],
     [
       "V4.7",
@@ -332,12 +332,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46370746180",
+  "run_id": "46389042976",
   "run_attempt": "1",
   "commit": "b93e5ff9ffd8b2d1fae77deb59cf6c281896a2a4",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-11-30T07:48:05.859900+00:00"
+  "report_completed_at": "2026-11-30T10:01:11.915210+00:00"
 }
