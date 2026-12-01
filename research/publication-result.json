@@ -446,12 +446,12 @@
   ],
   "eligible": 0,
   "conflicting_candidates": {},
-  "catalog_base_commit": "d52e59f538c15ec5524e037f2def710e8f822ae1",
+  "catalog_base_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_base_count": 599,
   "catalog_count": 599,
   "workflow_run": {
-    "run_id": "46571007479",
+    "run_id": "46584194406",
     "run_attempt": "1",
-    "commit": "d52e59f538c15ec5524e037f2def710e8f822ae1"
+    "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971"
   }
 }
