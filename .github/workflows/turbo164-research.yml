@@ -52,7 +52,7 @@ jobs:
         id: collect
         run: |
           python - <<'PY'
-          import csv, json, time, pathlib, urllib.request, urllib.parse, urllib.robotparser, datetime, hashlib
+          import csv, json, time, pathlib, urllib.error, urllib.request, urllib.parse, urllib.robotparser, datetime, hashlib
           from zoneinfo import ZoneInfo
           root=pathlib.Path('research')
           statefile=root/'state.json'
@@ -68,6 +68,9 @@ jobs:
           import socket
           socket.setdefaulttimeout(20)
           robots_cache={}
+          blocked_sources=state.setdefault('adaptive_blocked_sources',{})
+          for host in ('hotwheels.fandom.com','matchbox.fandom.com','tomica.fandom.com','majorette.fandom.com','www.1999.co.jp'):
+            blocked_sources.setdefault(host,{'reason':'Previously documented access restriction','checked':now})
           def retry_due(record,hours):
             if not record: return True
             try:
@@ -110,15 +113,25 @@ jobs:
             p=urllib.parse.urlsplit(url)
             url=urllib.parse.urlunsplit((p.scheme,p.netloc,urllib.parse.quote(p.path,safe="/%:@!$&'()*+,;=-._~"),urllib.parse.quote(p.query,safe='=&%+/:?'),''))
             origin=p.scheme+'://'+p.netloc
+            if p.hostname in blocked_sources: raise RuntimeError('adaptive skip: blocked source')
             if origin not in robots_cache:
               robots=urllib.robotparser.RobotFileParser(origin+'/robots.txt')
               robots.read()
               robots_cache[origin]=robots
             robots=robots_cache[origin]
-            if not robots.can_fetch(ua,url): raise RuntimeError('robots disallows')
+            if not robots.can_fetch(ua,url):
+              blocked_sources[p.hostname]={'reason':'robots disallows','checked':now}
+              statefile.write_text(json.dumps(state,indent=2))
+              raise RuntimeError('robots disallows')
             time.sleep(max(2,robots.crawl_delay(ua) or 0))
-            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=20) as f:
-              return f.read(8_000_000)
+            try:
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=20) as f:
+                return f.read(8_000_000)
+            except urllib.error.HTTPError as e:
+              if e.code in (401,403):
+                blocked_sources[p.hostname]={'reason':str(e),'checked':now}
+                statefile.write_text(json.dumps(state,indent=2))
+              raise
           def save():
             tmp=master.with_suffix('.tmp')
             with tmp.open('w',newline='',encoding='utf-8') as f:
@@ -335,6 +348,34 @@ jobs:
                 save()
               log.append(['Hot Wheels','historical archive index pages',len(indexes)])
             except Exception as e: log.append(['Hot Wheels','historical archive blocked',str(e)])
+          # Adaptive alternative discovery: bounded public link exploration, leads only.
+          alternatives=[('Unknown manufacturer','https://www.amiami.com/eng/'),('Unknown manufacturer','https://www.hlj.com/'),('Unknown manufacturer','https://www.1999.co.jp/eng/'),('Unknown manufacturer','https://hotdc.sg/'),('Unknown manufacturer','https://www.modelcarworld.com/en/'),('Unknown manufacturer','https://www.diecastsociety.com/'),('Unknown manufacturer','https://www.hobbydb.com/'),('Unknown manufacturer','https://www.1stopdiecast.com/'),('Unknown manufacturer','https://www.diecastgarage.org/'),('Unknown manufacturer','https://www.tiny.com.hk/')]
+          registry=state.setdefault('adaptive_source_registry',{})
+          queue=state.setdefault('adaptive_source_queue',[])
+          for brand,url in alternatives:
+            if url not in registry and url not in queue: queue.append(url)
+          adaptive_deadline=min(deadline-300,time.monotonic()+6*60)
+          for _ in range(min(20,len(queue))):
+            if time.monotonic()>=adaptive_deadline: break
+            url=queue.pop(0)
+            host=urllib.parse.urlsplit(url).hostname
+            if host in blocked_sources: continue
+            if url in registry: continue
+            try:
+              count=0
+              for link,title in listing_links(url):
+                p=urllib.parse.urlsplit(link)
+                if p.scheme!='https' or p.hostname!=host or link==url: continue
+                if re.search(r'1\s*[:/]\s*64|1-64|1_64|1%2f64',title+' '+link,re.I):
+                  if link not in registry and link not in queue and len(queue)<500: queue.append(link)
+                  if re.search(r'1\s*[:/]\s*64',title,re.I):
+                    count+=add_archive_lead('Unknown manufacturer',title,link,'Adaptive discovery lead only; manufacturer, scale, SKU and exact variant require verification')
+              registry[url]={'checked':now,'new_leads':count}
+              log.append(['adaptive','alternative inspected',url,count])
+            except Exception as e:
+              registry[url]={'checked':now,'error':str(e)}
+              log.append(['adaptive','alternative skipped',url,str(e)])
+            save()
           # Product-page verification for the new non-Shopify retailer.
           wholesale_file=root/'wholesale-product-evidence.json'
           wholesale_evidence=json.loads(wholesale_file.read_text()) if wholesale_file.exists() else {}
