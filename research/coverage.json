@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-01T12:36:45.534024+07:00",
+  "time": "2026-12-01T15:11:21.956552+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6820,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1277,
+  "elapsed_research_seconds": 1236,
   "catalog_count": 599,
   "lead_count": 6820,
   "sources": [
@@ -112,82 +112,15 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       39
     ],
     [
       "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
+      "no parseable product links",
       42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      45
     ],
     [
       "hobbysearch",
@@ -197,49 +130,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2010_2019_guide.html",
+      "https://southtexasdiecast.com/hwguide/d_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/a_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/e_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/a_guide.html",
+      "https://southtexasdiecast.com/hwguide/e_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/b_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/f_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/b_guide.html",
+      "https://southtexasdiecast.com/hwguide/f_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/c_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/g_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/c_guide.html",
+      "https://southtexasdiecast.com/hwguide/g_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/d_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/h_ccguide.html",
       0
     ],
     [
@@ -250,122 +183,122 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/KHMG328a.1.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/GT-001a.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/KHMG328.1.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/GT-001b.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/basket.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/GT-001c.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/default.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/KHMG314.1.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/GT-002b.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/KHMG314.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/GT-002a.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/basket.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/default.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/KHMG327.1.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/GT-003b.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/KHMG327a.2.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/GT-003a.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/basket.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/default.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/KHMG325.1.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/GT-004b.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/KHMG325a.2.jpg",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/GT-004a.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/basket.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/default.asp",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/default.asp",
       0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
     ],
     [
       "V6.1",
@@ -459,12 +392,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46584194406",
+  "run_id": "46604620089",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-01T05:58:03.305188+00:00"
+  "report_completed_at": "2026-12-01T08:31:58.336302+00:00"
 }
