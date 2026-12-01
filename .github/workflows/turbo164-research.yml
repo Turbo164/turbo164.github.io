@@ -920,6 +920,55 @@ jobs:
                 if re.search(r'product|item|detail|/p/',link,re.I) and re.search(r'1\s*[:/]\s*64|1-64|1_64',title+' '+link,re.I):
                   official_queue.append((brand,host,link))
             except Exception as e: log.append(['official discovery',host,str(e)])
+          # Resolve retailer hints against public official search results; hints never authorize publication.
+          hint_cache=state.setdefault('adaptive_sku_search',{})
+          hint_stats={'attempted':0,'links':0,'no_hits':0,'errors':0,'unidentified':0}
+          hint_deadline=min(deadline-600,time.monotonic()+4*60)
+          hint_registry={**official_registry,**{k:(k,urllib.parse.urlsplit(v).hostname.removeprefix('www.')) for k,v in official_bases.items()}}
+          # Existing Shopify brands retain their original exact-variant verifier.
+          hints=[]
+          for row in reversed(rows):
+            title=row.get('Model Name','');url=row.get('Source URL','')
+            hay=norm(title+' '+urllib.parse.unquote(url))
+            matches=[(k,b,h) for k,(b,h) in official_registry.items() if k in hay or norm(b) in hay]
+            if len(matches)!=1: continue
+            k,b,h=matches[0]
+            sku=row.get('Product Code','').strip()
+            if not sku:
+              m=re.search(r'(?:PR\d{6}|IN64-[A-Z0-9-]+|IG\d{4}|MGT\d+[A-Z0-9-]*|\d{9})(?=$|[/?#\s])',urllib.parse.unquote(url),re.I)
+              sku=m.group(0) if m else ''
+            if not sku: hint_stats['unidentified']+=1;continue
+            key=k+'|'+sku.casefold()
+            if key not in {x[0] for x in hints}: hints.append((key,b,h,sku))
+          for key,b,h,sku in hints:
+            if time.monotonic()>=hint_deadline or hint_stats['attempted']>=12: break
+            prior=hint_cache.get(key,{})
+            if prior.get('links'):
+              official_queue.extend((b,h,u) for u in prior['links']);continue
+            if not retry_due(prior,72): continue
+            if h in blocked_sources or 'www.'+h in blocked_sources: continue
+            hint_stats['attempted']+=1
+            # Alternate search route after a previous unsuccessful attempt.
+            route=1-int(prior.get('route',1))
+            base='https://www.'+h
+            query=urllib.parse.urlencode({'q':sku})
+            try:
+              links=[]
+              if route==0:
+                data=json.loads(fetch(base+'/search/suggest.json?'+urllib.parse.urlencode({'q':sku,'resources[type]':'product'})))
+                links=[urllib.parse.urljoin(base,x.get('url','')) for x in data.get('resources',{}).get('results',{}).get('products',[])]
+              else:
+                links=[u for u,t in listing_links(base+'/search?'+query) if norm(sku) in norm(t+' '+u)]
+              links=list(dict.fromkeys(u for u in links if useful_url(u) and (urllib.parse.urlsplit(u).hostname or '').removeprefix('www.')==h and re.search(r'product|item|detail|/p/',u,re.I)))[:5]
+              hint_cache[key]={'checked':now,'route':route,'links':links}
+              official_queue.extend((b,h,u) for u in links)
+              hint_stats['links']+=len(links)
+              if not links: hint_stats['no_hits']+=1
+            except Exception as e:
+              hint_cache[key]={'checked':now,'route':route,'error':str(e)}
+              hint_stats['errors']+=1
+            save()
+          log.append(['adaptive retailer SKU cross-check',hint_stats])
           structured_cache=state.setdefault('official_structured_evidence',{})
           structured_deadline=min(deadline-180,time.monotonic()+budget*60)
           attempted=0
@@ -941,6 +990,8 @@ jobs:
             save()
           for entry in structured_cache.values():
             if entry.get('record'): final_review.append({**entry['record'],'checked':entry['checked']})
+          strategy['diagnosis']={'retailer_search':hint_stats,'official_no_match':sum(e.get('checked')==now and not e.get('record') and not e.get('error') for e in structured_cache.values()),'official_errors':sum(e.get('checked')==now and bool(e.get('error')) for e in structured_cache.values())}
+          log.append(['adaptive failure diagnosis',strategy['diagnosis']])
           strategy['last']={'attempted':attempted,'accepted':sum(bool(e.get('record')) and e.get('checked')==now for e in structured_cache.values()),'budget_minutes':budget}
           log.append(['adaptive verification strategy',strategy['last']])
           save()
