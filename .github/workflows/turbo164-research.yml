@@ -850,6 +850,59 @@ jobs:
             ref=verified_make_refs.get(item['productCode'])
             if ref and item['name']==ref[2] and default_variant(item['variant']):
               item.update(verifiedMake=ref[0],makeEvidence=ref[1])
+          # Official structured product evidence: ordinary HTML, not Shopify-only.
+          official_registry={'minigt':('MINI GT','minigt.tsm-models.com'),'inno64':('INNO64','inno-models.com'),'arbox':('ARBOX','armodel.com.cn'),'poprace':('POP RACE','poprace.net'),'ignitionmodel':('Ignition Model','ig-model.com'),'greenlight':('GreenLight','greenlightcollectibles.com'),'m2machines':('M2 Machines','m2machines.com'),'tiny':('Tiny','tiny.com.hk')}
+          class StructuredProducts(HTMLParser):
+            def __init__(self):
+              super().__init__();self.active=False;self.parts=[];self.records=[]
+            def handle_starttag(self,tag,attrs):
+              if tag=='script' and dict(attrs).get('type','').lower()=='application/ld+json': self.active=True;self.parts=[]
+            def handle_data(self,data):
+              if self.active: self.parts.append(data)
+            def handle_endtag(self,tag):
+              if tag=='script' and self.active:
+                self.active=False
+                try: self.walk(json.loads(''.join(self.parts)))
+                except (ValueError,TypeError): pass
+            def walk(self,obj):
+              if isinstance(obj,list):
+                for x in obj: self.walk(x)
+              elif isinstance(obj,dict):
+                if obj.get('@type')=='Product': self.records.append(obj)
+                if '@graph' in obj: self.walk(obj['@graph'])
+          def structured_record(html,brand,host,url):
+            p=urllib.parse.urlsplit(url)
+            if p.scheme!='https' or (p.hostname or '').removeprefix('www.')!=host: return None
+            parser=StructuredProducts();parser.feed(html)
+            if len(parser.records)!=1: return None
+            item=parser.records[0];title=str(item.get('name') or '').strip();sku=str(item.get('sku') or '').strip()
+            vendor=item.get('brand') or item.get('manufacturer') or ''
+            if isinstance(vendor,dict): vendor=vendor.get('name','')
+            if vendor and brandkey(vendor)!=brandkey(brand): return None
+            if not sku or scales(title)!={'64'} or not proof_record(brand,sku,title,'',url): return None
+            if item.get('hasVariant') or item.get('isVariantOf') or item.get('productGroupID'): return None
+            if re.search(r'\b(random|mystery|assortment|choose|set|bundle|pack)\b',title,re.I): return None
+            return {'manufacturer':brand,'productCode':sku,'name':title,'variant':'','sourceUrl':url,'method':'official-structured-v65','verification':'Official product structured data: exact SKU and explicit 1:64 title'}
+          assert structured_record('<script type="application/ld+json">{"@type":"Product","name":"1/64 Ford GT Red","sku":"ABC123","brand":"Tiny"}</script>','Tiny','tiny.com.hk','https://www.tiny.com.hk/product/test')['productCode']=='ABC123'
+          assert structured_record('<script type="application/ld+json">{"@type":"Product","name":"1/43 Ford GT Red","sku":"ABC123"}</script>','Tiny','tiny.com.hk','https://www.tiny.com.hk/product/test') is None
+          structured_cache=state.setdefault('official_structured_evidence',{})
+          structured_deadline=min(deadline-180,time.monotonic()+6*60)
+          attempted=0
+          for row in reversed(rows):
+            if time.monotonic()>=structured_deadline or attempted>=80: break
+            url=row['Source URL'];host=(urllib.parse.urlsplit(url).hostname or '').removeprefix('www.')
+            match=next(((b,h) for b,h in official_registry.values() if host==h),None)
+            if not match or url in structured_cache or host in blocked_sources or 'www.'+host in blocked_sources: continue
+            if not re.search(r'product|item|detail|/p/',url,re.I): continue
+            attempted+=1
+            try:
+              result=structured_record(fetch(url).decode('utf-8','replace'),*match,url)
+              structured_cache[url]={'checked':now,'record':result}
+            except Exception as e: structured_cache[url]={'checked':now,'error':str(e)}
+            save()
+          for entry in structured_cache.values():
+            if entry.get('record'): final_review.append(entry['record'])
+          log.append(['official structured verification','attempted',attempted,'exact records',sum(bool(e.get('record')) for e in structured_cache.values())])
           (root/'final-publication-review.json').write_text(json.dumps(final_review,indent=2))
           log.append(['V5.1','unique official candidates for final review',len(final_review),'approved for publication',0])
           # V5.4: retain official matches as actionable evidence, not just review notes.
@@ -978,6 +1031,10 @@ jobs:
                 if any(p.get('manufacturer')!=key[0] or str(p.get('sku','')).casefold()!=sku.casefold() or urllib.parse.urlsplit(p.get('url','')).scheme!='https' for p in evidence): continue
                 if a.get('host')==b.get('host') or a.get('model')!=b.get('model') or len(a.get('model',''))<10 or a.get('variant')!=b.get('variant'): continue
                 if a.get('url')!=url or b.get('url')!=x.get('corroboratingSource') or a.get('title')!=title or a.get('variant_title')!=variant: continue
+              elif x.get('method')=='official-structured-v65':
+                hosts={'minigt':'minigt.tsm-models.com','inno64':'inno-models.com','arbox':'armodel.com.cn','poprace':'poprace.net','ignitionmodel':'ig-model.com','greenlight':'greenlightcollectibles.com','m2machines':'m2machines.com','tiny':'tiny.com.hk'}
+                parsed=urllib.parse.urlsplit(url)
+                if parsed.scheme!='https' or (parsed.hostname or '').removeprefix('www.')!=hosts.get(key[0]) or variant: continue
               elif x.get('method')!='official-exact-v63' or not exact_official(key[0],url): continue
               if len(candidate_claims.get(key,()))!=1:
                 blocked[sku]='conflicting candidate identities';continue
