@@ -1,12 +1,31 @@
 """V7 shadow engine: factual evidence, durable strategy, no production writes."""
-import argparse, collections, concurrent.futures, datetime, hashlib, json, pathlib, re, time
+import argparse, collections, concurrent.futures, csv, hashlib, json, pathlib, re, time
 import urllib.parse as up
 import urllib.request as ur
 import urllib.robotparser as rp
+from urllib.error import HTTPError, URLError
 from html.parser import HTMLParser
 
 def norm(s): return re.sub(r'[^a-z0-9]+','',str(s).lower())
 def host(u): return (up.urlsplit(u).hostname or '').removeprefix('www.')
+def origin(u):
+    parsed = up.urlsplit(u)
+    return parsed.scheme, parsed.netloc
+
+
+def exact(value):
+    return ' '.join(str(value or '').casefold().split())
+
+
+def identity(record):
+    variant = exact(record.get('variant') or record.get('editionType'))
+    return exact(record.get('manufacturer')), variant if variant not in (
+        'regular', 'default title', 'standard', 'unverified') else ''
+
+
+def candidate_id(record):
+    key = (*identity(record), exact(record['productCode']))
+    return 'v7-' + hashlib.sha256(json.dumps(key).encode()).hexdigest()[:32]
 def useful(u):
     p=up.urlsplit(u)
     return p.scheme=='https' and bool(p.hostname) and not p.username and not re.search(r'\.(?:jpg|jpeg|png|gif|webp|svg|pdf|zip|mp4|css|js)$|/(?:cart|basket|checkout|login|account)(?:/|$)',p.path,re.I)
@@ -31,8 +50,19 @@ class Page(HTMLParser):
         if isinstance(o,list):
             for x in o:self.walk(x)
         elif isinstance(o,dict):
-            if o.get('@type')=='Product':self.products.append(o)
-            for k in ('@graph','itemListElement','item','mainEntity'):
+            types = o.get('@type', [])
+            if types == 'Product' or (isinstance(types, list) and 'Product' in types):
+                self.products.append(o)
+            if 'hasVariant' in o:
+                children = o['hasVariant']
+                for child in children if isinstance(children, list) else [children]:
+                    if isinstance(child, dict):
+                        self.walk({
+                            'name': o.get('name'), 'brand': o.get('brand'),
+                            'manufacturer': o.get('manufacturer'), 'url': o.get('url'),
+                            **child,
+                        })
+            for k in ('@graph','itemListElement','item','mainEntity','mainEntityOfPage'):
                 if k in o:self.walk(o[k])
 def extract(o,source,brand):
     title=str(o.get('name') or '').strip();sku=str(o.get('sku') or '').strip()
@@ -41,22 +71,52 @@ def extract(o,source,brand):
     if not vendor or norm(vendor)!=norm(brand):return None
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{2,60}',sku):return None
     if set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d+)',title))!={'64'}:return None
-    if o.get('hasVariant') or o.get('isVariantOf') or o.get('productGroupID'):return None
+    if o.get('hasVariant'):return None
+    variant = ' / '.join(value for key in ('variant', 'color', 'material', 'pattern', 'model')
+                         if isinstance(value := o.get(key), str) and value.strip())
     if re.search(r'\b(?:random|mystery|assortment|bundle|pack|set of|chance)\b',title,re.I):return None
     url=up.urljoin(source,str(o.get('url') or source))
-    if not useful(url) or host(url)!=host(source):return None
-    return dict(manufacturer=brand,productCode=sku,name=title,sourceUrl=url,variant='',evidence='official structured record',id=norm(brand)+'-'+norm(sku))
+    if not useful(url) or origin(url)!=origin(source):return None
+    record = dict(manufacturer=brand, productCode=sku, name=title, sourceUrl=url,
+                  variant=variant, evidence='official structured record')
+    return {**record, 'id': candidate_id(record)}
+
+
+def shopify_products(payload, source, brand):
+    for product in payload.get('products', []):
+        handle = product.get('handle', '')
+        if not re.fullmatch(r'[a-z0-9-]+', handle):
+            continue
+        for variant in product.get('variants', []):
+            variant_number = str(variant.get('id', ''))
+            if not variant_number.isdecimal():
+                continue
+            variant_title = variant.get('title', '')
+            record = extract({
+                'name': product.get('title'), 'brand': product.get('vendor'),
+                'sku': variant.get('sku'), 'variant': variant_title,
+                'url': f'/products/{handle}?variant={variant_number}',
+            }, source, brand)
+            if record:
+                yield {**record, 'evidence': 'official collection feed with exact variant URL'}
+
+
 def compare(records,master):
-    ids={x['id'] for x in master}; codes={(norm(x.get('manufacturer')),norm(x.get(k))) for x in master for k in ('number','productCode') if x.get(k)}
-    names={(norm(x.get('manufacturer')),norm(x.get('name'))) for x in master}
+    ids = {x['id'] for x in master}
+    codes = {(*identity(x), exact(x[k])) for x in master
+             for k in ('number', 'productCode') if x.get(k)}
+    uncoded_names = {(*identity(x), exact(x.get('name'))) for x in master
+                     if not (x.get('number') or x.get('productCode'))}
     groups=collections.defaultdict(list)
-    for x in records:groups[x['id']].append(x)
+    for x in records:groups[candidate_id(x)].append(x)
     out=[]; reasons=collections.Counter()
     for key,items in groups.items():
-        x=items[0]; pair=(norm(x['manufacturer']),norm(x['productCode']))
-        if len({norm(y['name']) for y in items})!=1:reasons['conflict']+=1;continue
-        if key in ids or pair in codes or (pair[0],norm(x['name'])) in names:reasons['existing']+=1;continue
-        out.append(x)
+        x=items[0]
+        if len({exact(y['name']) for y in items})!=1:reasons['conflict']+=1;continue
+        if (key in ids or x['id'] in ids or (*identity(x), exact(x['productCode'])) in codes
+                or (*identity(x), exact(x['name'])) in uncoded_names):
+            reasons['existing']+=1;continue
+        out.append({**x, 'id': key})
     return out,dict(reasons)
 class SafeRedirect(ur.HTTPRedirectHandler):
     def __init__(self,robot,base,ua):
@@ -72,47 +132,153 @@ def crawl(seed,previous,budget):
     class NoRedirect(ur.HTTPRedirectHandler):
         def redirect_request(self,*a,**k):return None
     opener=ur.build_opener(NoRedirect())
-    queue=list(dict.fromkeys(previous.get('queue',[])+[base])); seen=set(previous.get('seen',[])); records=[];errors=[];attempts=0
+    feed_path = up.urlsplit(base).path.rstrip('/') + '/products.json' if seed.get('shopify') else None
+    feed = up.urljoin(base, feed_path + '?limit=250&page=1') if feed_path else None
+    queue=collections.deque(dict.fromkeys(previous.get('queue',[])+[base]+([feed] if feed else [])))
+    seen=set(previous.get('seen',[]))
+    missing=set(previous.get('missing', []))
+    if previous.get('rounds', 0) and previous['rounds'] % 6 == 0:
+        seen.difference_update([base, feed])
+        missing.difference_update([base, feed])
+    records=[];errors=[];attempts=0
+    recoveries = {}
+    feed_pages = set()
+    def snapshot():
+        return dict(queue=list(queue), seen=sorted(seen), missing=sorted(missing),
+                    records=records, errors=errors, attempts=attempts, recoveries=recoveries)
     try:
         with opener.open(ur.Request(up.urljoin(base,'/robots.txt'),headers={'User-Agent':ua}),timeout=15) as f:robot.parse(f.read(500000).decode('utf8','replace').splitlines())
-    except Exception as e:return dict(queue=queue,seen=list(seen),records=[],errors=['robots unavailable: '+str(e)],attempts=0)
+    except (URLError, OSError) as e:
+        errors.append('robots unavailable: '+str(e))
+        return snapshot()
     opener=ur.build_opener(SafeRedirect(robot,base,ua))
     while queue and attempts<budget:
-        u=queue.pop(0)
-        if u in seen or not useful(u) or host(u)!=host(base) or not robot.can_fetch(ua,u):continue
+        u=queue.popleft()
+        if u in seen or u in missing or not useful(u) or origin(u)!=origin(base) or not robot.can_fetch(ua,u):continue
         attempts+=1
         try:
             time.sleep(max(2,robot.crawl_delay(ua) or 0))
-            with opener.open(ur.Request(u,headers={'User-Agent':ua,'Accept':'text/html,application/xhtml+xml'}),timeout=15) as f:
+            with opener.open(ur.Request(u,headers={'User-Agent':ua,'Accept':'application/json,text/html,application/xhtml+xml'}),timeout=15) as f:
+                seen.add(u)
+                if feed_path and up.urlsplit(u).path == feed_path and f.headers.get_content_type() == 'application/json':
+                    try:
+                        payload = json.loads(f.read(8_000_000))
+                        products = payload['products']
+                        fingerprint = hashlib.sha256(json.dumps(products).encode()).hexdigest()
+                        if products and fingerprint not in feed_pages:
+                            feed_pages.add(fingerprint)
+                            records.extend(shopify_products(payload, f.geturl(), brand))
+                            page = int(up.parse_qs(up.urlsplit(u).query)['page'][0])
+                            if len(products) >= 250 and page < 100:
+                                queue.appendleft(f'{feed.split("?")[0]}?limit=250&page={page+1}')
+                    except (ValueError, TypeError, KeyError, AttributeError) as e:
+                        errors.append(f'invalid collection feed {u}: {e}')
+                    continue
                 if f.headers.get_content_type() not in ('text/html','application/xhtml+xml'):continue
                 p=Page();p.feed(f.read(4000000).decode('utf8','replace'))
-            seen.add(u)
+                resolved = f.geturl()
             for o in p.products:
-                x=extract(o,u,brand)
+                x=extract(o,resolved,brand)
                 if x:records.append(x)
             # Prioritize product detail links over generic navigation.
             for href,label in sorted(p.links,key=lambda pair:('/products/' not in pair[0], '1:64' not in pair[1])):
-                v=up.urljoin(u,href).split('#')[0]
-                if useful(v) and host(v)==host(base) and v not in seen and v not in queue and re.search(r'product|catalog|collection|release|archive|page=|1-64|1:64',v+' '+label,re.I):queue.append(v)
-        except Exception as e:
+                v=up.urljoin(resolved,href).split('#')[0]
+                if (useful(v) and origin(v)==origin(base) and v not in seen and v not in missing
+                        and v not in queue and robot.can_fetch(ua,v)
+                        and re.search(r'product|catalog|collection|release|archive|page=|1-64|1:64',v+' '+label,re.I)):
+                    queue.append(v)
+        except HTTPError as e:
             errors.append(str(e))
-            if '403' in str(e) or '429' in str(e):break
-    return dict(queue=queue[:3000],seen=sorted(seen),records=records,errors=errors,attempts=attempts)
+            if e.code == 404:
+                missing.add(u)
+                path = up.urlsplit(u).path.rstrip('/')
+                alternatives = [*seed.get('fallbacks', []), path.rpartition('/')[0] or '/']
+                recoveries[u] = []
+                for alternative in reversed(alternatives):
+                    v = up.urljoin(base, alternative)
+                    if (useful(v) and origin(v) == origin(base) and v not in seen and v not in missing
+                            and robot.can_fetch(ua, v)):
+                        if v not in queue:
+                            queue.appendleft(v)
+                        recoveries[u].insert(0, v)
+            elif e.code in (403, 429) or e.code >= 500:
+                queue.appendleft(u)
+                break
+        except (URLError, OSError) as e:
+            errors.append(str(e))
+            queue.appendleft(u)
+            break
+    return snapshot()
+def migrate(state):
+    """Import prior crawl state and candidate queues without losing conflicting evidence."""
+    stored = {}
+    legacy = [*state.pop('backlog', []), *state.pop('shadow_candidates', [])]
+    legacy.extend(record for source in state.get('sources', {}).values()
+                  for record in source.pop('records', []))
+    for record in [*state.get('candidates', {}).values(), *legacy]:
+        if not all(record.get(k) for k in ('manufacturer', 'productCode', 'name', 'sourceUrl')):
+            state.setdefault('unmapped_backlog', []).append(record)
+            continue
+        key = (candidate_id(record), exact(record['name']), record['sourceUrl'])
+        stored[json.dumps(key)] = record
+    state.update(version=2, candidates=stored)
+    return state
+
+
+def import_backlog(path, state):
+    with pathlib.Path(path).open(newline='', encoding='utf-8-sig') as stream:
+        reader = csv.DictReader(stream)
+        fields = ('Manufacturer', 'Product Code', 'Model Name', 'Color/Variant', 'Source URL')
+        if not set(fields).issubset(reader.fieldnames or []):
+            raise ValueError('Missing V6.5 backlog columns')
+        leads = state.setdefault('legacy_leads', {})
+        for row in reader:
+            key = json.dumps([row[field] for field in fields])
+            leads.setdefault(key, row)
+
+
 def run(master,seeds,state):
     assert isinstance(master,list) and master and len({x['id'] for x in master})==len(master)
-    old=state.get('sources',{}); ordered=sorted(seeds,key=lambda s:(old.get(s['url'],{}).get('rounds',0)>0,-old.get(s['url'],{}).get('yield',0),old.get(s['url'],{}).get('rounds',0)))
-    selected=ordered[:4];records=[];stats={}
+    state = migrate(state)
+    old = state.setdefault('sources', {})
+    round_number = state.get('round', 0) + 1
+    ordered = sorted(seeds, key=lambda s: (old.get(s['url'], {}).get('last_round', 0),
+                                          old.get(s['url'], {}).get('rounds', 0), s['url']))
+    selected = []
+    origins = set()
+    for seed in ordered:
+        if host(seed['url']) not in origins and len(selected) < 4:
+            selected.append(seed)
+            origins.add(host(seed['url']))
+    records=[];stats={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         jobs=[pool.submit(crawl,s,old.get(s['url'],{}),32 if old.get(s['url'],{}).get('yield',0)>0 else 24) for s in selected]
         for s,j in zip(selected,jobs):
             result=j.result();records.extend(result.pop('records'));prior=old.get(s['url'],{})
             result['rounds']=prior.get('rounds',0)+1
+            result['last_round'] = round_number
             result['yield']=0
-            old[s['url']]=result;stats[s['url']]={'attempts':result['attempts'],'errors':result['errors']}
-    candidates,reasons=compare(records,master)
+            old[s['url']]=result
+            stats[s['url']] = {key: result[key] for key in ('attempts', 'errors', 'recoveries')}
+    current_candidates, _ = compare(records, master)
+    state['backlog'] = records
+    migrate(state)
+    candidates,reasons=compare(state['candidates'].values(),master)
     for s in selected:
-        old[s['url']]['yield']=sum(host(x['sourceUrl'])==host(s['url']) for x in candidates)/max(1,old[s['url']]['attempts'])
-    return {'master_count':len(master),'extracted':len(records),'shadow_candidates':candidates,'rejections':reasons,'sources':stats,'published':0,'mode':'shadow'}, {'sources':old}
+        old[s['url']]['yield']=sum(exact(x['manufacturer']) == exact(s['brand'])
+                                  and origin(x['sourceUrl']) == origin(s['url'])
+                                  for x in current_candidates)/max(1,old[s['url']]['attempts'])
+    state['round'] = round_number
+    return {'master_count':len(master),'extracted':len(records),'shadow_candidates':candidates,
+            'stored_observations':len(state['candidates']), 'round':round_number,
+            'rejections':reasons,'sources':stats,'published':0,'mode':'shadow'}, state
+
+
+def atomic_json(path, value):
+    target = pathlib.Path(path)
+    pending = target.with_name(target.name + '.tmp')
+    pending.write_text(json.dumps(value, indent=2) + '\n', encoding='utf-8')
+    pending.replace(target)
 def test():
     o={'name':'1:64 Ford GT Red','sku':'ABC123','brand':'Example','url':'/products/abc'}
     x=extract(o,'https://example.com/catalog','Example');assert x
@@ -133,10 +299,15 @@ def test():
     assert redirect.redirect_request(req,None,301,'',{},'https://example.com/private') is None
     print('13 regression assertions passed')
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--test',action='store_true');p.add_argument('--master');p.add_argument('--seeds');p.add_argument('--state',default='v7-state.json');p.add_argument('--report',default='v7-report.json');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--test',action='store_true');p.add_argument('--master');p.add_argument('--seeds');p.add_argument('--backlog');p.add_argument('--state',default='v7-state.json');p.add_argument('--report',default='v7-report.json');a=p.parse_args()
     if a.test:test()
     else:
-        load=lambda f:json.loads(pathlib.Path(f).read_text())
+        load=lambda f:json.loads(pathlib.Path(f).read_text(encoding='utf-8-sig'))
         state=load(a.state) if pathlib.Path(a.state).exists() else {}
+        if a.backlog:
+            import_backlog(a.backlog, state)
         report,state=run(load(a.master),load(a.seeds),state)
-        pathlib.Path(a.state).write_text(json.dumps(state,indent=2));pathlib.Path(a.report).write_text(json.dumps(report,indent=2));print(json.dumps({k:v for k,v in report.items() if k!='shadow_candidates'}))
+        report['migrated_leads'] = len(state.get('legacy_leads', {}))
+        atomic_json(a.state, state)
+        atomic_json(a.report, report)
+        print(json.dumps({k:v for k,v in report.items() if k!='shadow_candidates'}))

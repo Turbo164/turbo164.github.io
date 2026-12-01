@@ -6,24 +6,69 @@ on:
     paths: ['research-v7/**', '.github/workflows/research-v7-shadow.yml']
 permissions:
   contents: read
+  actions: read
+concurrency:
+  group: turbo164-v7-shadow
+  cancel-in-progress: false
 jobs:
   shadow:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Restore V7 checkpoint
+        id: checkpoint
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            v7-state.json
+            v7-paired.json
+          key: v7-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: v7-checkpoint-
+      - name: Recover checkpoint from latest successful shadow artifact
+        if: steps.checkpoint.outputs.cache-matched-key == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          prior=$(gh run list --workflow research-v7-shadow.yml --branch research-v7-rebuild --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$prior" ]; then
+            mkdir -p /tmp/v7-previous
+            if gh run download "$prior" -n v7-shadow-report -D /tmp/v7-previous; then
+              for file in v7-state.json v7-paired.json; do
+                if [ -s "/tmp/v7-previous/$file" ]; then cp "/tmp/v7-previous/$file" "$file"; fi
+              done
+            fi
+          fi
       - name: Regression tests
-        run: python research-v7/engine.py --test
-      - name: Retrieve authoritative catalog
+        run: |
+          python research-v7/engine.py --test
+          python -m unittest discover -s research-v7 -v
+      - name: Retrieve catalog and read-only V6.5 checkpoint
         run: |
           git fetch origin main
+          echo "MASTER_SHA=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
           git show FETCH_HEAD:catalog.json > /tmp/master.json
+          git fetch origin turbo164-research-state
+          git show FETCH_HEAD:research/cumulative-master.csv > /tmp/v6-backlog.csv
+          mkdir -p v6-history
+          git archive FETCH_HEAD research/run-history | tar -x -C v6-history --strip-components=2
       - name: Shadow research only
-        run: python research-v7/engine.py --master /tmp/master.json --seeds research-v7/sources.json
+        run: python research-v7/engine.py --master /tmp/master.json --seeds research-v7/sources.json --backlog /tmp/v6-backlog.csv
+      - name: Record a paired comparison when a baseline is available
+        run: python research-v7/paired.py "$MASTER_SHA" "$GITHUB_RUN_ID"
+      - name: Save V7 checkpoint
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            v7-state.json
+            v7-paired.json
+          key: v7-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: v7-shadow-report
+          retention-days: 90
           path: |
             v7-report.json
             v7-state.json
+            v7-paired.json

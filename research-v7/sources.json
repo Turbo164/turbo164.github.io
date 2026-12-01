@@ -1,18 +1,26 @@
 [
   {
     "brand": "Tarmac Works",
-    "url": "https://www.tarmacworks.com/collections/1-64-scale"
+    "url": "https://www.tarmacworks.com/collections/1-64-scale",
+    "shopify": true,
+    "fallbacks": ["/collections/all"]
   },
   {
     "brand": "Kaido House",
-    "url": "https://www.kaidohouse.com/collections/diecast"
+    "url": "https://www.kaidohouse.com/collections/diecast",
+    "shopify": true,
+    "fallbacks": ["/collections/all"]
   },
   {
     "brand": "Auto World",
-    "url": "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+    "url": "https://www.autoworldstore.com/collections/auto-world-1-64-scale",
+    "shopify": true,
+    "fallbacks": ["/collections/diecast"]
   },
   {
     "brand": "Johnny Lightning",
-    "url": "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
+    "url": "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale",
+    "shopify": true,
+    "fallbacks": ["/collections/die-cast-1"]
   }
 ]

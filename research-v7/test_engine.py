@@ -1,0 +1,105 @@
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from email.message import Message
+from io import BytesIO
+from pathlib import Path
+from unittest.mock import Mock, patch
+from urllib.error import HTTPError
+
+import engine
+from paired import pair
+
+
+class Response(BytesIO):
+    def __init__(self, url, body, content_type):
+        super().__init__(body.encode())
+        self.url = url
+        self.headers = Message()
+        self.headers['Content-Type'] = content_type
+
+    def geturl(self):
+        return self.url
+
+
+class RecoveryTests(unittest.TestCase):
+    def test_two_rounds_recover_and_retain_candidates(self):
+        root = 'https://example.com'
+        base = root + '/collections/removed'
+        fallback = root + '/collections/models'
+        requested = []
+
+        def open_page(request, timeout):
+            url = request.full_url
+            requested.append(url)
+            if url.endswith('/robots.txt'):
+                return Response(url, 'User-agent: *\nDisallow: /private\n', 'text/plain')
+            if url == base:
+                raise HTTPError(url, 404, 'Not Found', None, None)
+            if url in (fallback, root + '/collections'):
+                return Response(url, '''<script type="application/ld+json">
+                    {"@type":"ProductGroup","name":"1:64 Ford GT","brand":"Example",
+                     "hasVariant":[{"@type":"Product","sku":"AB-1","color":"Red"},
+                                   {"@type":"Product","sku":"AB1","color":"Blue"}]}
+                    </script>''', 'text/html')
+            self.fail(f'Unexpected fetch: {url}')
+
+        seeds = [{'brand': 'Example', 'url': base,
+                  'fallbacks': ['/private', 'https://external.example/', '/collections/models']}]
+        with patch.object(engine.ur, 'build_opener', return_value=Mock(open=open_page)), patch.object(engine.time, 'sleep'):
+            first, state = engine.run([{'id': 'master'}], seeds, {})
+            second, _ = engine.run([{'id': 'master'}], seeds, state)
+        self.assertEqual(requested.count(base), 1)
+        self.assertEqual(len(first['shadow_candidates']), 2)
+        self.assertEqual(first['shadow_candidates'], second['shadow_candidates'])
+        self.assertEqual(second['extracted'], 0)
+
+    def test_bulk_feed_preserves_variant_and_sku(self):
+        feed = {'products': [{'handle': 'ford-gt', 'vendor': 'Example', 'title': '1:64 Ford GT',
+                              'variants': [{'id': 1, 'sku': 'AB-1', 'title': 'Red'},
+                                           {'id': 2, 'sku': 'AB-1', 'title': 'Blue'}]}]}
+        records = list(engine.shopify_products(feed, 'https://example.com/collections/v', 'Example'))
+        remaining, _ = engine.compare(records, [{'id': 'old', **{
+            'manufacturer': 'Example', 'number': 'AB-1', 'variant': 'Red'}}])
+        self.assertEqual([r['variant'] for r in remaining], ['Blue'])
+        self.assertTrue(remaining[0]['sourceUrl'].endswith('?variant=2'))
+        self.assertEqual(len({r['id'] for r in records}), 2)
+
+    def test_unverified_backlog_is_idempotent(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'backlog.csv'
+            path.write_text('Manufacturer,Product Code,Model Name,Color/Variant,Source URL\n'
+                            'Example,ABC,Car,Red,https://example.com/car\n', encoding='utf-8')
+            state = {}
+            engine.import_backlog(path, state)
+            engine.import_backlog(path, state)
+        self.assertEqual(len(state['legacy_leads']), 1)
+        self.assertEqual(engine.migrate(state)['candidates'], {})
+
+    def test_rotation_reaches_all_sources_on_shared_host(self):
+        seeds = [{'brand': str(i), 'url': f'https://example.com/{i}'} for i in range(5)]
+        state = {}
+        with patch.object(engine, 'crawl', return_value=None) as crawl:
+            crawl.side_effect = lambda *args: dict(records=[], attempts=1, errors=[], recoveries={})
+            for _ in seeds:
+                _, state = engine.run([{'id': 'master'}], seeds, state)
+        self.assertEqual(set(state['sources']), {s['url'] for s in seeds})
+
+    def test_pairs_require_fresh_unique_baseline_and_matching_catalog(self):
+        now = datetime.now(timezone.utc)
+        coverage = {
+            'version': '6.5', 'research_status': 'completed', 'publication_step_outcome': 'success',
+            'catalog_master_commit': 'master', 'run_id': 'baseline',
+            'report_completed_at': (now - timedelta(hours=1)).isoformat(),
+        }
+        report = {'sources': {'example': {'attempts': 1}}, 'extracted': 0, 'shadow_candidates': []}
+        baseline = [{'coverage': coverage}]
+        self.assertEqual(pair(report, baseline, [], 'new-master', 'shadow', now), [])
+        self.assertEqual(pair(report, baseline, [], 'master', 'shadow', now + timedelta(hours=4)), [])
+        ledger = pair(report, baseline, [], 'master', 'shadow', now)
+        self.assertEqual(ledger[0]['round'], 1)
+        self.assertEqual(pair(report, baseline, ledger, 'master', 'other', now), ledger)
+
+
+if __name__ == '__main__':
+    unittest.main()
