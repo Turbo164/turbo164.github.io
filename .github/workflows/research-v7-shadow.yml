@@ -1,0 +1,28 @@
+name: V7 isolated shadow test
+on:
+  push:
+    branches: [research-v7-rebuild]
+    paths: ['research-v7/**', '.github/workflows/research-v7-shadow.yml']
+permissions:
+  contents: read
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regression tests
+        run: python research-v7/engine.py --test
+      - name: Retrieve authoritative catalog
+        run: |
+          git fetch origin main
+          git show FETCH_HEAD:catalog.json > /tmp/master.json
+      - name: Shadow research only
+        run: python research-v7/engine.py --master /tmp/master.json --seeds research-v7/sources.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v7-shadow-report
+          path: |
+            v7-report.json
+            v7-state.json
