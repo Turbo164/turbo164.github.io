@@ -1,16 +1,16 @@
 {
-  "time": "2026-12-01T08:36:19.614891+07:00",
+  "time": "2026-12-01T09:17:53.819706+07:00",
   "pilot_only": false,
   "version": "6.5",
-  "catalog_master_commit": "3c157955b0bd417413b6e26a791c5c09bacb0adb",
+  "catalog_master_commit": "0edf22ac211130ef417ef04903c07f021ad4cfb9",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 52,
+  "new_leads": 0,
   "historical_master_present": false,
   "cumulative_count": 6815,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1219,
+  "elapsed_research_seconds": 1400,
   "catalog_count": 599,
   "lead_count": 6815,
   "sources": [
@@ -112,15 +112,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
+      1,
       0,
       "product links",
-      39
+      45
     ],
     [
       "wholesale",
-      "no parseable product links",
-      42
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      40
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      48
     ],
     [
       "hobbysearch",
@@ -130,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1978guide.html",
+      "https://southtexasdiecast.com/hwguide/1985guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1979guide.html",
+      "https://southtexasdiecast.com/hwguide/1986guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
+      "https://southtexasdiecast.com/hwguide/1987guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980guide.html",
+      "https://southtexasdiecast.com/hwguide/1988guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1981guide.html",
+      "https://southtexasdiecast.com/hwguide/1989guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1982guide.html",
+      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
       0
     ],
     [
@@ -182,57 +249,123 @@
     ],
     [
       "adaptive",
-      "alternative skipped",
-      "https://www.amiami.com/eng/",
-      "robots disallows"
-    ],
-    [
-      "adaptive",
       "alternative inspected",
-      "https://www.hlj.com/",
+      "https://hotdc.sg/products/90a0c57d-bc12-4365-bc56-e5923bfb6444",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://hotdc.sg/",
-      6
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.modelcarworld.com/en/",
-      "robots disallows"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.diecastsociety.com/",
-      "robots disallows"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.hobbydb.com/",
-      "robots disallows"
+      "https://hotdc.sg/products/e14fabb1-02e8-4f10-8693-1e027515efe7",
+      0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/",
-      26
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.diecastgarage.org/",
-      "robots disallows"
+      "https://hotdc.sg/products/2361d660-2f71-4432-8b0e-1b7541c00477",
+      0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.tiny.com.hk/",
-      20
+      "https://hotdc.sg/products/46c4e583-6dd4-4805-87f3-c978783cb2e0",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://hotdc.sg/products/d3edf9ad-a321-4531-b1eb-cbbdbc980df8",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://hotdc.sg/products/3b93713d-dd52-4124-8e45-3c3a343e08e0",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/",
+      0
     ],
     [
       "V6.1",
@@ -244,7 +377,7 @@
     [
       "V4.1",
       "new page inspections",
-      52,
+      0,
       "pending accessible queue exhausted"
     ],
     [
@@ -302,6 +435,13 @@
       0
     ],
     [
+      "official structured verification",
+      "attempted",
+      30,
+      "exact records",
+      0
+    ],
+    [
       "V5.1",
       "unique official candidates for final review",
       120,
@@ -319,12 +459,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46554170448",
+  "run_id": "46559965816",
   "run_attempt": "1",
-  "commit": "3c157955b0bd417413b6e26a791c5c09bacb0adb",
+  "commit": "0edf22ac211130ef417ef04903c07f021ad4cfb9",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-01T01:56:39.328463+00:00"
+  "report_completed_at": "2026-12-01T02:41:14.633954+00:00"
 }
