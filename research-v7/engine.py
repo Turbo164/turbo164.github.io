@@ -58,15 +58,25 @@ def compare(records,master):
         if key in ids or pair in codes or (pair[0],norm(x['name'])) in names:reasons['existing']+=1;continue
         out.append(x)
     return out,dict(reasons)
-class NoRedirect(ur.HTTPRedirectHandler):
-    def redirect_request(self,*a,**k):return None
+class SafeRedirect(ur.HTTPRedirectHandler):
+    def __init__(self,robot,base,ua):
+        self.robot=robot;self.base=base;self.ua=ua
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        if not useful(newurl) or up.urlsplit(newurl).netloc!=up.urlsplit(self.base).netloc or not self.robot.can_fetch(self.ua,newurl):
+            return None
+        time.sleep(max(2,self.robot.crawl_delay(self.ua) or 0))
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 def crawl(seed,previous,budget):
     brand=seed['brand'];base=seed['url'];ua='Turbo164Research/7.0 (+https://turbo164.github.io/)'
-    opener=ur.build_opener(NoRedirect()); robot=rp.RobotFileParser()
+    robot=rp.RobotFileParser()
+    class NoRedirect(ur.HTTPRedirectHandler):
+        def redirect_request(self,*a,**k):return None
+    opener=ur.build_opener(NoRedirect())
     queue=list(dict.fromkeys(previous.get('queue',[])+[base])); seen=set(previous.get('seen',[])); records=[];errors=[];attempts=0
     try:
         with opener.open(ur.Request(up.urljoin(base,'/robots.txt'),headers={'User-Agent':ua}),timeout=15) as f:robot.parse(f.read(500000).decode('utf8','replace').splitlines())
     except Exception as e:return dict(queue=queue,seen=list(seen),records=[],errors=['robots unavailable: '+str(e)],attempts=0)
+    opener=ur.build_opener(SafeRedirect(robot,base,ua))
     while queue and attempts<budget:
         u=queue.pop(0)
         if u in seen or not useful(u) or host(u)!=host(base) or not robot.can_fetch(ua,u):continue
@@ -80,7 +90,8 @@ def crawl(seed,previous,budget):
             for o in p.products:
                 x=extract(o,u,brand)
                 if x:records.append(x)
-            for href,label in p.links:
+            # Prioritize product detail links over generic navigation.
+            for href,label in sorted(p.links,key=lambda pair:('/products/' not in pair[0], '1:64' not in pair[1])):
                 v=up.urljoin(u,href).split('#')[0]
                 if useful(v) and host(v)==host(base) and v not in seen and v not in queue and re.search(r'product|catalog|collection|release|archive|page=|1-64|1:64',v+' '+label,re.I):queue.append(v)
         except Exception as e:
@@ -92,7 +103,7 @@ def run(master,seeds,state):
     old=state.get('sources',{}); ordered=sorted(seeds,key=lambda s:(old.get(s['url'],{}).get('rounds',0)>0,-old.get(s['url'],{}).get('yield',0),old.get(s['url'],{}).get('rounds',0)))
     selected=ordered[:4];records=[];stats={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        jobs=[pool.submit(crawl,s,old.get(s['url'],{}),8 if old.get(s['url'],{}).get('yield',0)>0 else 4) for s in selected]
+        jobs=[pool.submit(crawl,s,old.get(s['url'],{}),32 if old.get(s['url'],{}).get('yield',0)>0 else 24) for s in selected]
         for s,j in zip(selected,jobs):
             result=j.result();records.extend(result.pop('records'));prior=old.get(s['url'],{})
             result['rounds']=prior.get('rounds',0)+1
@@ -113,7 +124,14 @@ def test():
     assert compare([x],[{'id':'old','manufacturer':'Example','number':'ABC123'}])[0]==[]
     assert compare([x,{**x,'name':'1:64 Ford GT Blue'}],[])[0]==[]
     assert len(compare([x,x],[])[0])==1
-    print('9 regression assertions passed')
+    assert not useful('http://example.com/products/car')
+    assert not useful('https://example.com/cart')
+    robot=rp.RobotFileParser();robot.parse(['User-agent: *','Disallow: /private'])
+    redirect=SafeRedirect(robot,'https://example.com/','Turbo164Research')
+    req=ur.Request('https://example.com/')
+    assert redirect.redirect_request(req,None,301,'',{},'https://other.example/product') is None
+    assert redirect.redirect_request(req,None,301,'',{},'https://example.com/private') is None
+    print('13 regression assertions passed')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--test',action='store_true');p.add_argument('--master');p.add_argument('--seeds');p.add_argument('--state',default='v7-state.json');p.add_argument('--report',default='v7-report.json');a=p.parse_args()
     if a.test:test()
