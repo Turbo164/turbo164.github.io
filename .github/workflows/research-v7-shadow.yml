@@ -1,5 +1,6 @@
 name: V7 isolated shadow test
 on:
+  workflow_dispatch:
   push:
     branches: [research-v7-rebuild]
     paths: ['research-v7/**', '.github/workflows/research-v7-shadow.yml']
