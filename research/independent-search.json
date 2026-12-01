@@ -300046,5 +300046,9 @@
   "https://hotdc.sg|M2 Machines|36000-HS02": {
     "checked": "2026-12-01T05:58:21.225041+07:00",
     "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|SpecCast|UBC058": {
+    "checked": "2026-12-01T06:56:22.632219+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }
