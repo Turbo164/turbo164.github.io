@@ -300054,5 +300054,9 @@
   "https://hotdc.sg|SpecCast|UBC057": {
     "checked": "2026-12-01T08:15:13.362230+07:00",
     "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|SpecCast|UBC049": {
+    "checked": "2026-12-01T08:36:19.614891+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }

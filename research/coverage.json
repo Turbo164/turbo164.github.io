@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-01T08:15:13.362230+07:00",
+  "time": "2026-12-01T08:36:19.614891+07:00",
   "pilot_only": false,
   "version": "6.5",
-  "catalog_master_commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
+  "catalog_master_commit": "3c157955b0bd417413b6e26a791c5c09bacb0adb",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 52,
   "historical_master_present": false,
-  "cumulative_count": 6763,
+  "cumulative_count": 6815,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1243,
+  "elapsed_research_seconds": 1219,
   "catalog_count": 599,
-  "lead_count": 6763,
+  "lead_count": 6815,
   "sources": [
     [
       "Ignition Model",
@@ -55,14 +55,14 @@
       "https://www.modelcarshouston.com/collections/mini-gt"
     ],
     [
-      "PGM",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pgm"
-    ],
-    [
       "INNO64",
       "exhausted collection cooldown",
       "https://www.modelcarshouston.com/collections/inno64"
+    ],
+    [
+      "PGM",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/pgm"
     ],
     [
       "Auto World",
@@ -92,160 +92,147 @@
     [
       "Hot Wheels",
       "blocked",
-      "robots disallows"
+      "adaptive skip: blocked source"
     ],
     [
       "Matchbox",
       "blocked",
-      "robots disallows"
+      "adaptive skip: blocked source"
     ],
     [
       "Tomica",
       "blocked",
-      "robots disallows"
+      "adaptive skip: blocked source"
     ],
     [
       "Majorette",
       "blocked",
-      "robots disallows"
+      "adaptive skip: blocked source"
     ],
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       39
     ],
     [
       "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
+      "no parseable product links",
       42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      45
     ],
     [
       "hobbysearch",
       "blocked",
-      "HTTP Error 403: Forbidden"
+      "adaptive skip: blocked source"
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1969guide.html",
+      "https://southtexasdiecast.com/hwguide/1976guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970_1979_guide.html",
+      "https://southtexasdiecast.com/hwguide/1977guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970guide.html",
+      "https://southtexasdiecast.com/hwguide/1978guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1971guide.html",
+      "https://southtexasdiecast.com/hwguide/1979guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1972guide.html",
+      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1973guide.html",
+      "https://southtexasdiecast.com/hwguide/1980guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1974guide.html",
+      "https://southtexasdiecast.com/hwguide/1981guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1975guide.html",
+      "https://southtexasdiecast.com/hwguide/1982guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive index pages",
       98
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.amiami.com/eng/",
+      "robots disallows"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.hlj.com/",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://hotdc.sg/",
+      6
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.modelcarworld.com/en/",
+      "robots disallows"
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.diecastsociety.com/",
+      "robots disallows"
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.hobbydb.com/",
+      "robots disallows"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/",
+      26
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.diecastgarage.org/",
+      "robots disallows"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/",
+      20
     ],
     [
       "V6.1",
@@ -257,7 +244,7 @@
     [
       "V4.1",
       "new page inspections",
-      0,
+      52,
       "pending accessible queue exhausted"
     ],
     [
@@ -326,18 +313,18 @@
       "historical master available",
       false,
       "combined records",
-      6763,
+      6815,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46551808621",
+  "run_id": "46554170448",
   "run_attempt": "1",
-  "commit": "e852cae7ab2914a69379aaf3d94d3fc1155a3ed8",
+  "commit": "3c157955b0bd417413b6e26a791c5c09bacb0adb",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-01T01:35:56.976208+00:00"
+  "report_completed_at": "2026-12-01T01:56:39.328463+00:00"
 }

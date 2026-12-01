@@ -474,10 +474,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 5,
-  "v61 extra last wholesale": "37162fad4777de97a7936ffe79a17487efb5c826b264bd68e2715438886bafaa",
-  "v61 extra wholesale": 41,
-  "v61 historical cursor": 13,
+  "collection_rotation": 6,
+  "v61 extra last wholesale": "090ad3ce8cc11d001cd9933144b5b14f1d25884a7fb6585160d66efe0cfadacb",
+  "v61 extra wholesale": 1,
+  "v61 historical cursor": 21,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -519,7 +519,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1474,
+  "wholesale search cursor": 1475,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 15,
   "Panzerkampf verify cursor": 0,
@@ -674,7 +674,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 84,
-  "v63_retailer_rotation": 2,
+  "v63_retailer_rotation": 3,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -746,5 +746,140 @@
     "https://kaidohouse.com/": {
       "checked": "2026-11-29T17:35:24.619996+07:00"
     }
-  }
+  },
+  "adaptive_blocked_sources": {
+    "hotwheels.fandom.com": {
+      "reason": "Previously documented access restriction",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "matchbox.fandom.com": {
+      "reason": "Previously documented access restriction",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "tomica.fandom.com": {
+      "reason": "Previously documented access restriction",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "majorette.fandom.com": {
+      "reason": "Previously documented access restriction",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.1999.co.jp": {
+      "reason": "Previously documented access restriction",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.amiami.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.modelcarworld.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.diecastsociety.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.hobbydb.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    },
+    "www.diecastgarage.org": {
+      "reason": "robots disallows",
+      "checked": "2026-12-01T08:36:19.614891+07:00"
+    }
+  },
+  "adaptive_source_registry": {
+    "https://www.amiami.com/eng/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "error": "robots disallows"
+    },
+    "https://www.hlj.com/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "new_leads": 0
+    },
+    "https://hotdc.sg/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "new_leads": 6
+    },
+    "https://www.modelcarworld.com/en/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "error": "robots disallows"
+    },
+    "https://www.diecastsociety.com/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "error": "robots disallows"
+    },
+    "https://www.hobbydb.com/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "error": "robots disallows"
+    },
+    "https://www.1stopdiecast.com/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "new_leads": 26
+    },
+    "https://www.diecastgarage.org/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "error": "robots disallows"
+    },
+    "https://www.tiny.com.hk/": {
+      "checked": "2026-12-01T08:36:19.614891+07:00",
+      "new_leads": 20
+    }
+  },
+  "adaptive_source_queue": [
+    "https://hotdc.sg/products/90a0c57d-bc12-4365-bc56-e5923bfb6444",
+    "https://hotdc.sg/products/e14fabb1-02e8-4f10-8693-1e027515efe7",
+    "https://hotdc.sg/products/2361d660-2f71-4432-8b0e-1b7541c00477",
+    "https://hotdc.sg/products/46c4e583-6dd4-4805-87f3-c978783cb2e0",
+    "https://hotdc.sg/products/d3edf9ad-a321-4531-b1eb-cbbdbc980df8",
+    "https://hotdc.sg/products/3b93713d-dd52-4124-8e45-3c3a343e08e0",
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/",
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/",
+    "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/",
+    "https://www.tiny.com.hk/locale/en-US/category/164",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640205",
+    "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---LAND-ROVER-DEFENDER-90-%222000000%22-Pcs-Edition-610202001",
+    "https://www.tiny.com.hk/locale/en-US/product/AR-box-164---Land-Rover-110-%22Camel-Trophy%22-Support-Unit-Borneo-2026-Beijing-HEC-Presentat-610315101",
+    "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---BMW-M3-E30---Black-630101011",
+    "https://www.tiny.com.hk/locale/en-US/product/640010001",
+    "https://www.tiny.com.hk/locale/en-US/product/INNO-164---LIBERTY-WALK-COUNTACH---With-Chase-Car-IN64-LBCOUNTACH-01",
+    "https://www.tiny.com.hk/locale/en-US/product/IN64-A90DP-GBLACK",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640344",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640362",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640450",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640436",
+    "https://www.tiny.com.hk/locale/en-US/product/PR640267",
+    "https://www.tiny.com.hk/locale/en-US/product/IN64-LBMIURA-01",
+    "https://www.tiny.com.hk/locale/en-US/product/POPRACE-164---PANDEM-E30-TOURING-PR640613",
+    "https://www.tiny.com.hk/locale/en-US/product/POPRACE-164---LB-SUPER-SILHOUETTE-RX7-FD3S-PR640615",
+    "https://www.tiny.com.hk/locale/en-US/product/POPRACE-164---PANDEM-S15-PURPLE-PR640624",
+    "https://www.tiny.com.hk/locale/en-US/product/POPRACE-164---OYOTA-SUPRA-MAX-ORIDO-RED-PR640626",
+    "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011",
+    "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001"
+  ],
+  "Unknown manufacturer verify cursor": 0
 }
