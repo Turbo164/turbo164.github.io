@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-02T00:56:27.434548+07:00",
+  "time": "2026-12-02T02:50:22.110570+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 1,
   "historical_master_present": false,
-  "cumulative_count": 6871,
+  "cumulative_count": 6872,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1307,
+  "elapsed_research_seconds": 1294,
   "catalog_count": 599,
-  "lead_count": 6871,
+  "lead_count": 6872,
   "sources": [
     [
       "Ignition Model",
@@ -67,12 +67,12 @@
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
     ],
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "https://www.autoworldstore.com/collections/diecast"
     ],
     [
       "Johnny Lightning",
@@ -112,82 +112,15 @@
     [
       "wholesale",
       "new listing leads",
-      31,
+      41,
       0,
       "product links",
-      47
+      38
     ],
     [
       "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
-      39
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
+      "no parseable product links",
       42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      45
     ],
     [
       "hobbysearch",
@@ -197,49 +130,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/s_guide.html",
+      "https://southtexasdiecast.com/hwguide/w_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/wheelguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_guide.html",
+      "https://southtexasdiecast.com/hwguide/x_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/treasurehuntset.html",
+      "https://southtexasdiecast.com/hwguide/y_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/u_guide.html",
+      "https://southtexasdiecast.com/hwguide/z_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/v_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/1900_1939_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/v_guide.html",
+      "https://southtexasdiecast.com/hwguide/1940_1949_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/w_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/1950_1959_guide.html",
       0
     ],
     [
@@ -250,121 +183,121 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/default.asp",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/MGT01252-BL.jpg",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/597346-XX3-1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/MGT01252-BL_1.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/MGT01256-BL.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/KHMG313.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/MGT01256-BLO.jpg",
+      "https://www.tiny.com.hk/locale/en-US/product/Trends-Hobby-Diecast-164-Porsche-911-GT3-R--LeMans-24H-2024-92-241084L",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/basket.asp",
+      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Land-Rover-Defender-110-Heritage-Edition-2015-Green-610304001",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/default.asp",
+      "https://www.tiny.com.hk/locale/en-US/product/AR-Box-x-Tenmil-164---RUF-SCR-2018-911-SC-2025-CTE-Edition---Irish-Green-680201021",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/locale/en-US/product/INNO-164---Pandem-Rocket-Bunny-%22Pocket-Bunny-R34%22-IN64-R34PBTASMY26",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/ItemTable.aspx?netcatid=e020e2ce-2f08-4bf0-b2ff-f4af9d6e4ab9&corpname=tiny",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011",
+      1
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011#",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001#",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/31500-HS96.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/31500-HS96O.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/6K0000301.1.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/6K0000301.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/basket.asp",
+      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/JMM99.jpg",
       0
     ],
     [
@@ -377,7 +310,7 @@
     [
       "V4.1",
       "new page inspections",
-      0,
+      1,
       "pending accessible queue exhausted"
     ],
     [
@@ -453,18 +386,18 @@
       "historical master available",
       false,
       "combined records",
-      6871,
+      6872,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46708905244",
+  "run_id": "46730820344",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-01T18:18:15.016408+00:00"
+  "report_completed_at": "2026-12-01T20:11:56.273480+00:00"
 }

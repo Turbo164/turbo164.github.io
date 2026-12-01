@@ -48572,5 +48572,10 @@
     "checked": "2026-12-01T20:53:54.950597+07:00",
     "method": "product-json-v43",
     "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.tiny.com.hk/locale/zh-CHT/category/164": {
+    "checked": "2026-12-02T02:50:22.110570+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
   }
 }
