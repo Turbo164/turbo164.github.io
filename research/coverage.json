@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-02T02:50:22.110570+07:00",
+  "time": "2026-12-02T04:51:18.249317+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 1,
+  "new_leads": 2,
   "historical_master_present": false,
-  "cumulative_count": 6872,
+  "cumulative_count": 6874,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1294,
+  "elapsed_research_seconds": 1333,
   "catalog_count": 599,
-  "lead_count": 6872,
+  "lead_count": 6874,
   "sources": [
     [
       "Ignition Model",
@@ -112,15 +112,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
-      0,
+      1,
+      2,
       "product links",
-      38
+      45
     ],
     [
       "wholesale",
-      "no parseable product links",
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
       42
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      48
     ],
     [
       "hobbysearch",
@@ -130,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/w_guide.html",
+      "https://southtexasdiecast.com/hwguide/1960_1969_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/wheelguide.html",
+      "https://southtexasdiecast.com/hwguide/1968guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/x_guide.html",
+      "https://southtexasdiecast.com/hwguide/1969guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/y_guide.html",
+      "https://southtexasdiecast.com/hwguide/1970_1979_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/z_guide.html",
+      "https://southtexasdiecast.com/hwguide/1970guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1900_1939_guide.html",
+      "https://southtexasdiecast.com/hwguide/1971guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1940_1949_guide.html",
+      "https://southtexasdiecast.com/hwguide/1972guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1950_1959_guide.html",
+      "https://southtexasdiecast.com/hwguide/1973guide.html",
       0
     ],
     [
@@ -183,134 +250,128 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/597346-XX3-1.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/KHMG328a.1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/basket.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/KHMG328.1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/KHMG313.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/Images/KHMG314.1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/Trends-Hobby-Diecast-164-Porsche-911-GT3-R--LeMans-24H-2024-92-241084L",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R32-ADVAN-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D314/Images/Images/KHMG314.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Land-Rover-Defender-110-Heritage-Edition-2015-Green-610304001",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/AR-Box-x-Tenmil-164---RUF-SCR-2018-911-SC-2025-CTE-Edition---Irish-Green-680201021",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/INNO-164---Pandem-Rocket-Bunny-%22Pocket-Bunny-R34%22-IN64-R34PBTASMY26",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/ItemTable.aspx?netcatid=e020e2ce-2f08-4bf0-b2ff-f4af9d6e4ab9&corpname=tiny",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011",
-      1
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011#",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001#",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/JMM99.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/Images/KHMG327.1.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-KAIDO-STAR-WITH-FLAMES-V1-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D327/Images/Images/KHMG327a.2.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/KHMG325.1.jpg",
       0
     ],
     [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      2,
       "exact listing details",
-      1852
+      1854
     ],
     [
       "V4.1",
       "new page inspections",
-      1,
+      2,
       "pending accessible queue exhausted"
     ],
     [
@@ -330,11 +391,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      1,
+      9,
       "wholesale SKU backlog",
-      1776,
+      1778,
       "new search records inspected",
-      1
+      9
     ],
     [
       "V4.7",
@@ -386,18 +447,18 @@
       "historical master available",
       false,
       "combined records",
-      6872,
+      6874,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46730820344",
+  "run_id": "46753402668",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-01T20:11:56.273480+00:00"
+  "report_completed_at": "2026-12-01T22:13:31.876872+00:00"
 }

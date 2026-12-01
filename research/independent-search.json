@@ -300098,5 +300098,49 @@
   "https://hotdc.sg|Majorette|212053172": {
     "checked": "2026-12-02T02:50:22.110570+07:00",
     "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|ERTL TOMY|45821": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://www.kaidohouse.com|Spark|64S151": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.modelcarshouston.com|Spark|64S151": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Spark|64S151": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Spark|64S151": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Spark|64S150": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.modelcarshouston.com|Spark|64S150": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Spark|64S150": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Spark|64S150": {
+    "checked": "2026-12-02T04:51:18.249317+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
   }
 }
