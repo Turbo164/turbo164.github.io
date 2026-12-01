@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+import json
 from datetime import datetime, timedelta, timezone
 from email.message import Message
 from io import BytesIO
@@ -64,6 +65,31 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual([r['variant'] for r in remaining], ['Blue'])
         self.assertTrue(remaining[0]['sourceUrl'].endswith('?variant=2'))
         self.assertEqual(len({r['id'] for r in records}), 2)
+
+    def test_shopify_detail_filters_bad_links_and_honors_robots(self):
+        root = 'https://example.com'
+        base = root + '/collections/models'
+        pages = {
+            root + '/robots.txt': ('User-agent: *\nDisallow: /products/blocked.js\n', 'text/plain'),
+            base + '/products.json?limit=250&page=1': ('{"products":[]}', 'application/json'),
+            base: ('<a href="twitter.com/example">Social</a>'
+                   '<a href="/products/valid">Car</a><a href="/products/blocked">Car</a>', 'text/html'),
+            root + '/products/valid.js': (json.dumps({
+                'vendor': 'Example', 'title': '1:64 Ford GT',
+                'variants': [{'id': 1, 'sku': 'AB-1', 'title': 'Red'}],
+            }), 'application/json'),
+            root + '/products/valid': ('', 'text/html'),
+            root + '/products/blocked': ('', 'text/html'),
+        }
+
+        def open_page(request, timeout):
+            body, kind = pages[request.full_url]
+            return Response(request.full_url, body, kind)
+
+        with patch.object(engine.ur, 'build_opener', return_value=Mock(open=open_page)), patch.object(engine.time, 'sleep'):
+            result = engine.crawl({'brand': 'Example', 'url': base, 'shopify': True}, {}, 8)
+        self.assertEqual([record['productCode'] for record in result['records']], ['AB-1'])
+        self.assertEqual(result['errors'], [])
 
     def test_unverified_backlog_is_idempotent(self):
         with tempfile.TemporaryDirectory() as directory:

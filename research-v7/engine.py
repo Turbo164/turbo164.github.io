@@ -70,10 +70,11 @@ def extract(o,source,brand):
     if isinstance(vendor,dict):vendor=vendor.get('name','')
     if not vendor or norm(vendor)!=norm(brand):return None
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{2,60}',sku):return None
-    if set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d+)',title))!={'64'}:return None
     if o.get('hasVariant'):return None
     variant = ' / '.join(value for key in ('variant', 'color', 'material', 'pattern', 'model')
                          if isinstance(value := o.get(key), str) and value.strip())
+    if set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d+)', title + ' ' + variant)) != {'64'}:
+        return None
     if re.search(r'\b(?:random|mystery|assortment|bundle|pack|set of|chance)\b',title,re.I):return None
     url=up.urljoin(source,str(o.get('url') or source))
     if not useful(url) or origin(url)!=origin(source):return None
@@ -98,7 +99,7 @@ def shopify_products(payload, source, brand):
                 'url': f'/products/{handle}?variant={variant_number}',
             }, source, brand)
             if record:
-                yield {**record, 'evidence': 'official collection feed with exact variant URL'}
+                yield {**record, 'evidence': 'official Shopify record with exact variant URL'}
 
 
 def compare(records,master):
@@ -134,7 +135,16 @@ def crawl(seed,previous,budget):
     opener=ur.build_opener(NoRedirect())
     feed_path = up.urlsplit(base).path.rstrip('/') + '/products.json' if seed.get('shopify') else None
     feed = up.urljoin(base, feed_path + '?limit=250&page=1') if feed_path else None
-    queue=collections.deque(dict.fromkeys(previous.get('queue',[])+[base]+([feed] if feed else [])))
+    detail_pattern = re.compile(r'(?:/collections/[\w-]+)?/products/([\w-]+)(\.js)?/?')
+    def crawlable(url):
+        path = up.urlsplit(url).path
+        if feed_path and '/products/' in path:
+            return bool(detail_pattern.fullmatch(path)) and origin(url) == origin(base)
+        if feed_path and '/collections/' in path:
+            return bool(re.fullmatch(r'/collections/[\w-]+(?:/products\.json)?/?', path)) and useful(url)
+        return useful(url)
+
+    queue=collections.deque(dict.fromkeys(([feed] if feed else [])+[base]+previous.get('queue',[])))
     seen=set(previous.get('seen',[]))
     missing=set(previous.get('missing', []))
     if previous.get('rounds', 0) and previous['rounds'] % 6 == 0:
@@ -154,12 +164,21 @@ def crawl(seed,previous,budget):
     opener=ur.build_opener(SafeRedirect(robot,base,ua))
     while queue and attempts<budget:
         u=queue.popleft()
-        if u in seen or u in missing or not useful(u) or origin(u)!=origin(base) or not robot.can_fetch(ua,u):continue
+        if u in seen or u in missing or not crawlable(u) or origin(u)!=origin(base) or not robot.can_fetch(ua,u):continue
         attempts+=1
         try:
             time.sleep(max(2,robot.crawl_delay(ua) or 0))
             with opener.open(ur.Request(u,headers={'User-Agent':ua,'Accept':'application/json,text/html,application/xhtml+xml'}),timeout=15) as f:
                 seen.add(u)
+                detail = detail_pattern.fullmatch(up.urlsplit(u).path) if feed_path else None
+                if detail and detail[2]:
+                    try:
+                        product = json.loads(f.read(2_000_000))
+                        records.extend(shopify_products({'products': [{**product, 'handle': detail[1]}]},
+                                                        f.geturl(), brand))
+                    except (ValueError, TypeError, AttributeError) as e:
+                        errors.append(f'invalid product feed {u}: {e}')
+                    continue
                 if feed_path and up.urlsplit(u).path == feed_path and f.headers.get_content_type() == 'application/json':
                     try:
                         payload = json.loads(f.read(8_000_000))
@@ -183,7 +202,12 @@ def crawl(seed,previous,budget):
             # Prioritize product detail links over generic navigation.
             for href,label in sorted(p.links,key=lambda pair:('/products/' not in pair[0], '1:64' not in pair[1])):
                 v=up.urljoin(resolved,href).split('#')[0]
-                if (useful(v) and origin(v)==origin(base) and v not in seen and v not in missing
+                detail = detail_pattern.fullmatch(up.urlsplit(v).path) if feed_path else None
+                if detail and not detail[2] and origin(v) == origin(base):
+                    endpoint = up.urljoin(base, f'/products/{detail[1]}.js')
+                    if endpoint not in seen and endpoint not in missing and endpoint not in queue and robot.can_fetch(ua, endpoint):
+                        queue.appendleft(endpoint)
+                if (crawlable(v) and origin(v)==origin(base) and v not in seen and v not in missing
                         and v not in queue and robot.can_fetch(ua,v)
                         and re.search(r'product|catalog|collection|release|archive|page=|1-64|1:64',v+' '+label,re.I)):
                     queue.append(v)
@@ -196,7 +220,7 @@ def crawl(seed,previous,budget):
                 recoveries[u] = []
                 for alternative in reversed(alternatives):
                     v = up.urljoin(base, alternative)
-                    if (useful(v) and origin(v) == origin(base) and v not in seen and v not in missing
+                    if (crawlable(v) and origin(v) == origin(base) and v not in seen and v not in missing
                             and robot.can_fetch(ua, v)):
                         if v not in queue:
                             queue.appendleft(v)
