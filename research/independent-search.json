@@ -300090,5 +300090,9 @@
   "https://hotdc.sg|Muscle Machines|11546BL": {
     "checked": "2026-12-01T23:00:14.216292+07:00",
     "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|Majorette|212053179": {
+    "checked": "2026-12-02T00:56:27.434548+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }
