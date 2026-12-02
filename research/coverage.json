@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-02T08:38:55.939997+07:00",
+  "time": "2026-12-02T11:08:21.781704+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 8,
   "historical_master_present": false,
-  "cumulative_count": 6874,
+  "cumulative_count": 6882,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1263,
+  "elapsed_research_seconds": 1993,
   "catalog_count": 599,
-  "lead_count": 6874,
+  "lead_count": 6882,
   "sources": [
     [
       "Ignition Model",
@@ -67,12 +67,12 @@
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "https://www.autoworldstore.com/collections/diecast"
     ],
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
     ],
     [
       "Johnny Lightning",
@@ -112,79 +112,79 @@
     [
       "wholesale",
       "new listing leads",
-      21,
+      31,
       0,
       "product links",
-      46
+      47
     ],
     [
       "wholesale",
       "new listing leads",
-      22,
+      32,
       0,
       "product links",
-      48
+      47
     ],
     [
       "wholesale",
       "new listing leads",
-      23,
+      33,
       0,
       "product links",
-      45
+      39
     ],
     [
       "wholesale",
       "new listing leads",
-      24,
+      34,
       0,
       "product links",
-      48
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      25,
+      35,
       0,
       "product links",
-      46
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      26,
+      36,
       0,
       "product links",
-      48
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      27,
+      37,
       0,
       "product links",
-      48
+      37
     ],
     [
       "wholesale",
       "new listing leads",
-      28,
+      38,
       0,
       "product links",
-      48
+      41
     ],
     [
       "wholesale",
       "new listing leads",
-      29,
+      39,
       0,
       "product links",
-      48
+      43
     ],
     [
       "wholesale",
       "new listing leads",
-      30,
+      40,
       0,
       "product links",
       46
@@ -197,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1981guide.html",
+      "https://southtexasdiecast.com/hwguide/1989guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1982guide.html",
+      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1983guide.html",
+      "https://southtexasdiecast.com/hwguide/1990guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1984guide.html",
+      "https://southtexasdiecast.com/hwguide/1991guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1985guide.html",
+      "https://southtexasdiecast.com/hwguide/1992guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1986guide.html",
+      "https://southtexasdiecast.com/hwguide/1993guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1987guide.html",
+      "https://southtexasdiecast.com/hwguide/1994guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1988guide.html",
+      "https://southtexasdiecast.com/hwguide/1995guide.html",
       0
     ],
     [
@@ -249,122 +249,122 @@
     ],
     [
       "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/GT-004b.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/GT-004a.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/GT-005b.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/KHMG320.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/GT-005a.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/KHMG291_1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/basket.asp",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/GT-006b.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/GT-006a.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/default.asp",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/MGT01436-BL_1.jpg",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/IG4100.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/MGT01436-BL.jpg",
+      "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640277/dp/B0FY1Y32J5/ref=sr_1_1?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-1",
+      8
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Yewkou-Toys-Cars-18-Pack-Die-Cast/dp/B0DSVPFDXG/ref=sr_1_2?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-2",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/MGT01436-BL_4.jpg",
+      "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0GKFK6CH1/ref=sr_1_3?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-3",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/basket.asp",
+      "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3OTcwMzE0OTY5MjAxMjE6MTc5NjEzMzI5MzpzcF9zZWFyY2hfdGhlbWF0aWM6MzAwMzcwMzkzMzk1NjAyOjowOjo&url=%2FHTLNUZD-Transport-Manufacturing-Collection-BJ12418%2Fdp%2FB0DDTD14CV%2Fref%3Dsxin_15_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%253Aamzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%26cv_ct_cx%3D1%253A64%2Bdiecast%26keywords%3D1%253A64%2Bdiecast%26pd_rd_i%3DB0DDTD14CV%26pd_rd_r%3D42076a60-eed9-43b7-9550-368d6547b5d7%26pd_rd_w%3D8dbvn%26pd_rd_wg%3Dzw9am%26pf_rd_p%3D7bc47535-f9ae-40a7-8852-938638102a8b%26pf_rd_r%3DBWHQ98XSBKWNRGDV88DS%26qid%3D1796133292%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-1-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons%26aref%3DpAiMhUXk89%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=pAiMhUXk89",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/default.asp",
+      "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3OTcwMzE0OTY5MjAxMjE6MTc5NjEzMzI5MzpzcF9zZWFyY2hfdGhlbWF0aWM6MzAxMDk1NTY5MjQ0OTAyOjoxOjo&url=%2FNUOTIE-MTVR-MK23-Collection-Camouflage%2Fdp%2FB0G1H5J9FQ%2Fref%3Dsxin_15_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%253Aamzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%26cv_ct_cx%3D1%253A64%2Bdiecast%26keywords%3D1%253A64%2Bdiecast%26pd_rd_i%3DB0G1H5J9FQ%26pd_rd_r%3D42076a60-eed9-43b7-9550-368d6547b5d7%26pd_rd_w%3D8dbvn%26pd_rd_wg%3Dzw9am%26pf_rd_p%3D7bc47535-f9ae-40a7-8852-938638102a8b%26pf_rd_r%3DBWHQ98XSBKWNRGDV88DS%26qid%3D1796133292%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-2-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons%26aref%3D3X2ar7Ne4B%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=3X2ar7Ne4B",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3OTcwMzE0OTY5MjAxMjE6MTc5NjEzMzI5MzpzcF9zZWFyY2hfdGhlbWF0aWM6MzAxNDA5Mzk5NTk2MTAyOjoyOjo&url=%2FMatchbox-Exotic-Vehicles-Assorted-Duplicates%2Fdp%2FB0FWH57PDK%2Fref%3Dsxin_15_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%253Aamzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%26cv_ct_cx%3D1%253A64%2Bdiecast%26keywords%3D1%253A64%2Bdiecast%26pd_rd_i%3DB0FWH57PDK%26pd_rd_r%3D42076a60-eed9-43b7-9550-368d6547b5d7%26pd_rd_w%3D8dbvn%26pd_rd_wg%3Dzw9am%26pf_rd_p%3D7bc47535-f9ae-40a7-8852-938638102a8b%26pf_rd_r%3DBWHQ98XSBKWNRGDV88DS%26qid%3D1796133292%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-3-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons%26aref%3D9k7TPm1Bmi%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=9k7TPm1Bmi",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3OTcwMzE0OTY5MjAxMjE6MTc5NjEzMzI5MzpzcF9zZWFyY2hfdGhlbWF0aWM6MzAxMTU3OTM5ODQzNjAyOjozOjo&url=%2FDiecast-Masters-Loader-Compact-84647CS%2Fdp%2FB0CLPM46RJ%2Fref%3Dsxin_15_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%253Aamzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%26cv_ct_cx%3D1%253A64%2Bdiecast%26keywords%3D1%253A64%2Bdiecast%26pd_rd_i%3DB0CLPM46RJ%26pd_rd_r%3D42076a60-eed9-43b7-9550-368d6547b5d7%26pd_rd_w%3D8dbvn%26pd_rd_wg%3Dzw9am%26pf_rd_p%3D7bc47535-f9ae-40a7-8852-938638102a8b%26pf_rd_r%3DBWHQ98XSBKWNRGDV88DS%26qid%3D1796133292%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-4-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons%26aref%3D7YBDDdJigB%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=7YBDDdJigB",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/sspa/click?ie=UTF8&spc=MTo3OTcwMzE0OTY5MjAxMjE6MTc5NjEzMzI5MzpzcF9zZWFyY2hfdGhlbWF0aWM6MzAxNjQzOTA3Njg4NzAyOjo0Ojo&url=%2FDiecast-Racing-Sports-Display-Imaginative%2Fdp%2FB0HBBKZD7Z%2Fref%3Dsxin_15_pa_sp_search_thematic_sspa%3Fcontent-id%3Damzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%253Aamzn1.sym.7bc47535-f9ae-40a7-8852-938638102a8b%26cv_ct_cx%3D1%253A64%2Bdiecast%26keywords%3D1%253A64%2Bdiecast%26pd_rd_i%3DB0HBBKZD7Z%26pd_rd_r%3D42076a60-eed9-43b7-9550-368d6547b5d7%26pd_rd_w%3D8dbvn%26pd_rd_wg%3Dzw9am%26pf_rd_p%3D7bc47535-f9ae-40a7-8852-938638102a8b%26pf_rd_r%3DBWHQ98XSBKWNRGDV88DS%26qid%3D1796133292%26sbo%3DRZvfv%252F%252FHxDF%252BO5021pAnSA%253D%253D%26sr%3D1-5-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons%26aref%3DsEwsawALIB%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM%26psc%3D1&aref=sEwsawALIB",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Diecast-Compatible-Nissan-Limited-KHMG232/dp/B0GZZ62D5G/ref=sr_1_5?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-5",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Hot-Wheels-Premium-Culture-Collectible/dp/B0DR3PWJ1H/ref=sr_1_6?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-6",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Greenlight-Challenger-Widebody-Collection-Collectibles/dp/B0HBZ8KJP8/ref=sr_1_8?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-8",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Yewkou-Die-Cast-12-Pack-Vehicles-Display/dp/B0DSVPJR8T/ref=sr_1_9?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-9",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0H1FK4Y86/ref=sr_1_10?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-10",
       0
     ],
     [
@@ -377,7 +377,7 @@
     [
       "V4.1",
       "new page inspections",
-      0,
+      8,
       "pending accessible queue exhausted"
     ],
     [
@@ -397,11 +397,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      2,
+      322,
       "wholesale SKU backlog",
       1778,
       "new search records inspected",
-      2
+      322
     ],
     [
       "V4.7",
@@ -453,18 +453,18 @@
       "historical master available",
       false,
       "combined records",
-      6874,
+      6882,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46788847432",
+  "run_id": "46807638138",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-02T01:59:59.269470+00:00"
+  "report_completed_at": "2026-12-02T04:41:35.705636+00:00"
 }
