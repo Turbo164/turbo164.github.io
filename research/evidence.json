@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-02T06:35:55.057132+07:00",
+    "checked": "2026-12-02T19:56:49.275170+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 14
+    "v43_attempts": 15
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-02T06:35:55.057132+07:00",
+    "checked": "2026-12-02T19:56:49.275170+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 14
+    "v43_attempts": 15
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-02T06:35:55.057132+07:00",
+    "checked": "2026-12-02T19:56:49.275170+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 14
+    "v43_attempts": 15
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-02T06:35:55.057132+07:00",
+    "checked": "2026-12-02T19:56:49.275170+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 14
+    "v43_attempts": 15
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -48810,6 +48810,21 @@
   },
   "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593": {
     "checked": "2026-12-02T17:22:23.684265+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.armodel.com.cn/product/detail.html?id=939": {
+    "checked": "2026-12-02T19:56:49.275170+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://kaidohouse.com/products/kaido-gt-nissan-skyline-gt-r-r32-khtc-v1-1": {
+    "checked": "2026-12-02T19:56:49.275170+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://kaidohouse.com/products/kaido-gt-nissan-skyline-gt-r-r32-khtc-v1": {
+    "checked": "2026-12-02T19:56:49.275170+07:00",
     "method": "product-json-v43",
     "status": "manual review required: no exact Shopify variant identifier"
   }

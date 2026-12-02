@@ -1,93 +1,133 @@
 {
-  "time": "2026-12-02T17:22:23.684265+07:00",
+  "time": "2026-12-02T19:56:49.275170+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_master_count": 599,
-  "official_exact_candidates": 120,
+  "official_exact_candidates": 121,
   "independent_exact_candidates": 0,
-  "new_leads": 9,
+  "new_leads": 4,
   "historical_master_present": false,
-  "cumulative_count": 6919,
-  "review_candidates": 1140,
-  "elapsed_research_seconds": 2008,
+  "cumulative_count": 6923,
+  "review_candidates": 1141,
+  "elapsed_research_seconds": 2092,
   "catalog_count": 599,
-  "lead_count": 6919,
+  "lead_count": 6923,
   "sources": [
     [
       "Ignition Model",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/ignition-model"
+      "previously seen page; advancing cursor",
+      1
     ],
     [
-      "M2 Machines",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/m2-machines"
+      "Ignition Model",
+      "previously seen page; advancing cursor",
+      2
+    ],
+    [
+      "Ignition Model",
+      "previously seen page; advancing cursor",
+      3
+    ],
+    [
+      "Ignition Model",
+      "previously seen page; advancing cursor",
+      4
     ],
     [
       "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/kaido-house"
-    ],
-    [
-      "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.kaidohouse.com/collections/diecast"
+      "blocked",
+      "adaptive skip: blocked source"
     ],
     [
       "Hobby Japan",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
+      "previously seen page; advancing cursor",
+      1
     ],
     [
-      "GreenLight",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/greenlight"
-    ],
-    [
-      "POP RACE",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pop-race"
+      "Hobby Japan",
+      "previously seen page; advancing cursor",
+      2
     ],
     [
       "MINI GT",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/mini-gt"
+      "previously seen page; advancing cursor",
+      1
     ],
     [
-      "INNO64",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/inno64"
-    ],
-    [
-      "PGM",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pgm"
+      "MINI GT",
+      "previously seen page; advancing cursor",
+      2
     ],
     [
       "Auto World",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "page collected",
+      1,
+      105
     ],
     [
       "Auto World",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "page collected",
+      1,
+      101
     ],
     [
       "Johnny Lightning",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/die-cast-1"
+      "page collected",
+      1,
+      158
     ],
     [
       "Johnny Lightning",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
+      "page collected",
+      1,
+      132
     ],
     [
       "Tarmac Works",
-      "exhausted collection cooldown",
-      "https://www.tarmacworks.com/collections/1-64-scale"
+      "page collected",
+      1,
+      244
+    ],
+    [
+      "MINI GT",
+      "blocked",
+      "robots disallows"
+    ],
+    [
+      "INNO64",
+      "blocked",
+      "robots disallows"
+    ],
+    [
+      "ARBOX",
+      "archive links",
+      1
+    ],
+    [
+      "POP RACE",
+      "blocked",
+      "robots disallows"
+    ],
+    [
+      "Ignition Model",
+      "archive links",
+      0
+    ],
+    [
+      "GreenLight",
+      "blocked",
+      "robots disallows"
+    ],
+    [
+      "M2 Machines",
+      "archive links",
+      0
+    ],
+    [
+      "Kaido House",
+      "archive links",
+      2
     ],
     [
       "Hot Wheels",
@@ -112,23 +152,7 @@
     [
       "wholesale",
       "new listing leads",
-      1,
-      3,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      2,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      3,
+      11,
       0,
       "product links",
       48
@@ -136,23 +160,15 @@
     [
       "wholesale",
       "new listing leads",
-      4,
+      12,
       0,
       "product links",
-      43
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      5,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      6,
+      13,
       0,
       "product links",
       48
@@ -160,7 +176,7 @@
     [
       "wholesale",
       "new listing leads",
-      7,
+      14,
       0,
       "product links",
       48
@@ -168,15 +184,15 @@
     [
       "wholesale",
       "new listing leads",
-      8,
+      15,
       0,
       "product links",
-      44
+      48
     ],
     [
       "wholesale",
       "new listing leads",
-      9,
+      16,
       0,
       "product links",
       46
@@ -184,10 +200,34 @@
     [
       "wholesale",
       "new listing leads",
-      10,
+      17,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      18,
       0,
       "product links",
       48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      19,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      20,
+      0,
+      "product links",
+      46
     ],
     [
       "hobbysearch",
@@ -197,49 +237,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2003guide.html",
+      "https://southtexasdiecast.com/hwguide/c_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2004guide.html",
+      "https://southtexasdiecast.com/hwguide/d_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2010_2019_guide.html",
+      "https://southtexasdiecast.com/hwguide/d_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/a_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/e_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/a_guide.html",
+      "https://southtexasdiecast.com/hwguide/e_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/b_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/f_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/b_guide.html",
+      "https://southtexasdiecast.com/hwguide/f_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/c_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/g_ccguide.html",
       0
     ],
     [
@@ -250,140 +290,160 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Hendrick-Motorsports-Amazon-Exclusive-Diecast/dp/B0HHLNWMPW/ref=sr_1_33?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-33",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Bburago-Formula-Ferrari-Diecast-Hamilton/dp/B0G4FBSDWD/ref=sr_1_34_mod_primary_new?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-34",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640325/dp/B0GQGFJWNQ/ref=sr_1_35?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-35",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Greenlight-Collectibles-30558-Seconds-Exclusive/dp/B0F2GM6X1R/ref=sr_1_36?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-36",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Skyline-Hakosuka-PR640330/dp/B0FNQYJJJ5/ref=sr_1_37?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-37",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Model-Compatible-Kaido-House/dp/B0H56JXZXB/ref=sr_1_38?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-38",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Greenlight-Collectibles-46170-F-F-450-Dually/dp/B0HK7L3LD7/ref=sr_1_39?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-39",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Display-Diecast-Mounted-Collector-Showcase/dp/B0GZQCQ3XX/ref=sr_1_40?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-40",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Greenlight-46100-Dually-Drivers-10/dp/B0B8M7TDB7/ref=sr_1_41?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-41",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Hendrick-Motorsports-Amazon-Exclusive-Earnhardt/dp/B0HPCQSCF4/ref=sr_1_42?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-42",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Matchbox-Dodge-Truck-Yellow-125-1/dp/B0GY9W4FZX/ref=sr_1_43?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-43",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Hot-Wheels-Amazon-Bundle-2025/dp/B0D6X8366C/ref=sr_1_44?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-44",
-      3
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTFW72FC/ref=sr_1_45?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-45",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Matchbox-Volkswagen-Beetle-Yellow-Marshmallow/dp/B0GPSDNFLD/ref=sr_1_46?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-46",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Volkswagen-Turquoise-Limited/dp/B0H86DC5Z5/ref=sr_1_47?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-47",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Howarx-Miniature-Dioramas-Collector-Anti-Slide/dp/B0H4KPHH45/ref=sr_1_48?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-48",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.amazon.com/s?k=1%3A64+diecast&rh=p_n_g-1003365847111%3A24069100011&dc&qid=1796133292&rnid=24068980011&ref=sr_nr_p_n_g-1003365847111_1&ds=v1%3A4wr%2BnU%2Bhh%2BnLpkRA%2BF5W%2F3pLk91h8%2Fm%2B1D4SsacTM0A",
-      "HTTP Error 503: Service Unavailable"
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.aliexpress.com/ssr/300001493/welcomegiftspmpc?spm=pm.sr&businessCode=ug&productIds=1005005832707016&pha_manifest=ssr&source_position=app_home_moretolove_wg&_immersiveMode=true&disableNav=YES&sourceName=SEARCH&skuId=12000034511180923&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005832707016%7C_p_origin_prod%3A&pvid=c5760471-a165-4114-a059-ac732baa4c9d",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/IG4213.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.aliexpress.com/w/wholesale-1-64-diecast.html#search-key",
-      3
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/basket.asp",
+      0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/basket.asp",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/M62307.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/M62303.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/M62302.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/30627.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/basket.asp",
       0
     ],
     [
       "V6.1",
       "wholesale product pages attempted",
-      3,
+      0,
       "exact listing details",
       1857
     ],
     [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
       "V4.1",
       "new page inspections",
-      9,
+      7,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      45775,
+      45785,
       "exact scale/SKU matches",
       240
     ],
@@ -397,11 +457,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      323,
+      443,
       "wholesale SKU backlog",
       1780,
       "new search records inspected",
-      323
+      443
     ],
     [
       "V4.7",
@@ -413,21 +473,21 @@
     [
       "V5.0",
       "official exact variant matches",
-      236,
+      238,
       "errors",
       2
     ],
     [
       "V4.8",
       "official-host candidates",
-      143,
+      144,
       "publication approved",
       0
     ],
     [
       "V5.2",
       "official detail evidence records",
-      252
+      253
     ],
     [
       "V6.1",
@@ -437,14 +497,14 @@
     [
       "official structured verification",
       "attempted",
-      0,
+      1,
       "exact records",
       0
     ],
     [
       "V5.1",
       "unique official candidates for final review",
-      120,
+      121,
       "approved for publication",
       0
     ],
@@ -453,18 +513,18 @@
       "historical master available",
       false,
       "combined records",
-      6919,
+      6923,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46860428550",
+  "run_id": "46886202999",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-02T10:55:52.774556+00:00"
+  "report_completed_at": "2026-12-02T13:31:42.084483+00:00"
 }

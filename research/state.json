@@ -7,11 +7,11 @@
   "Johnny Lightning": 1,
   "Auto World fingerprint": "d4cfc4b33073083410ff05faa46a179a111a74a698c35aa1a5b9897e4d57a78c",
   "Auto World": 1,
-  "Tarmac Works verify cursor": 194,
+  "Tarmac Works verify cursor": 198,
   "Hobby Japan verify cursor": 60,
   "Johnny Lightning verify cursor": 505,
   "Auto World verify cursor": 99,
-  "ARBOX verify cursor": 0,
+  "ARBOX verify cursor": 1,
   "https://www.tarmacworks.com/collections/1-64-scale fingerprints": [
     "b1197a3ee4d3a72a5bd00cba8a41572e4e235c202a36a36e63aeee18a4fe8838",
     "4181dd4fb9e8e4abdfb86315a09993e29a09b6d7a4bb65bf2a6bbb14b0631cb1",
@@ -68,7 +68,8 @@
     "fbce8ad5964cb67fb3562c41994e71794f2e33132a830ee2e966cfc006292517",
     "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
     "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
-    "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5"
+    "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
+    "a7aab1148dee1821b1f0924d0309545fa2e107ea704d4c9c26b974a0ba83a328"
   ],
   "https://www.tarmacworks.com/collections/1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project fingerprints": [
@@ -215,7 +216,8 @@
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
-    "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d"
+    "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
+    "016ec11e6c57daba56c8121d0789a7509c90089aed80baf5a1dde5488ea3902b"
   ],
   "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": 1,
   "https://www.autoworldstore.com/collections/auto-world-1-64-scale fingerprints": [
@@ -271,7 +273,8 @@
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
-    "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb"
+    "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
+    "416457430293379970c3a9595abd3b1f740d3b613fb45f899f084db46a2136c4"
   ],
   "https://www.autoworldstore.com/collections/auto-world-1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/pgm": 1,
@@ -474,10 +477,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 7,
-  "v61 extra last wholesale": "ff6faa99a2e4a988e8629d6b2cafdaf486cda7e10eb466df185cadea62fd94a1",
-  "v61 extra wholesale": 11,
-  "v61 historical cursor": 51,
+  "collection_rotation": 8,
+  "v61 extra last wholesale": "245720a03aa8080d3b15b0cb3120b47a52ccc0bda9b0a24ae7b64ebc0bd497cd",
+  "v61 extra wholesale": 21,
+  "v61 historical cursor": 59,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -519,7 +522,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 691,
+  "wholesale search cursor": 1134,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 15,
   "Panzerkampf verify cursor": 0,
@@ -541,31 +544,31 @@
       "products": 201
     },
     "https://www.kaidohouse.com/collections/diecast": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
-      "products": 82
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "adaptive skip: blocked source"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
-      "products": 159
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "products": 158
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
-      "products": 106
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "products": 105
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
-      "products": 245
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "products": 244
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
       "checked": "2026-11-29T15:40:16.173259+07:00",
       "products": 149
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
+      "checked": "2026-12-02T19:56:49.275170+07:00",
       "products": 132
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-11-29T15:40:16.173259+07:00",
+      "checked": "2026-12-02T19:56:49.275170+07:00",
       "products": 101
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
@@ -642,7 +645,8 @@
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
-    "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0"
+    "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
+    "524806ac3431f4583f796c78be09925694d70a1e9ce69080eb4da40ae4eea16f"
   ],
   "https://www.autoworldstore.com/collections/die-cast-1": 1,
   "https://www.autoworldstore.com/collections/diecast fingerprints": [
@@ -670,78 +674,79 @@
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
-    "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f"
+    "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
+    "5bcf06074fd1996a0357e0ef1f0d1efd08c39aff83b16831d1bad9d03f96c7b4"
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
-  "Kaido House verify cursor": 84,
-  "v63_retailer_rotation": 4,
+  "Kaido House verify cursor": 86,
+  "v63_retailer_rotation": 5,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/kaido-house": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/ignition-model": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/greenlight": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/m2-machines": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.kaidohouse.com/collections/diecast": {
       "checked": "2026-11-29T17:35:24.619996+07:00"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/pgm": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.modelcarshouston.com/collections/inno64": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.inno-models.com/scale/1-64/": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.armodel.com.cn/product.html?cid=22": {
       "checked": "2026-11-29T17:35:24.619996+07:00"
     },
     "https://poprace.net/en/": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://ig-model.com/": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.greenlightcollectibles.com/": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://www.m2machines.com/": {
-      "checked": "2026-11-29T17:35:24.619996+07:00"
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     },
     "https://kaidohouse.com/": {
       "checked": "2026-11-29T17:35:24.619996+07:00"
@@ -803,6 +808,22 @@
     "www.kaidohouse.com": {
       "reason": "HTTP Error 401: Unauthorized",
       "checked": "2026-12-02T06:35:55.057132+07:00"
+    },
+    "minigt.tsm-models.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-02T19:56:49.275170+07:00"
+    },
+    "www.inno-models.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-02T19:56:49.275170+07:00"
+    },
+    "poprace.net": {
+      "reason": "robots disallows",
+      "checked": "2026-12-02T19:56:49.275170+07:00"
+    },
+    "www.greenlightcollectibles.com": {
+      "reason": "robots disallows",
+      "checked": "2026-12-02T19:56:49.275170+07:00"
     }
   },
   "adaptive_source_registry": {
@@ -2113,29 +2134,89 @@
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/basket.asp": {
       "checked": "2026-12-02T17:22:23.684265+07:00",
       "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/default.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/IG4213.jpg": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/basket.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/default.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/M62307.jpg": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/basket.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/default.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/M62303.jpg": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/basket.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/default.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/M62302.jpg": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/basket.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/default.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/30627.jpg": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/basket.asp": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
+      "new_leads": 0
     }
   },
   "adaptive_source_queue": [
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/default.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/IG4213.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/basket.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/default.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/M62307.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/basket.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/default.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/M62303.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/basket.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/default.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/M62302.jpg",
-    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/basket.asp",
-    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/default.asp",
-    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/30627.jpg",
-    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/basket.asp",
     "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/default.asp",
     "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/Images/559313-XX3.jpg",
@@ -2282,7 +2363,27 @@
     "https://www.amazon.com/Matchbox-Die-Cast-Multipack-Including-Exclusive/dp/B0CPKBVXMD/ref=dp_fod_d_sccl_3/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0CPKBVXMD&psc=1",
     "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100823703:12000060295672585&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013100823703%7C_p_origin_prod%3A1005012795519380&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
     "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410927029:12000061136972044&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410927029%7C_p_origin_prod%3A1005012961798959&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
-    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593"
+    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/IG4213.jpg",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/M62307.jpg",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/M62303.jpg",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/M62302.jpg",
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/Images/30627.jpg"
   ],
   "Unknown manufacturer verify cursor": 99,
   "official_structured_evidence": {
@@ -2424,6 +2525,10 @@
     },
     "https://www.tiny.com.hk/locale/en-US/product/Trends-Hobby-Diecast-164-Porsche-911-GT3-R--LeMans-24H-2024-92-241084L": {
       "checked": "2026-12-01T09:41:36.480829+07:00",
+      "record": null
+    },
+    "https://www.armodel.com.cn/product/detail.html?id=939": {
+      "checked": "2026-12-02T19:56:49.275170+07:00",
       "record": null
     }
   }
