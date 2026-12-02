@@ -477,10 +477,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 9,
-  "v61 extra last wholesale": "89db73b8fc5acbb7e8ec5916e033837f9f54b3be4a18dd3e2e2d561836363c1c",
-  "v61 extra wholesale": 31,
-  "v61 historical cursor": 67,
+  "collection_rotation": 10,
+  "v61 extra last wholesale": "1f30a9b248cf471431c0e224dfa2ff4d738adf6b276c7603bebe16a4fa8a6470",
+  "v61 extra wholesale": 41,
+  "v61 historical cursor": 75,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -494,7 +494,7 @@
   "MotorHelix verify cursor": 24,
   "Model Model verify cursor": 20,
   "BM Creations verify cursor": 16,
-  "Diecast Masters verify cursor": 33,
+  "Diecast Masters verify cursor": 34,
   "Majorette verify cursor": 31,
   "CM Model verify cursor": 45,
   "Liomio verify cursor": 2,
@@ -522,7 +522,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1470,
+  "wholesale search cursor": 9,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 15,
   "Panzerkampf verify cursor": 0,
@@ -679,7 +679,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 86,
-  "v63_retailer_rotation": 1,
+  "v63_retailer_rotation": 2,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -2294,29 +2294,89 @@
     "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/default.asp": {
       "checked": "2026-12-02T22:12:36.662663+07:00",
       "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/6K0000301.1.jpg": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/6K0000301.jpg": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/basket.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/default.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/597346-XX3-1.jpg": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/basket.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/default.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/KHMG313.jpg": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/category/164": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 15
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011#": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001#": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/basket.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/default.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/JMM99.jpg": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/basket.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/default.asp": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "new_leads": 0
     }
   },
   "adaptive_source_queue": [
-    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/6K0000301.1.jpg",
-    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/6K0000301.jpg",
-    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/basket.asp",
-    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/default.asp",
-    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/597346-XX3-1.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/basket.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/default.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/KHMG313.jpg",
-    "https://www.tiny.com.hk/locale/zh-CHT/category/164",
-    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011#",
-    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001#",
-    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/JMM99.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/default.asp",
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/Images/KHMG328a.1.jpg",
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-CAMARO-KAIDO-KATSU-PIG-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D328/Images/Images/Images/KHMG328.1.jpg",
@@ -2462,9 +2522,39 @@
     "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/default.asp",
     "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/31500-HS96.jpg",
-    "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/31500-HS96O.jpg"
+    "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/31500-HS96O.jpg",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/Images/6K0000301.1.jpg",
+    "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/Images/6K0000301.jpg",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-LOWRIDERS-SHOW-GLOW-SERIES-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D597346%2DXX3/Images/Images/Images/597346-XX3-1.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-NISSAN-SKYLINE-GT-R-R33-STOCK-CAR-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D313/Images/Images/Images/KHMG313.jpg",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/Trends-Hobby-Diecast-164-Porsche-911-GT3-R--LeMans-24H-2024-92-241084L",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---PANDEM-E30-TOURING-PR640613",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---LB-SUPER-SILHOUETTE-RX7-FD3S-PR640615",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---PANDEM-S15-PURPLE-PR640624",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---OYOTA-SUPRA-MAX-ORIDO-RED-PR640626",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Land-Rover-Defender-110-Heritage-Edition-2015-Green-610304001",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/AR-Box-x-Tenmil-164---RUF-SCR-2018-911-SC-2025-CTE-Edition---Irish-Green-680201021",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/INNO-164---Pandem-Rocket-Bunny-%22Pocket-Bunny-R34%22-IN64-R34PBTASMY26",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---LAND-ROVER-DEFENDER-90-%222000000%22-Pcs-Edition-610202001",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/AR-box-164---Land-Rover-110-%22Camel-Trophy%22-Support-Unit-Borneo-2026-Beijing-HEC-Presentat-610315101",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---BMW-M3-E30---Black-630101011",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/INNO-164---LIBERTY-WALK-COUNTACH---With-Chase-Car-IN64-LBCOUNTACH-01",
+    "https://www.tiny.com.hk/locale/zh-CHT/product/IN64-LBMIURA-01",
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/HOT-WHEELS-2026-1_64-FORMULA-1-2-PACKS-DASH-A-FACTORY-SEALED-CASE-OF-4-2-PACKS-_-FREE-USA-SHIPPING/productinfo/6HW%2DJMM99/Images/Images/Images/Images/JMM99.jpg"
   ],
-  "Unknown manufacturer verify cursor": 99,
+  "Unknown manufacturer verify cursor": 114,
   "official_structured_evidence": {
     "https://www.tiny.com.hk/locale/en-US/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001": {
       "checked": "2026-12-01T09:17:53.819706+07:00",
@@ -2608,6 +2698,66 @@
     },
     "https://www.armodel.com.cn/product/detail.html?id=939": {
       "checked": "2026-12-02T19:56:49.275170+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/IN64-LBMIURA-01": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Shanghai---Absolute-Racing-91-640021001": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Porsche-911-GT3-R-2026-GT-World-Challenge-Asia-Fuji---Absolute-Racing-911-640008011": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/INNO-164---LIBERTY-WALK-COUNTACH---With-Chase-Car-IN64-LBCOUNTACH-01": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---BMW-M3-E30---Black-630101011": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/AR-box-164---Land-Rover-110-%22Camel-Trophy%22-Support-Unit-Borneo-2026-Beijing-HEC-Presentat-610315101": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---LAND-ROVER-DEFENDER-90-%222000000%22-Pcs-Edition-610202001": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/INNO-164---Pandem-Rocket-Bunny-%22Pocket-Bunny-R34%22-IN64-R34PBTASMY26": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/AR-Box-x-Tenmil-164---RUF-SCR-2018-911-SC-2025-CTE-Edition---Irish-Green-680201021": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/ARBox-164---Land-Rover-Defender-110-Heritage-Edition-2015-Green-610304001": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---OYOTA-SUPRA-MAX-ORIDO-RED-PR640626": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---PANDEM-S15-PURPLE-PR640624": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---LB-SUPER-SILHOUETTE-RX7-FD3S-PR640615": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/POPRACE-164---PANDEM-E30-TOURING-PR640613": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
+      "record": null
+    },
+    "https://www.tiny.com.hk/locale/zh-CHT/product/Trends-Hobby-Diecast-164-Porsche-911-GT3-R--LeMans-24H-2024-92-241084L": {
+      "checked": "2026-12-03T00:45:56.892847+07:00",
       "record": null
     }
   }
