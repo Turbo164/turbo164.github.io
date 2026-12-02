@@ -5,6 +5,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from engine import atomic_json
+from verification import ENGINE_VERSION, review_decisions
 
 
 def pair(report, baselines, ledger, master_sha, shadow_run, now):
@@ -30,6 +31,8 @@ def pair(report, baselines, ledger, master_sha, shadow_run, now):
     return [*ledger, {
         'round': len(ledger) + 1, 'master_sha': master_sha,
         'v6_run': baseline['run_id'], 'v7_run': shadow_run,
+        'v6_report_completed_at': baseline['report_completed_at'],
+        'v7_engine_version': report.get('engine_version', '7.0'),
         'v6_official_exact': baseline.get('official_exact_candidates'),
         'v6_new_leads': baseline.get('new_leads'), 'v6_published': baseline.get('published'),
         'v7_extracted_this_round': report['extracted'],
@@ -48,7 +51,20 @@ if __name__ == '__main__':
     path = Path('v7-paired.json')
     ledger = load(path) if path.exists() else []
     baselines = [load(item) for item in Path(args.history).glob('*.json')]
-    report = load(Path('v7-report.json'))
+    report_path = Path('v7-report.json')
+    report = load(report_path)
     updated = pair(report, baselines, ledger, args.master_sha, args.shadow_run, datetime.now().astimezone())
+    if len(updated) > len(ledger):
+        baseline = next(item for item in baselines
+                        if item.get('coverage', {}).get('run_id') == updated[-1]['v6_run']
+                        and item['coverage'].get('report_completed_at') == updated[-1]['v6_report_completed_at'])
+        state = load(Path('v7-state.json'))
+        report['baseline_review'] = {
+            'version': ENGINE_VERSION,
+            'v6_run': updated[-1]['v6_run'],
+            'decisions': review_decisions(baseline.get('publication', {}).get('candidate_decisions', []),
+                                          state['candidates'].values()),
+        }
+        atomic_json(report_path, report)
     atomic_json(path, updated)
     print(f'Paired rounds: {len(updated)}/24 (added {len(updated) - len(ledger)})')

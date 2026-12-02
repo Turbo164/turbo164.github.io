@@ -22,5 +22,15 @@
     "url": "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale",
     "shopify": true,
     "fallbacks": ["/collections/die-cast-1"]
+  },
+  {
+    "brand": "INNO64",
+    "url": "https://www.inno-models.com/",
+    "fallbacks": []
+  },
+  {
+    "brand": "Ignition Model",
+    "url": "https://ig-model.com/collections/1-64",
+    "fallbacks": ["/collections/all"]
   }
 ]

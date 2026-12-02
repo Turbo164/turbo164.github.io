@@ -6,6 +6,8 @@ import urllib.robotparser as rp
 from urllib.error import HTTPError, URLError
 from html.parser import HTMLParser
 
+from verification import ENGINE_VERSION
+
 def norm(s): return re.sub(r'[^a-z0-9]+','',str(s).lower())
 def host(u): return (up.urlsplit(u).hostname or '').removeprefix('www.')
 def origin(u):
@@ -293,7 +295,7 @@ def run(master,seeds,state):
                                   and origin(x['sourceUrl']) == origin(s['url'])
                                   for x in current_candidates)/max(1,old[s['url']]['attempts'])
     state['round'] = round_number
-    return {'master_count':len(master),'extracted':len(records),'shadow_candidates':candidates,
+    return {'engine_version':ENGINE_VERSION,'master_count':len(master),'extracted':len(records),'shadow_candidates':candidates,
             'stored_observations':len(state['candidates']), 'round':round_number,
             'rejections':reasons,'sources':stats,'published':0,'mode':'shadow'}, state
 

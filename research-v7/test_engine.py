@@ -10,6 +10,7 @@ from urllib.error import HTTPError
 
 import engine
 from paired import pair
+from verification import product_kind, review_decisions
 
 
 class Response(BytesIO):
@@ -124,7 +125,48 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(pair(report, baseline, [], 'master', 'shadow', now + timedelta(hours=4)), [])
         ledger = pair(report, baseline, [], 'master', 'shadow', now)
         self.assertEqual(ledger[0]['round'], 1)
+        self.assertEqual(ledger[0]['v7_engine_version'], '7.0')
         self.assertEqual(pair(report, baseline, ledger, 'master', 'other', now), ledger)
+
+
+class EvidenceTests(unittest.TestCase):
+    def review(self, title, official_title=None, variant='Default Title', official_sku='AB-1'):
+        url = 'https://example.com/products/car?variant=1'
+        decision = {'title': title, 'sku': 'AB-1', 'manufacturer': 'Example',
+                    'reason': 'vehicle make absent or ambiguous', 'source': url}
+        observation = {'name': official_title or title, 'productCode': official_sku,
+                       'manufacturer': 'Example', 'sourceUrl': url, 'variant': variant,
+                       'evidence': 'official Shopify record with exact variant URL'}
+        return review_decisions([decision], [observation])[0]
+
+    def test_model_aliases_are_suggestions_until_officially_corroborated(self):
+        for title, make, official in (
+            ('1/64 LB-WORKS 720S Black', 'McLaren', '1/64 LB-WORKS McLaren 720S Black'),
+            ('1/64 RWB 993 Furusato', 'Porsche', '1/64 RWB Porsche 993 Furusato'),
+            ('1/64 Vertex Ridge TE3005 Soarer', 'Toyota', '1/64 Vertex Ridge TE3005 Toyota Soarer'),
+        ):
+            with self.subTest(title=title):
+                inferred = self.review(title)
+                self.assertEqual(inferred['suggested_vehicle_makes'], [make])
+                self.assertIsNone(inferred['corroborated_vehicle_make'])
+                self.assertEqual(self.review(title, official)['corroborated_vehicle_make'], make)
+
+    def test_conflicting_make_and_neighboring_sku_do_not_corroborate(self):
+        title = '1/64 LB-WORKS 720S Black'
+        self.assertIsNone(self.review(title, '1/64 LB-WORKS Toyota 720S Black')['corroborated_vehicle_make'])
+        self.assertEqual(self.review(title, official_sku='AB1')['exact_product_evidence'], [])
+        self.assertEqual(self.review(title, title.replace('Black', 'White'))['exact_product_evidence'], [])
+
+    def test_multi_car_and_accessory_titles(self):
+        self.assertEqual(product_kind('Muscle Cars USA Set B (6-Car Sealed Case)'), 'multi_or_random')
+        self.assertEqual(product_kind('Six Car Interlocking Display Case 1:64'), 'accessory')
+        self.assertEqual(product_kind('1/64 RWB 993 Liberty Walk with Container Packaging'), 'possible_individual')
+        self.assertEqual(product_kind('Johnny Lightning Monkeemobile w/Tin display'), 'possible_individual')
+
+    def test_special_edition_requires_exact_variant_label(self):
+        title = '1/64 Toyota Soarer Special Edition'
+        self.assertEqual(self.review(title, variant='Chrome Red')['exact_product_evidence'], [])
+        self.assertTrue(self.review(title, variant='Chrome Red Special Edition')['exact_product_evidence'])
 
 
 if __name__ == '__main__':
