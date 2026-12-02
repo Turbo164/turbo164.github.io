@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-02T14:06:12.417377+07:00",
+  "time": "2026-12-02T17:22:23.684265+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "catalog_master_count": 599,
   "official_exact_candidates": 120,
   "independent_exact_candidates": 0,
-  "new_leads": 28,
+  "new_leads": 9,
   "historical_master_present": false,
-  "cumulative_count": 6910,
+  "cumulative_count": 6919,
   "review_candidates": 1140,
-  "elapsed_research_seconds": 1995,
+  "elapsed_research_seconds": 2008,
   "catalog_count": 599,
-  "lead_count": 6910,
+  "lead_count": 6919,
   "sources": [
     [
       "Ignition Model",
@@ -112,15 +112,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
-      0,
+      1,
+      3,
       "product links",
-      39
+      45
     ],
     [
       "wholesale",
-      "no parseable product links",
-      42
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      43
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      48
     ],
     [
       "hobbysearch",
@@ -130,49 +197,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1996guide.html",
+      "https://southtexasdiecast.com/hwguide/2003guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1997guide.html",
+      "https://southtexasdiecast.com/hwguide/2004guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1998guide.html",
+      "https://southtexasdiecast.com/hwguide/2010_2019_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1999guide.html",
+      "https://southtexasdiecast.com/hwguide/a_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2000_2009_guide.html",
+      "https://southtexasdiecast.com/hwguide/a_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2000guide.html",
+      "https://southtexasdiecast.com/hwguide/b_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2001guide.html",
+      "https://southtexasdiecast.com/hwguide/b_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2002guide.html",
+      "https://southtexasdiecast.com/hwguide/c_ccguide.html",
       0
     ],
     [
@@ -183,140 +250,140 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Majorette-Collection-Porsche-Die-Cast-Collectors/dp/B0H1F97W8X/ref=sr_1_11?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-11",
+      "https://www.amazon.com/Hendrick-Motorsports-Amazon-Exclusive-Diecast/dp/B0HHLNWMPW/ref=sr_1_33?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-33",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Diecast-Model-Compatible-Kaido-House/dp/B0H4WSTQ4L/ref=sr_1_12?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-12",
+      "https://www.amazon.com/Bburago-Formula-Ferrari-Diecast-Hamilton/dp/B0G4FBSDWD/ref=sr_1_34_mod_primary_new?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-34",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Trailer-Diecast-Traktor-Grandkids-Christmas/dp/B0FQBZ11P5/ref=sr_1_13?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-13",
+      "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640325/dp/B0GQGFJWNQ/ref=sr_1_35?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-35",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Greenlight-30390-Gooseneck-Trailer-Conspicuity/dp/B0BMW5YK7C/ref=sr_1_16?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-16",
-      7
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0DS4DJ4H2/ref=sr_1_17?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-17",
-      8
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Dodge-Pickup-Diecast-Trailer-Bales/dp/B00COKU2AW/ref=sr_1_18?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-18",
-      5
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Porsche-Spyder-Limited/dp/B0HKZ9YGXX/ref=sr_1_19?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-19",
+      "https://www.amazon.com/Greenlight-Collectibles-30558-Seconds-Exclusive/dp/B0F2GM6X1R/ref=sr_1_36?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-36",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTGCMWTG/ref=sr_1_20?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-20",
-      8
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Amemiya-Metallic-PR640119/dp/B0DLTXVPVJ/ref=sr_1_21?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-21",
+      "https://www.amazon.com/Diecast-Compatible-Skyline-Hakosuka-PR640330/dp/B0FNQYJJJ5/ref=sr_1_37?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-37",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Toyota-Secret-Limited/dp/B0H9ZDM7YK/ref=sr_1_22?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-22",
+      "https://www.amazon.com/Diecast-Model-Compatible-Kaido-House/dp/B0H56JXZXB/ref=sr_1_38?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-38",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Monster-Jam-Official-Megalodon-Dalmatian/dp/B0FKTTRJ5S/ref=sr_1_23?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-23",
+      "https://www.amazon.com/Greenlight-Collectibles-46170-F-F-450-Dually/dp/B0HK7L3LD7/ref=sr_1_39?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-39",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Pack-Die-Cast-Cars-See-Through-Collector/dp/B0BC28GCKL/ref=sr_1_24?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-24",
+      "https://www.amazon.com/Display-Diecast-Mounted-Collector-Showcase/dp/B0GZQCQ3XX/ref=sr_1_40?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-40",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/PosterCars-Pagani-Hypercar-League-Collection/dp/B0CJR3HNZY/ref=sr_1_25?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-25",
+      "https://www.amazon.com/Greenlight-46100-Dually-Drivers-10/dp/B0B8M7TDB7/ref=sr_1_41?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-41",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Matchbox-Exotic-Vehicles-Assorted-Duplicates/dp/B0FWH57PDK/ref=sr_1_26?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-26",
+      "https://www.amazon.com/Hendrick-Motorsports-Amazon-Exclusive-Earnhardt/dp/B0HPCQSCF4/ref=sr_1_42?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-42",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/OBT-Chevrolet-Silverado-Dually-Gooseneck/dp/B0HJRHHYL7/ref=sr_1_27?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-27",
+      "https://www.amazon.com/Matchbox-Dodge-Truck-Yellow-125-1/dp/B0GY9W4FZX/ref=sr_1_43?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-43",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Diecast-Masters-Caterpillar-Construction-Collectible/dp/B08L1DL6NS/ref=sr_1_28?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-28",
+      "https://www.amazon.com/Hot-Wheels-Amazon-Bundle-2025/dp/B0D6X8366C/ref=sr_1_44?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-44",
+      3
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTFW72FC/ref=sr_1_45?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-45",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Schuco-452017100-452017100-VW-Model-Beige/dp/B07NPD57TZ/ref=sr_1_29?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-29",
+      "https://www.amazon.com/Matchbox-Volkswagen-Beetle-Yellow-Marshmallow/dp/B0GPSDNFLD/ref=sr_1_46?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-46",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Matchbox-Die-Cast-Multipack-Including-Exclusive/dp/B0CPKBVXMD/ref=sr_1_30?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-30",
+      "https://www.amazon.com/Diecast-Compatible-Volkswagen-Turquoise-Limited/dp/B0H86DC5Z5/ref=sr_1_47?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-47",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Bburago-Formula-Mercedes-Diecast-Antonelli/dp/B0G4FG1BVT/ref=sr_1_31?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-31",
+      "https://www.amazon.com/Howarx-Miniature-Dioramas-Collector-Anti-Slide/dp/B0H4KPHH45/ref=sr_1_48?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-48",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.amazon.com/s?k=1%3A64+diecast&rh=p_n_g-1003365847111%3A24069100011&dc&qid=1796133292&rnid=24068980011&ref=sr_nr_p_n_g-1003365847111_1&ds=v1%3A4wr%2BnU%2Bhh%2BnLpkRA%2BF5W%2F3pLk91h8%2Fm%2B1D4SsacTM0A",
+      "HTTP Error 503: Service Unavailable"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.aliexpress.com/ssr/300001493/welcomegiftspmpc?spm=pm.sr&businessCode=ug&productIds=1005005832707016&pha_manifest=ssr&source_position=app_home_moretolove_wg&_immersiveMode=true&disableNav=YES&sourceName=SEARCH&skuId=12000034511180923&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005832707016%7C_p_origin_prod%3A&pvid=c5760471-a165-4114-a059-ac732baa4c9d",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/KIDAMI-Realistic-Interior-Vehicles-Toddlers/dp/B074KZ33TK/ref=sr_1_32?dib=eyJ2IjoiMSJ9.b9akBxoCbWrzgqmBtq2Y-8Pw12Ph8sQb0Rv8xSRzD4FxST0Ym4M_a191n4jbc-auSWEsqfCh5cWHblpOutq-g9pTJNgjRbwDEL7V5qS2d7s1b6hCWuvVrpHOWlegUVbukVBkAoQcHRGrB0gj07o3icEW-3Yx3E5BgyJ8cZl3UvUwcTX7tgcXXp4qHT-wq6KL8bt89J50OeOdMVwc6XWucP_9cxSGRo-3pZSjAQO843msdWt0S5mfnJtV6_8C8SE8QNsHOyBAMKEEnUniZw0k0zXHn7169RMK1zIwjwsqrGM.yo_va438KLxDrxX54znjtaCa-kfHRin3dP0zVb1UpVI&dib_tag=se&keywords=1%3A64+diecast&qid=1796133292&sr=8-32",
+      "https://www.aliexpress.com/w/wholesale-1-64-diecast.html#search-key",
+      3
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/basket.asp",
       0
     ],
     [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      3,
       "exact listing details",
-      1854
+      1857
     ],
     [
       "V4.1",
       "new page inspections",
-      28,
+      9,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      45771,
+      45775,
       "exact scale/SKU matches",
       240
     ],
@@ -330,11 +397,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      320,
+      323,
       "wholesale SKU backlog",
-      1778,
+      1780,
       "new search records inspected",
-      320
+      323
     ],
     [
       "V4.7",
@@ -386,18 +453,18 @@
       "historical master available",
       false,
       "combined records",
-      6910,
+      6919,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "46829881191",
+  "run_id": "46860428550",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-02T07:39:28.024917+00:00"
+  "report_completed_at": "2026-12-02T10:55:52.774556+00:00"
 }
