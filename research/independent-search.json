@@ -300176,7 +300176,7 @@
     "error": "HTTP Error 404: Not Found"
   },
   "https://www.kaidohouse.com|Spark|64S150|model": {
-    "checked": "2026-12-02T22:12:36.662663+07:00",
+    "checked": "2026-12-03T11:29:57.975748+07:00",
     "error": "adaptive skip: blocked source"
   },
   "https://hotdc.sg|Johnny Lightning|JLCP7415": {
@@ -300380,7 +300380,7 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Tarmac Works|T64-043-25MGP36 (Green)|model": {
-    "checked": "2026-12-02T22:12:36.662663+07:00",
+    "checked": "2026-12-03T11:29:57.975748+07:00",
     "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Diecast Masters|84646CS": {
@@ -301190,6 +301190,10 @@
   },
   "https://hotdc.sg|M2 Machines|67500-MJS02": {
     "checked": "2026-12-03T08:57:46.508669+07:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|DCP/First Gear|60-2290": {
+    "checked": "2026-12-03T11:29:57.975748+07:00",
     "error": "HTTP Error 404: Not Found"
   }
 }

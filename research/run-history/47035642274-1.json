@@ -1,0 +1,929 @@
+{
+  "coverage": {
+    "time": "2026-12-03T11:29:57.975748+07:00",
+    "pilot_only": false,
+    "version": "6.5",
+    "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
+    "catalog_master_count": 599,
+    "official_exact_candidates": 121,
+    "independent_exact_candidates": 0,
+    "new_leads": 0,
+    "historical_master_present": false,
+    "cumulative_count": 6951,
+    "review_candidates": 1141,
+    "elapsed_research_seconds": 1270,
+    "catalog_count": 599,
+    "lead_count": 6951,
+    "sources": [
+      [
+        "Ignition Model",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/ignition-model"
+      ],
+      [
+        "M2 Machines",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/m2-machines"
+      ],
+      [
+        "Hobby Japan",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
+      ],
+      [
+        "Kaido House",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/kaido-house"
+      ],
+      [
+        "GreenLight",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/greenlight"
+      ],
+      [
+        "POP RACE",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/pop-race"
+      ],
+      [
+        "MINI GT",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/mini-gt"
+      ],
+      [
+        "PGM",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/pgm"
+      ],
+      [
+        "INNO64",
+        "exhausted collection cooldown",
+        "https://www.modelcarshouston.com/collections/inno64"
+      ],
+      [
+        "Auto World",
+        "exhausted collection cooldown",
+        "https://www.autoworldstore.com/collections/diecast"
+      ],
+      [
+        "Auto World",
+        "exhausted collection cooldown",
+        "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      ],
+      [
+        "Johnny Lightning",
+        "exhausted collection cooldown",
+        "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
+      ],
+      [
+        "Johnny Lightning",
+        "exhausted collection cooldown",
+        "https://www.autoworldstore.com/collections/die-cast-1"
+      ],
+      [
+        "Tarmac Works",
+        "exhausted collection cooldown",
+        "https://www.tarmacworks.com/collections/1-64-scale"
+      ],
+      [
+        "Kaido House",
+        "collection cooling down",
+        "https://www.kaidohouse.com/collections/diecast"
+      ],
+      [
+        "Hot Wheels",
+        "blocked",
+        "adaptive skip: blocked source"
+      ],
+      [
+        "Matchbox",
+        "blocked",
+        "adaptive skip: blocked source"
+      ],
+      [
+        "Tomica",
+        "blocked",
+        "adaptive skip: blocked source"
+      ],
+      [
+        "Majorette",
+        "blocked",
+        "adaptive skip: blocked source"
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        31,
+        0,
+        "product links",
+        46
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        32,
+        0,
+        "product links",
+        47
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        33,
+        0,
+        "product links",
+        44
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        34,
+        0,
+        "product links",
+        40
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        35,
+        0,
+        "product links",
+        42
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        36,
+        0,
+        "product links",
+        37
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        37,
+        0,
+        "product links",
+        37
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        38,
+        0,
+        "product links",
+        41
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        39,
+        0,
+        "product links",
+        43
+      ],
+      [
+        "wholesale",
+        "new listing leads",
+        40,
+        0,
+        "product links",
+        46
+      ],
+      [
+        "hobbysearch",
+        "blocked",
+        "adaptive skip: blocked source"
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1972guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1973guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1974guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1975guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1976guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1977guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1978guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive leads",
+        "https://southtexasdiecast.com/hwguide/1979guide.html",
+        0
+      ],
+      [
+        "Hot Wheels",
+        "historical archive index pages",
+        98
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0GKFK6CH1/ref=pd_bxgy_d_sccl_1/143-7045326-4058305?pd_rd_w=Ws9Hw&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFK6CH1&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640277/dp/B0FY1Y32J5/ref=pd_bxgy_d_sccl_2/143-7045326-4058305?pd_rd_w=Ws9Hw&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FY1Y32J5&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Compatible-Nissan-Limited-PR640289/dp/B0GKFLH9L3/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFLH9L3&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Compatible-Skyline-Hakosuka-PR640330/dp/B0FNQYJJJ5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FNQYJJJ5&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0GKFK6CH1/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFK6CH1&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640277/dp/B0FY1Y32J5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_4/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FY1Y32J5&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Model-Compatible-Tarmac-Works/dp/B0DW6BFV9C/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_5/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0DW6BFV9C&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0FNKN3FKN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_6/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FNKN3FKN&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/ERTL-Black-Cattle-Trailer-45967/dp/B0F6NWH5W6/ref=pd_bxgy_d_sccl_1/140-9724409-8406433?pd_rd_w=6XfJh&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0F6NWH5W6&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Risopen-Diecast-International-Lonestar-Collection/dp/B0D262W4RZ/ref=pd_sim_cpf_related_desktop_d_sccl_1_1/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0D262W4RZ&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Trailer-Grandkids-Christmas-Birthday-Redwhite/dp/B0FHKH41HM/ref=pd_sim_cpf_related_desktop_d_sccl_1_2/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0FHKH41HM&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Truck-Transporter-Trailer-Model-Chevrolet/dp/B0FGNQ6BXV/ref=pd_sim_cpf_related_desktop_d_sccl_1_3/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0FGNQ6BXV&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/NUOTIE-MTVR-MK23-Collection-Camouflage/dp/B0G1H5J9FQ/ref=pd_sim_cpf_related_desktop_d_sccl_1_6/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0G1H5J9FQ&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0H1F8S4GL/ref=pd_bxgy_d_sccl_1/140-9637738-9473308?pd_rd_w=pLe50&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0H1F8S4GL&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTG93W7W/ref=pd_bxgy_d_sccl_2/140-9637738-9473308?pd_rd_w=pLe50&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTG93W7W&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0H1F8S4GL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0H1F8S4GL&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTG93W7W/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTG93W7W&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative inspected",
+        "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTFW72FC/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTFW72FC&psc=1",
+        0
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGFG34K/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_4/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGFG34K&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "adaptive",
+        "alternative skipped",
+        "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGBZSGJ/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_5/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGBZSGJ&psc=1",
+        "HTTP Error 503: Service Unavailable"
+      ],
+      [
+        "V6.1",
+        "wholesale product pages attempted",
+        0,
+        "exact listing details",
+        1870
+      ],
+      [
+        "V4.1",
+        "new page inspections",
+        0,
+        "pending accessible queue exhausted"
+      ],
+      [
+        "V4.6",
+        "product links inspected",
+        45886,
+        "exact scale/SKU matches",
+        240
+      ],
+      [
+        "V4.9",
+        "cached product requests avoided",
+        0,
+        "unique cached endpoints",
+        2070
+      ],
+      [
+        "V4.5",
+        "independent storefront searches",
+        3,
+        "wholesale SKU backlog",
+        1793,
+        "new search records inspected",
+        3
+      ],
+      [
+        "V4.7",
+        "manufacturer-matched review candidates",
+        77,
+        "excluded or duplicate",
+        163
+      ],
+      [
+        "V5.0",
+        "official exact variant matches",
+        238,
+        "errors",
+        2
+      ],
+      [
+        "V4.8",
+        "official-host candidates",
+        144,
+        "publication approved",
+        0
+      ],
+      [
+        "V5.2",
+        "official detail evidence records",
+        253
+      ],
+      [
+        "V6.1",
+        "independent exact-variant publication candidates",
+        0
+      ],
+      [
+        "official structured verification",
+        "attempted",
+        0,
+        "exact records",
+        0
+      ],
+      [
+        "V5.1",
+        "unique official candidates for final review",
+        121,
+        "approved for publication",
+        0
+      ],
+      [
+        "V4.4",
+        "historical master available",
+        false,
+        "combined records",
+        6951,
+        "cross-source candidates",
+        0
+      ]
+    ],
+    "publication": "no eligible additions",
+    "run_id": "47035642274",
+    "run_attempt": "1",
+    "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
+    "published": 0,
+    "eligible_verified": 0,
+    "research_status": "completed",
+    "publication_step_outcome": "success",
+    "report_completed_at": "2026-12-03T04:51:08.572182+00:00"
+  },
+  "publication": {
+    "published": 0,
+    "status": "no eligible additions",
+    "candidate_decisions": [
+      {
+        "sku": "T64-106-BK",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 LB-WORKS 720S Black - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/1-64-lb-works-720s-black-tarmac-works-hobby64?variant=50161024729345"
+      },
+      {
+        "sku": "T64-TL017-FU",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 RWB 993 Furusato with Tarmac Cards - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801"
+      },
+      {
+        "sku": "JLMC035B",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Muscle Cars USA 2025 Release 3 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220457566398"
+      },
+      {
+        "sku": "JLMC035A",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Muscle Cars USA 2025 Release 3 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220368076990"
+      },
+      {
+        "sku": "T64-106-WH",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 LB-WORKS 720S White - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/1-64-lb-works-720s-white-tarmac-works-hobby64?variant=50161181720833"
+      },
+      {
+        "sku": "T64G-080-TE3005",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 Vertex Ridge TE3005 Soarer with Tarmac Cards - GLOBAL64",
+        "source": "https://www.tarmacworks.com/products/1-64-vertex-ridge-te3005-soarer-with-tarmac-cards-global64?variant=49232865263873"
+      },
+      {
+        "sku": "T64-TL017-LBWK2",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 RWB 993 Liberty Walk with Container Packaging - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/1-64-rwb-993-liberty-walk-with-container-packaging-tarmac-works-hobby64?variant=48277089583361"
+      },
+      {
+        "sku": "JLPC009",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Pop Culture 2022 Release 4 (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-pop-culture-2022-release-4-6-car-sealed-case-1-64-diecast?variant=42250577346750"
+      },
+      {
+        "sku": "JLCG033B",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Classic Gold 2025 Release 1 Set B (6-Car Set) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-b-6-car-set-1-64-diecast-due-october-2025?variant=45385302606014"
+      },
+      {
+        "sku": "JLCG033A",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Classic Gold 2025 Release 1 Set A (6-Car Set) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-a-6-car-set-1-64-diecast-due-october-2025?variant=45385246408894"
+      },
+      {
+        "sku": "T64G-080-TE3006",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 VERTEX Ridge TE3006 Soarer Chrome Red - Tokyo Auto Salon 2026 Special Edition - Tarmac Works GLOBAL64",
+        "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-ridge-te3006-soarer-chrome-red-tokyo-auto-salon-2026-special-edition-global64?variant=48062172070145"
+      },
+      {
+        "sku": "AWDC008",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Display Case (6 Pack) for 1:64 scale",
+        "source": "https://www.autoworldstore.com/products/auto-world-display-case-6-pack-for-1-64-scale?variant=35005660823704"
+      },
+      {
+        "sku": "AWDC003",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Six Car Interlocking Display Case 1:64 Scale",
+        "source": "https://www.autoworldstore.com/products/auto-world-six-car-interlocking-display-case-1-64-scale?variant=35005655318680"
+      },
+      {
+        "sku": "JLMC034B",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Muscle Cars USA 2025 Release 1 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457115054270"
+      },
+      {
+        "sku": "AWBC003",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Big Country Collectibles 2025 Release 1 (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-big-country-collectibles-2025-release-1-6-car-sealed-case-1-64-diecast-due-late-january-2026?variant=45704685781182"
+      },
+      {
+        "sku": "T64-067-TC",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 NISMO GT-R LM (1995 Launch Ver.) - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-nismo-gt-r-lm-1995-launch-ver-hobby64?variant=46380608389377"
+      },
+      {
+        "sku": "JLSF027B",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Street Freaks 2025 Release 1 Set B (6-Car Sealed Case) 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-b-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420966314174"
+      },
+      {
+        "sku": "T64-TL017-10TH",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 RWB 993 Tarmac Works 10th Anniversary - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-rwb-993-tarmac-works-10th-anniversary-hobby64?variant=46968110612737"
+      },
+      {
+        "sku": "JLSS003",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320"
+      },
+      {
+        "sku": "JLSS002",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208"
+      },
+      {
+        "sku": "T64G-088-BL",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+        "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985"
+      },
+      {
+        "sku": "T64G-088-BL-B",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
+        "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097"
+      },
+      {
+        "sku": "T64G-023-EVA02-B",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
+        "source": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729"
+      },
+      {
+        "sku": "T64-TL017-KJ",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 RWB 993 Karajishi Special Edition - Tarmac Works HOBBY64",
+        "source": "https://www.tarmacworks.com/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64?variant=50367270617345"
+      },
+      {
+        "sku": "T64G-018-MN",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "1/64 VERTEX Silvia (S 14) Minnie Mouse - Tarmac Works GLOBAL64",
+        "source": "https://www.tarmacworks.com/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64?variant=49406253007105"
+      },
+      {
+        "sku": "TW-Carpsule-blue",
+        "manufacturer": "Tarmac Works",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Carpsule 1/64 Model Car Bag Charm (Blue) - Tarmac Works",
+        "source": "https://www.tarmacworks.com/products/tarmac-works-capsule-bag-charm?variant=48186677821697"
+      },
+      {
+        "sku": "T64-DISPLAY",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "6-Car 1/64 Diecast Display Case - Tarmac Works",
+        "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-6-car-display-case?variant=43814346293505"
+      },
+      {
+        "sku": "IG2331",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752"
+      },
+      {
+        "sku": "IG2336",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152"
+      },
+      {
+        "sku": "IG2334",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328"
+      },
+      {
+        "sku": "IG2338",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592"
+      },
+      {
+        "sku": "IG2339",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824"
+      },
+      {
+        "sku": "IG2337",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Yellow Green - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-yellow-green?variant=39558089703584"
+      },
+      {
+        "sku": "IG2332",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Red Metallic - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-red-metallic?variant=39558077448352"
+      },
+      {
+        "sku": "IG2333",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Pearl White - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pearl-white?variant=38081850048672"
+      },
+      {
+        "sku": "IG2335",
+        "manufacturer": "Tarmac Works",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "1/64 PANDEM Supra (A90) Matte Purple - Ignition Model",
+        "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?variant=38081843298464"
+      },
+      {
+        "sku": "JLSP333",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning The Monkees Monkeemobile w/Tin display 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542"
+      },
+      {
+        "sku": "JLSP345",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Rat Fink Dragster 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-rat-fink-dragster-1-64-scale-diecast?variant=42948415062206"
+      },
+      {
+        "sku": "JLSP304",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-1-64-scale-diecast?variant=41931915755710"
+      },
+      {
+        "sku": "JLSP265",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Modern Clue 2000 Corvette Z06 Mr Green, Billiard Room w/Revolver & Poker Chip 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550"
+      },
+      {
+        "sku": "JLSP395",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Classic Plastic George Barris Ice Cream Truck 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-plastic-george-barris-ice-cream-truck-1-64-scale-diecast-due-november-2024?variant=44598044524734"
+      },
+      {
+        "sku": "JLSP302",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662"
+      },
+      {
+        "sku": "JLSP303",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Monster Truck Tiki Terror 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918"
+      },
+      {
+        "sku": "JLSP310",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit (Black Tire Edition) 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894"
+      },
+      {
+        "sku": "JLSP308",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! (Black Tire Edition) 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390"
+      },
+      {
+        "sku": "JLBT024barris",
+        "manufacturer": "Johnny Lightning",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Johnny Lightning Barris Kopper Kart w/Enclosed Car Trailer 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302"
+      },
+      {
+        "sku": "JLCG034B",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Classic Gold 2026 Release 1 Set B (6-Car Set) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2026-release-1-set-b-6-car-set-1-64-diecast-due-late-february-2026-copy?variant=45789691838654"
+      },
+      {
+        "sku": "JLMC034A",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Muscle Cars USA 2025 Release 1 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-a-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457109319870"
+      },
+      {
+        "sku": "JLSF027A",
+        "manufacturer": "Johnny Lightning",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Johnny Lightning Street Freaks 2025 Release 1 Set A (6-Car Sealed Case) 1:64 Scale Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-a-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420948816062"
+      },
+      {
+        "sku": "AWSP180B",
+        "manufacturer": "Auto World",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Auto World 1990 Eagle Talon TSi (Gloss Black Body) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-gloss-black-body-1-64-diecast-due-march-2025?variant=44828610166974"
+      },
+      {
+        "sku": "AWSP196B",
+        "manufacturer": "Auto World",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Auto World 1991 Eagle Talon Tsi (Medium Quartz Metallic) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-1991-eagle-talon-tsi-medium-quartz-metallic-1-64-diecast-due-october-2025?variant=45342803919038"
+      },
+      {
+        "sku": "AWSP196A",
+        "manufacturer": "Auto World",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Auto World 1991 Eagle Talon Tsi (Bright White) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-1991-eagle-talon-tsi-bright-white-1-64-diecast-due-october-2025?variant=45342802247870"
+      },
+      {
+        "sku": "AW64452B",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2024 Release 3 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828400156862"
+      },
+      {
+        "sku": "AW64502A",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 1 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-1-set-a-6-car-sealed-case-1-64-diecast-due-may-2025?variant=44973919142078"
+      },
+      {
+        "sku": "AW64452A",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2024 Release 3 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828373352638"
+      },
+      {
+        "sku": "AW64512A",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 2 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-a-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342689460414"
+      },
+      {
+        "sku": "AW64502B",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 1 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-may-2025?variant=44973940998334"
+      },
+      {
+        "sku": "AW64522A",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 3 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999983395006"
+      },
+      {
+        "sku": "AW64512B",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 2 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-b-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342723801278"
+      },
+      {
+        "sku": "AW64522B",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2025 Release 3 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999990702270"
+      },
+      {
+        "sku": "AW64532A",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2026 Release 1 Set A (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-a-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412091556030"
+      },
+      {
+        "sku": "AWSP180A",
+        "manufacturer": "Auto World",
+        "reason": "vehicle make absent or ambiguous",
+        "title": "Auto World 1990 Eagle Talon TSi (Flash Red Body Color w/Gloss Black Upper Roof & Trunk) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/auto-world-1990-eagle-talon-tsi-flash-red-body-color-w-gloss-black-upper-roof-trunk-1-64-diecast?variant=47380437172414"
+      },
+      {
+        "sku": "AW64532B",
+        "manufacturer": "Auto World",
+        "reason": "non-individual vehicle or manufacturer attribution requires review",
+        "title": "Auto World Premium 2026 Release 1 Set B (6-Car Sealed Case) 1:64 Diecast",
+        "source": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-b-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412145918142"
+      }
+    ],
+    "eligible": 0,
+    "conflicting_candidates": {},
+    "catalog_base_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
+    "catalog_base_count": 599,
+    "catalog_count": 599,
+    "workflow_run": {
+      "run_id": "47035642274",
+      "run_attempt": "1",
+      "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971"
+    }
+  }
+}
