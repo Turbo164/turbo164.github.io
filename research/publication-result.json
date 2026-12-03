@@ -3,6 +3,20 @@
   "status": "no eligible additions",
   "candidate_decisions": [
     {
+      "sku": "T64-106-BK",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 LB-WORKS 720S Black - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-lb-works-720s-black-tarmac-works-hobby64?variant=50161024729345"
+    },
+    {
+      "sku": "T64-TL017-FU",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 RWB 993 Furusato with Tarmac Cards - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801"
+    },
+    {
       "sku": "JLMC035B",
       "manufacturer": "Johnny Lightning",
       "reason": "non-individual vehicle or manufacturer attribution requires review",
@@ -15,6 +29,27 @@
       "reason": "non-individual vehicle or manufacturer attribution requires review",
       "title": "Johnny Lightning Muscle Cars USA 2025 Release 3 Set A (6-Car Sealed Case) 1:64 Diecast",
       "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220368076990"
+    },
+    {
+      "sku": "T64-106-WH",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 LB-WORKS 720S White - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-lb-works-720s-white-tarmac-works-hobby64?variant=50161181720833"
+    },
+    {
+      "sku": "T64G-080-TE3005",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 Vertex Ridge TE3005 Soarer with Tarmac Cards - GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-vertex-ridge-te3005-soarer-with-tarmac-cards-global64?variant=49232865263873"
+    },
+    {
+      "sku": "T64-TL017-LBWK2",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 RWB 993 Liberty Walk with Container Packaging - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-liberty-walk-with-container-packaging-tarmac-works-hobby64?variant=48277089583361"
     },
     {
       "sku": "JLPC009",
@@ -36,6 +71,13 @@
       "reason": "non-individual vehicle or manufacturer attribution requires review",
       "title": "Johnny Lightning Classic Gold 2025 Release 1 Set A (6-Car Set) 1:64 Diecast",
       "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-a-6-car-set-1-64-diecast-due-october-2025?variant=45385246408894"
+    },
+    {
+      "sku": "T64G-080-TE3006",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 VERTEX Ridge TE3006 Soarer Chrome Red - Tokyo Auto Salon 2026 Special Edition - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-ridge-te3006-soarer-chrome-red-tokyo-auto-salon-2026-special-edition-global64?variant=48062172070145"
     },
     {
       "sku": "AWDC008",
@@ -66,11 +108,25 @@
       "source": "https://www.autoworldstore.com/products/pre-order-auto-world-big-country-collectibles-2025-release-1-6-car-sealed-case-1-64-diecast-due-late-january-2026?variant=45704685781182"
     },
     {
+      "sku": "T64-067-TC",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 NISMO GT-R LM (1995 Launch Ver.) - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-nismo-gt-r-lm-1995-launch-ver-hobby64?variant=46380608389377"
+    },
+    {
       "sku": "JLSF027B",
       "manufacturer": "Johnny Lightning",
       "reason": "non-individual vehicle or manufacturer attribution requires review",
       "title": "Johnny Lightning Street Freaks 2025 Release 1 Set B (6-Car Sealed Case) 1:64 Scale Diecast",
       "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-b-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420966314174"
+    },
+    {
+      "sku": "T64-TL017-10TH",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 RWB 993 Tarmac Works 10th Anniversary - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-rwb-993-tarmac-works-10th-anniversary-hobby64?variant=46968110612737"
     },
     {
       "sku": "JLSS003",
@@ -87,6 +143,118 @@
       "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208"
     },
     {
+      "sku": "T64G-088-BL",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985"
+    },
+    {
+      "sku": "T64G-088-BL-B",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097"
+    },
+    {
+      "sku": "T64G-023-EVA02-B",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
+      "source": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729"
+    },
+    {
+      "sku": "T64-TL017-KJ",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 RWB 993 Karajishi Special Edition - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64?variant=50367270617345"
+    },
+    {
+      "sku": "T64G-018-MN",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "1/64 VERTEX Silvia (S 14) Minnie Mouse - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64?variant=49406253007105"
+    },
+    {
+      "sku": "TW-Carpsule-blue",
+      "manufacturer": "Tarmac Works",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Carpsule 1/64 Model Car Bag Charm (Blue) - Tarmac Works",
+      "source": "https://www.tarmacworks.com/products/tarmac-works-capsule-bag-charm?variant=48186677821697"
+    },
+    {
+      "sku": "T64-DISPLAY",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "6-Car 1/64 Diecast Display Case - Tarmac Works",
+      "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-6-car-display-case?variant=43814346293505"
+    },
+    {
+      "sku": "IG2331",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752"
+    },
+    {
+      "sku": "IG2336",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152"
+    },
+    {
+      "sku": "IG2334",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328"
+    },
+    {
+      "sku": "IG2338",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592"
+    },
+    {
+      "sku": "IG2339",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824"
+    },
+    {
+      "sku": "IG2337",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Yellow Green - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-yellow-green?variant=39558089703584"
+    },
+    {
+      "sku": "IG2332",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Red Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-red-metallic?variant=39558077448352"
+    },
+    {
+      "sku": "IG2333",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Pearl White - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pearl-white?variant=38081850048672"
+    },
+    {
+      "sku": "IG2335",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Matte Purple - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?variant=38081843298464"
+    },
+    {
       "sku": "JLSP333",
       "manufacturer": "Johnny Lightning",
       "reason": "vehicle make absent or ambiguous",
@@ -99,13 +267,6 @@
       "reason": "vehicle make absent or ambiguous",
       "title": "Johnny Lightning Rat Fink Dragster 1:64 Scale Diecast",
       "source": "https://www.autoworldstore.com/products/johnny-lightning-rat-fink-dragster-1-64-scale-diecast?variant=42948415062206"
-    },
-    {
-      "sku": "JLSP304",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-1-64-scale-diecast?variant=41931915755710"
     },
     {
       "sku": "JLSP265",
@@ -275,7 +436,7 @@
   "catalog_base_count": 599,
   "catalog_count": 599,
   "workflow_run": {
-    "run_id": "47113362552",
+    "run_id": "47149693837",
     "run_attempt": "1",
     "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971"
   }
