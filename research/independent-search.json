@@ -300394,7 +300394,7 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Diecast Masters|84646CS": {
-    "checked": "2026-12-03T00:45:56.892847+07:00",
+    "checked": "2026-12-03T14:18:04.096828+07:00",
     "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Diecast Masters|84646CS": {
@@ -301194,6 +301194,10 @@
   },
   "https://hotdc.sg|DCP/First Gear|60-2290": {
     "checked": "2026-12-03T11:29:57.975748+07:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://hotdc.sg|INNO64|IN64-190P-DCM": {
+    "checked": "2026-12-03T14:18:04.096828+07:00",
     "error": "HTTP Error 404: Not Found"
   }
 }

@@ -477,10 +477,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 15,
-  "v61 extra last wholesale": "f28afa28235639f26eda0455ab28d86b4dc6de0c9c42caef39a6bf988d605a84",
-  "v61 extra wholesale": 41,
-  "v61 historical cursor": 17,
+  "collection_rotation": 1,
+  "v61 extra last wholesale": "595b1bd8ede4457d7c1c3b5cd6b16c2ab0e4b68688f6299829a392fef3468a16",
+  "v61 extra wholesale": 1,
+  "v61 historical cursor": 25,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -522,7 +522,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 587,
+  "wholesale search cursor": 589,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 15,
   "Panzerkampf verify cursor": 0,
@@ -679,7 +679,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 86,
-  "v63_retailer_rotation": 2,
+  "v63_retailer_rotation": 3,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -2770,29 +2770,89 @@
     "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGBZSGJ/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_5/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGBZSGJ&psc=1": {
       "checked": "2026-12-03T11:29:57.975748+07:00",
       "error": "HTTP Error 503: Service Unavailable"
+    },
+    "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGFD3TC/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_6/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGFD3TC&psc=1": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.amazon.com/Hot-Wheels-Cars-Trucks-10-Pack/dp/B0DJSM5L6X/ref=dp_fod_d_sccl_1/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0DJSM5L6X&psc=1": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.amazon.com/Hot-Wheels-Styles-Amazon-Exclusive/dp/B000B6MKMO/ref=dp_fod_d_sccl_2/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B000B6MKMO&psc=1": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.amazon.com/Matchbox-Die-Cast-Multipack-Including-Exclusive/dp/B0CPKBVXMD/ref=dp_fod_d_sccl_3/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0CPKBVXMD&psc=1": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100823703:12000060295672585&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013100823703%7C_p_origin_prod%3A1005012795519380&pvid=8d8347b1-936e-4135-bb03-2be5504cd593": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410927029:12000061136972044&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410927029%7C_p_origin_prod%3A1005012961798959&pvid=8d8347b1-936e-4135-bb03-2be5504cd593": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/basket.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/default.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/IG4213.jpg": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/basket.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/default.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/M62307.jpg": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/basket.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/default.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/M62303.jpg": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/basket.asp": {
+      "checked": "2026-12-03T14:18:04.096828+07:00",
+      "new_leads": 0
     }
   },
   "adaptive_source_queue": [
-    "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGFD3TC/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_6/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGFD3TC&psc=1",
-    "https://www.amazon.com/Hot-Wheels-Cars-Trucks-10-Pack/dp/B0DJSM5L6X/ref=dp_fod_d_sccl_1/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0DJSM5L6X&psc=1",
-    "https://www.amazon.com/Hot-Wheels-Styles-Amazon-Exclusive/dp/B000B6MKMO/ref=dp_fod_d_sccl_2/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B000B6MKMO&psc=1",
-    "https://www.amazon.com/Matchbox-Die-Cast-Multipack-Including-Exclusive/dp/B0CPKBVXMD/ref=dp_fod_d_sccl_3/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0CPKBVXMD&psc=1",
-    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100823703:12000060295672585&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013100823703%7C_p_origin_prod%3A1005012795519380&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
-    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410927029:12000061136972044&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410927029%7C_p_origin_prod%3A1005012961798959&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
-    "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/IG4213.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/M62307.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/M62303.jpg",
-    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/basket.asp",
     "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/default.asp",
     "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/M62302.jpg",
@@ -2915,7 +2975,19 @@
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/basket.asp",
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/default.asp",
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/IG4100.jpg"
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/IG4100.jpg",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/IG4213.jpg",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/M62307.jpg",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/Images/M62303.jpg"
   ],
   "Unknown manufacturer verify cursor": 114,
   "official_structured_evidence": {

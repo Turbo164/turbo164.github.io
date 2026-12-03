@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-03T11:29:57.975748+07:00",
+  "time": "2026-12-03T14:18:04.096828+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6951,
   "review_candidates": 1141,
-  "elapsed_research_seconds": 1270,
+  "elapsed_research_seconds": 1288,
   "catalog_count": 599,
   "lead_count": 6951,
   "sources": [
@@ -62,12 +62,12 @@
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
     ],
     [
       "Auto World",
       "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "https://www.autoworldstore.com/collections/diecast"
     ],
     [
       "Johnny Lightning",
@@ -112,23 +112,7 @@
     [
       "wholesale",
       "new listing leads",
-      31,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
+      41,
       0,
       "product links",
       44
@@ -136,58 +120,15 @@
     [
       "wholesale",
       "new listing leads",
-      34,
+      42,
       0,
       "product links",
-      40
+      4
     ],
     [
       "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
+      "no parseable product links",
       43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      46
     ],
     [
       "hobbysearch",
@@ -197,49 +138,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1972guide.html",
+      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1973guide.html",
+      "https://southtexasdiecast.com/hwguide/1980guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1974guide.html",
+      "https://southtexasdiecast.com/hwguide/1981guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1975guide.html",
+      "https://southtexasdiecast.com/hwguide/1982guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1978guide.html",
+      "https://southtexasdiecast.com/hwguide/1985guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1979guide.html",
+      "https://southtexasdiecast.com/hwguide/1986guide.html",
       0
     ],
     [
@@ -249,123 +190,123 @@
     ],
     [
       "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0GKFK6CH1/ref=pd_bxgy_d_sccl_1/143-7045326-4058305?pd_rd_w=Ws9Hw&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFK6CH1&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640277/dp/B0FY1Y32J5/ref=pd_bxgy_d_sccl_2/143-7045326-4058305?pd_rd_w=Ws9Hw&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FY1Y32J5&psc=1",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Compatible-Nissan-Limited-PR640289/dp/B0GKFLH9L3/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFLH9L3&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Compatible-Skyline-Hakosuka-PR640330/dp/B0FNQYJJJ5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FNQYJJJ5&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0GKFK6CH1/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0GKFK6CH1&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Compatible-Toyota-Limited-PR640277/dp/B0FY1Y32J5/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_4/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FY1Y32J5&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Model-Compatible-Tarmac-Works/dp/B0DW6BFV9C/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_5/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0DW6BFV9C&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Diecast-Collectibles-Model-Compatible-Race/dp/B0FNKN3FKN/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_6/143-7045326-4058305?pd_rd_w=pIcse&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=DA5S3J8B0VSQZC20P7PE&pd_rd_wg=eir7M&pd_rd_r=23817326-6704-429c-a07e-0653f0ab6986&pd_rd_i=B0FNKN3FKN&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/ERTL-Black-Cattle-Trailer-45967/dp/B0F6NWH5W6/ref=pd_bxgy_d_sccl_1/140-9724409-8406433?pd_rd_w=6XfJh&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0F6NWH5W6&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Risopen-Diecast-International-Lonestar-Collection/dp/B0D262W4RZ/ref=pd_sim_cpf_related_desktop_d_sccl_1_1/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0D262W4RZ&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Trailer-Grandkids-Christmas-Birthday-Redwhite/dp/B0FHKH41HM/ref=pd_sim_cpf_related_desktop_d_sccl_1_2/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0FHKH41HM&psc=1",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Truck-Transporter-Trailer-Model-Chevrolet/dp/B0FGNQ6BXV/ref=pd_sim_cpf_related_desktop_d_sccl_1_3/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0FGNQ6BXV&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/NUOTIE-MTVR-MK23-Collection-Camouflage/dp/B0G1H5J9FQ/ref=pd_sim_cpf_related_desktop_d_sccl_1_6/140-9724409-8406433?pd_rd_w=MhLHC&content-id=amzn1.sym.658de084-bf40-4760-8670-d0020c73a758&pf_rd_p=658de084-bf40-4760-8670-d0020c73a758&pf_rd_r=1B3NQSPCESC8DT45ZYB7&pd_rd_wg=W3qls&pd_rd_r=31c5056f-5280-4389-92bb-71b253b1a452&pd_rd_i=B0G1H5J9FQ&psc=1",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0H1F8S4GL/ref=pd_bxgy_d_sccl_1/140-9637738-9473308?pd_rd_w=pLe50&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0H1F8S4GL&psc=1",
-      "HTTP Error 503: Service Unavailable"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTG93W7W/ref=pd_bxgy_d_sccl_2/140-9637738-9473308?pd_rd_w=pLe50&content-id=amzn1.sym.a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_p=a1314b7c-0add-4b9e-9106-1bfe04ddc9a2&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTG93W7W&psc=1",
+      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGFD3TC/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_6/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGFD3TC&psc=1",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0H1F8S4GL/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_1/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0H1F8S4GL&psc=1",
+      "https://www.amazon.com/Hot-Wheels-Cars-Trucks-10-Pack/dp/B0DJSM5L6X/ref=dp_fod_d_sccl_1/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0DJSM5L6X&psc=1",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTG93W7W/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_2/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTG93W7W&psc=1",
+      "https://www.amazon.com/Hot-Wheels-Styles-Amazon-Exclusive/dp/B000B6MKMO/ref=dp_fod_d_sccl_2/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B000B6MKMO&psc=1",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.amazon.com/Jada-Majorette-Collection-Die-Cast-Collectors/dp/B0FTFW72FC/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_3/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTFW72FC&psc=1",
+      "https://www.amazon.com/Matchbox-Die-Cast-Multipack-Including-Exclusive/dp/B0CPKBVXMD/ref=dp_fod_d_sccl_3/140-3186682-0668928?pd_rd_w=bsur9&content-id=amzn1.sym.c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_p=c9fb9865-4d2c-4ceb-ba49-da7c55243c76&pf_rd_r=8E8CBEZ7Y1AAG8D364XN&pd_rd_wg=eJ9yo&pd_rd_r=99652d14-5261-42e0-a2df-49aed3a16ff9&pd_rd_i=B0CPKBVXMD&psc=1",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013100823703:12000060295672585&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013100823703%7C_p_origin_prod%3A1005012795519380&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410927029:12000061136972044&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410927029%7C_p_origin_prod%3A1005012961798959&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005013410925040:12000061158394419&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005013410925040%7C_p_origin_prod%3A1005012913510304&pvid=8d8347b1-936e-4135-bb03-2be5504cd593",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGFG34K/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_4/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGFG34K&psc=1",
-      "HTTP Error 503: Service Unavailable"
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/IG4213.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/default.asp",
+      0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.amazon.com/Majorette-Collection-Die-Cast-Display-Collectors/dp/B0FTGBZSGJ/ref=sims_dp_d_dex_ai_rank_model_1_d_v1_d_sccl_1_5/140-9637738-9473308?pd_rd_w=s9bn3&content-id=amzn1.sym.bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_p=bb4a0aac-c2b4-4b4b-a0c8-9aa89b28dce3&pf_rd_r=PDK07ZCDC7A0WT2P7H5E&pd_rd_wg=Y1v2G&pd_rd_r=f88ad6c6-36a5-420f-8731-33115b54ff48&pd_rd_i=B0FTGBZSGJ&psc=1",
-      "HTTP Error 503: Service Unavailable"
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/M62307.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/default.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative skipped",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/NEW-ITEMS/products/14/",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/M62303.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/basket.asp",
+      0
     ],
     [
       "V6.1",
@@ -397,11 +338,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      3,
+      2,
       "wholesale SKU backlog",
       1793,
       "new search records inspected",
-      3
+      2
     ],
     [
       "V4.7",
@@ -459,12 +400,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "47035642274",
+  "run_id": "47056763686",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-03T04:51:08.572182+00:00"
+  "report_completed_at": "2026-12-03T07:39:33.002515+00:00"
 }
