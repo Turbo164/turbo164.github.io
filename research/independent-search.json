@@ -300192,7 +300192,7 @@
     "error": "HTTP Error 404: Not Found"
   },
   "https://www.kaidohouse.com|CM Model|CM64-ZONDAF-02": {
-    "checked": "2026-12-02T17:22:23.684265+07:00",
+    "checked": "2026-12-03T06:47:22.478873+07:00",
     "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|CM Model|CM64-ZONDAF-02": {
@@ -300211,7 +300211,7 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|CM Model|CM64-720SEGTR-02": {
-    "checked": "2026-12-02T17:22:23.684265+07:00",
+    "checked": "2026-12-03T06:47:22.478873+07:00",
     "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|CM Model|CM64-720SEGTR-02": {
@@ -300661,5 +300661,531 @@
     "checked": "2026-12-03T04:51:25.174979+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://hotdc.sg|BM Creations|64B0374": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PB-55726|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "*PREORDER* MINIGT 1:64 Toyota Supra BOMEX \u201cThe Fast and the Furious\u201d Brian O\u2019Conner",
+        "url": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=1&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=76331e0fb&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Mazda RX-7 (FD3S) VeilSide Forunte Edition in Grey",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-mazda-rx-7-fd3s-veilside-forunte-edition-in-grey?_pos=2&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=76331e0fb&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Toyota Supra VeilSide Combat V-II in Combat Grey",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-toyota-supra-veilside-combat-v-ii-in-combat-grey?_pos=3&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=76331e0fb&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Porsche 911 1964 in Slate Grey",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-1964-in-slate-grey?_pos=4&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=76331e0fb&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PB-55726|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PB-55726|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "1/64 Toyota GR Corolla Grey with oil can packaging - Tarmac Works GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-grey-with-oil-can-packaging-tarmac-works-global64?_pos=1&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=1ca911879&_ss=e"
+      },
+      {
+        "title": "1/64 Mazda RX-7 VeilSide Fortune7 Grey Metallic / Black - Tarmac Works GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-mazda-rx-7-veilside-fortune7-grey-metallic-black-global64?_pos=2&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=1ca911879&_ss=e"
+      },
+      {
+        "title": "1/64 Honda NSX (NA1) Titanium Gray - Ignition Model",
+        "url": "https://www.tarmacworks.com/products/ignition-model-1-64-honda-nsx-na1-titanium-gray?_pos=3&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=1ca911879&_ss=e"
+      },
+      {
+        "title": "1/64 Old & New 997 Gray Metallic - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-old-new-997-gray-metallic-road64?_pos=4&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=1ca911879&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Grey - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-grey-road64?_pos=5&_psq=Paragon+Models+2023+Toyota+Fortuner+Gray+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=1ca911879&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PB-55726|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PB-55703|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Tarmac Works 1:64 Toyota Hilux White",
+        "url": "https://www.modelcarshouston.com/products/toyota-hilux-white?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=7728dd614&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PB-55703|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PB-55703|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "1/64 Toyota Hilux AXCR 2017 with Truck Packaging - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Grey - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-grey-road64?_pos=2&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux White - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-white-hobby64-1?_pos=3&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Toyo Tires - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-toyo-tires-hobby64?_pos=4&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Red - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-red?_pos=5&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Supra - Complex Con 2025 Special Edition with Exclusive Gift - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-supra-complex-con-2025-special-edition-hobby64?_pos=6&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Honda Ballade Sports MUGEN CR-X Pro Silver with Tarmac Cards Combo Set - GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-honda-ballade-sports-mugen-cr-x-pro-silver-with-tarmac-cards-global64?_pos=7&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hiace Widebody Monsters University with Tarmac Cards - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/1-64-toyota-hiace-widebody-monsters-university-with-tarmac-cards-tarmac-works-hobby64?_pos=8&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Audi Quattro Silver - Schuco X Tarmac Works COLLAB64",
+        "url": "https://www.tarmacworks.com/products/schuco-x-tarmac-works-1-64-audi-quattro-silver-collab64?_pos=9&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 917 KH Test Car #22 - Curitiba64",
+        "url": "https://www.tarmacworks.com/products/curitiba64-1-64-porsche-917-kh-test-car-22?_pos=10&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+White+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a962c1390&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PB-55703|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PB-55702|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Tarmac Works 1:64 Toyota Hilux White",
+        "url": "https://www.modelcarshouston.com/products/toyota-hilux-white?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=df64bfb1d&_ss=e"
+      },
+      {
+        "title": "Tarmac Works 1:64 Toyota Hilux AXCR 2016 Show Car",
+        "url": "https://www.modelcarshouston.com/products/preorder-toyota-hilux-axcr-2016-show-car?_pos=2&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=df64bfb1d&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PB-55702|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Auto World 2019 Chevy Silverado High Country (Silver Ice)\u00a01:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-auto-world-2019-chevy-silverado-high-country-silver-ice-1-64-diecast-due-april-2026?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=ae8c902f0&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PB-55702|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "1/64 Toyota Hilux AXCR 2017 with Truck Packaging - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Grey - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-grey-road64?_pos=2&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Toyo Tires - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-toyo-tires-hobby64?_pos=3&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux White - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-white-hobby64-1?_pos=4&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Red - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-red?_pos=5&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Honda Ballade Sports MUGEN CR-X Pro Silver with Tarmac Cards Combo Set - GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-honda-ballade-sports-mugen-cr-x-pro-silver-with-tarmac-cards-global64?_pos=6&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Mitsubishi Fuso Super Great LB-TRUCKS - Tarmac Works TRUCK64",
+        "url": "https://www.tarmacworks.com/products/1-64-mitsubishi-fuso-super-great-lb-trucks-tarmac-works-truck64?_pos=7&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Koenigsegg One:1 KNC - Tarmac Works GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/1-64-koenigsegg-one-1-knc-tarmac-works-global64?_pos=8&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Sprinter Trueno AE86 Widebody Black/Grey - Designed by Jon Sibal - Malaysia Special Edition - Tarmac Works GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-black-grey-malaysia-special-edition-global64?_pos=9&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Black+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=dd3f19025&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PB-55702|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PB-55701|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Tarmac Works 1:64 Toyota Hilux with Camper in Grey",
+        "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-hilux-with-camper-in-grey?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=fa7d4f4fb&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PB-55701|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Auto World 2019 Chevy Silverado High Country (Oakwood Metallic)\u00a01:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-auto-world-2019-chevy-silverado-high-country-oakwood-metallic-1-64-diecast-due-april-2026?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=555db61ba&_ss=e"
+      },
+      {
+        "title": "Auto World 2019 Chevy Silverado High Country (Silver Ice)\u00a01:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-auto-world-2019-chevy-silverado-high-country-silver-ice-1-64-diecast-due-april-2026?_pos=2&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=555db61ba&_ss=e"
+      },
+      {
+        "title": "Auto World 2005 Chevy Silverado SS Custom (Single Cab) (Teal Turquoise Metallic) 1:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-auto-world-2005-chevy-silverado-ss-custom-single-cab-teal-turquoise-metallic-1-64-diecast-due-may-2025?_pos=3&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=555db61ba&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PB-55701|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "1/64 Toyota Hilux AXCR 2017 with Truck Packaging - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64?_pos=1&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Toyo Tires - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-toyo-tires-hobby64?_pos=2&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Grey - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-grey-road64?_pos=3&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux White - Tarmac Works HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-white-hobby64-1?_pos=4&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Toyota Hilux Red - Tarmac Works ROAD64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-red?_pos=5&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Audi Quattro Silver - Schuco X Tarmac Works COLLAB64",
+        "url": "https://www.tarmacworks.com/products/schuco-x-tarmac-works-1-64-audi-quattro-silver-collab64?_pos=6&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Honda Ballade Sports MUGEN CR-X Pro Silver with Tarmac Cards Combo Set - GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-honda-ballade-sports-mugen-cr-x-pro-silver-with-tarmac-cards-global64?_pos=7&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Mitsubishi Fuso Super Great EVA Racing - Tarmac Works TRUCK64",
+        "url": "https://www.tarmacworks.com/products/1-64-mitsubishi-fuso-super-great-eva-racing-tarmac-works-truck64-copy?_pos=8&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Mitsubishi Fuso Super Great LB-TRUCKS - Tarmac Works TRUCK64",
+        "url": "https://www.tarmacworks.com/products/1-64-mitsubishi-fuso-super-great-lb-trucks-tarmac-works-truck64?_pos=9&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      },
+      {
+        "title": "1/64 Koenigsegg One:1 KNC - Tarmac Works GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/1-64-koenigsegg-one-1-knc-tarmac-works-global64?_pos=10&_psq=Paragon+Models+2025+Toyota+Hilux+Champ+Tamaraw+Pickup+Truck+Silver+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=51b5f5df5&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PB-55701|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-65879|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "*PREORDER* INNO64 1:64 Porsche 997 PANDEM \"PINK PIG\" Edition",
+        "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-porsche-997-pandem-pink-pig-edition?_pos=1&_psq=Paragon+Models+2026+Porsche+911+GT3+%28992.2%29+%2323+%22Pink+Pig%22+Pink+with+Graphics+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a2845df05&_ss=e"
+      },
+      {
+        "title": "RWB 993 Pink Pig Livery",
+        "url": "https://www.modelcarshouston.com/products/rwb-993-pink?_pos=2&_psq=Paragon+Models+2026+Porsche+911+GT3+%28992.2%29+%2323+%22Pink+Pig%22+Pink+with+Graphics+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a2845df05&_ss=e"
+      },
+      {
+        "title": "INNO64 1:64 Porsche 997 Liberty Walk in Pink Pig Special Edition",
+        "url": "https://www.modelcarshouston.com/products/inno64-1-64-porsche-997-liberty-walk-in-pink-pig-special-edition?_pos=3&_psq=Paragon+Models+2026+Porsche+911+GT3+%28992.2%29+%2323+%22Pink+Pig%22+Pink+with+Graphics+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=a2845df05&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-65879|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-65879|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-65879|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-56810|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-56810|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-56810|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-56810|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-56262|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-56262|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-56262|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-56262|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-55880|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "*PREORDER* MINI GT 1:64 Porsche 911 GT3 R (992) #77 AO Racing \u201cSkeleton Rexy\u201d 2026 IMSA Petit Le Mans \u2013 (Glow in the Dark)",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-992-77-ao-racing-skeleton-rexy-2026-imsa-petit-le-mans-glow-in-the-dark?_pos=1&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "*PREORDER* Tarmac Works x MiniChamps 1:64 Porsche GT3RS (992.2) MR in Red & White",
+        "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-x-minichamps-1-64-porsche-gt3rs-992-2-mr-in-red-white?_pos=2&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "*PREORDER* Almost Real \"AR Box\" 1:64 Porsche 911 GT3 R 2026 GT World Challenge Asia Mandalika #911 Test Car",
+        "url": "https://www.modelcarshouston.com/products/preorder-almost-real-ar-box-1-64-porsche-911-gt3-r-2026-gt-world-challenge-asia-mandalika-911-test-car?_pos=3&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Porsche 911 (992) GT3 RS Weissach Package in Guards Red",
+        "url": "https://www.modelcarshouston.com/products/mini-gt-1-64-porsche-911-992-gt3-rs-weissach-package-in-guards-red?_pos=4&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "Tarmac Works 1:64 Porsche 911 (992) GT3 RS in White / Red",
+        "url": "https://www.modelcarshouston.com/products/tarmac-works-1-64-porsche-911-992-gt3-rs-in-white-red?_pos=5&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Porsche 911 GT3 R #77 AO Racing 2025 IMSA Petit Le Mans (LIMIT 1 PER PERSON)",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-77-ao-racing-2025-imsa-petit-le-mans?_pos=6&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "MINI GT 1:64 Porsche 911 GT3 R #80 AO Racing 2023 IMSA VIRgina Roxy",
+        "url": "https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-80-ao-racing-2023-imsa-virgina-roxy?_pos=7&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "Trends Hobby 1:64 Porsche 911 GT3 R Iron Dames 2025 Le Mans 24H LMGT3 #85",
+        "url": "https://www.modelcarshouston.com/products/preorder-trends-hobby-1-64-porsche-911-gt3-r-iron-dames-2025-le-mans-24h-lmgt3-85?_pos=8&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "MINIGT 1:64 Porsche 911 (992) GT3 RS Weissach Package in White with Pyro Red Accents",
+        "url": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-porsche-911-992-gt3-rs-weissach-package-in-white-with-pyro-red-accents?_pos=9&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      },
+      {
+        "title": "Trends Hobby 1:64 Porsche 911 GT3 R Manthey 1ST Phorm 2025 Le Mans 24H LMGT3 WINNER #92",
+        "url": "https://www.modelcarshouston.com/products/preorder-trends-hobby-1-64-porsche-911-gt3-r-manthey-1st-phorm-2025-le-mans-24h-lmgt3-winner-92?_pos=10&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e35e45fec&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-55880|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "Tamiya Porsche 911 GT3 RS (992) 1:24 Scale Model Kit",
+        "url": "https://www.autoworldstore.com/products/tamiya-porsche-911-gt3-rs-992-1-24-scale-model-kit?_pos=1&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=8744d3a28&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-55880|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [
+      {
+        "title": "1/64 Porsche 911 GT3 R N\u00fcrburgring 24h 2024 #33 - Tarmac Works x iXO Models HOBBY64",
+        "url": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2024-33-tarmac-works-x-ixo-models-hobby64?_pos=1&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 911 GT3 R DTM Champion 2023 #91 - Tarmac Works X iXO Models HOBBY64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-porsche-911-gt3-r-dtm-champion-2023-91-hobby64?_pos=2&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 911 GT3 R N\u00fcrburgring 24h 2025 #33 Special Edition - Tarmac Works x iXO Models HOBBY64",
+        "url": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2025-33-tarmac-works-x-ixo-models-hobby64?_pos=3&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 911 GT3 R DTM Champion 2025 #90 Ayhancan G\u00fcven - Tarmac Works x iXO Models HOBBY64",
+        "url": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-dtm-champion-2025-90-ayhancan-guven-tarmac-works-x-ixo-models-hobby64?_pos=4&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/43 Porsche 911 GT3 R GT World Challenge Asia 2025 Fuji #13 Phantom Global Racing - Tarmac Works x iXO Models HOBBY43",
+        "url": "https://www.tarmacworks.com/products/1-43-porsche-911-gt3-r-gt-world-challenge-asia-2025-fuji-13-phantom-global-racing-tarmac-works-x-ixo-models-hobby43?_pos=5&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 911 GT3 Cup (type 996) Presentation - TWOC Members Only Model - Tarmac Works X iXO Models GLOBAL64",
+        "url": "https://www.tarmacworks.com/products/tarmac-works-1-64-porsche-911-gt3-cup-type-996-presentation-twoc-members-only-model-global64?_pos=6&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 917 KH Test Car #22 - Curitiba64",
+        "url": "https://www.tarmacworks.com/products/curitiba64-1-64-porsche-917-kh-test-car-22?_pos=7&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 911 Carrera RS (964) Ruby Star - Schuco x Tarmac Works COLLAB64",
+        "url": "https://www.tarmacworks.com/products/1-64-porsche-911-carrera-rs-964-ruby-star-collab64-schuco-x-tarmac-works?_pos=8&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/43 Porsche 911 GT3 R Suzuka 1000km - Intercontinental GT Challenge 2025 #13 Phantom Global Racing - Mooneyes - Tarmac Works x iXO Models HOBBY43",
+        "url": "https://www.tarmacworks.com/products/1-43-porsche-911-gt3-r-suzuka-1000km-intercontinental-gt-challenge-2025-13-phantom-global-racing-mooneyes-tarmac-works-x-ixo-models-hobby43?_pos=9&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      },
+      {
+        "title": "1/64 Porsche 718 Spyder RS Viola Metallic - Tarmac Works X Minichamps COLLAB64",
+        "url": "https://www.tarmacworks.com/products/minichamps-x-tarmac-works-1-64-porsche-718-spyder-rs-viola-metallic-collab64?_pos=10&_psq=Paragon+Models+2025+Porsche+911+GT3+%28992.2%29+Viola+Purple+Metallic+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=6499c8792&_ss=e"
+      }
+    ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-55880|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-55804|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-55804|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-55804|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-55804|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-55627|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-55627|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-55627|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-55627|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-55549|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-55549|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-55549|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-55549|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|Paragon Models|PA-55530|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|Paragon Models|PA-55530|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|Paragon Models|PA-55530|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|Paragon Models|PA-55530|model": {
+    "checked": "2026-12-03T06:47:22.478873+07:00",
+    "error": "adaptive skip: blocked source"
   }
 }
