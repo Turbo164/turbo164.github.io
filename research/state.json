@@ -477,10 +477,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 11,
-  "v61 extra last wholesale": "ff2f2400e1decbc5934181f1aebed397b063cf4352da0cdbe5763cbb6be2480e",
-  "v61 extra wholesale": 1,
-  "v61 historical cursor": 7,
+  "collection_rotation": 12,
+  "v61 extra last wholesale": "48c4cea3bd029a63575a0f1bc26cdd5465ef3f7e6f9ab470fc566583303cf809",
+  "v61 extra wholesale": 11,
+  "v61 historical cursor": 15,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -489,7 +489,7 @@
   "M2 Machines verify cursor": 88,
   "Almost Real verify cursor": 5,
   "BBR verify cursor": 15,
-  "GreenLight verify cursor": 204,
+  "GreenLight verify cursor": 209,
   "Trends Hobby verify cursor": 14,
   "MotorHelix verify cursor": 24,
   "Model Model verify cursor": 20,
@@ -522,7 +522,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1285,
+  "wholesale search cursor": 1612,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 16,
   "Panzerkampf verify cursor": 0,
@@ -544,7 +544,7 @@
       "products": 201
     },
     "https://www.kaidohouse.com/collections/diecast": {
-      "checked": "2026-12-04T07:56:08.649211+07:00",
+      "checked": "2026-12-04T14:00:23.252645+07:00",
       "error": "adaptive skip: blocked source"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
@@ -679,7 +679,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 86,
-  "v63_retailer_rotation": 3,
+  "v63_retailer_rotation": 4,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -3642,29 +3642,89 @@
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/KHMG325a.2.jpg": {
       "checked": "2026-12-04T12:53:33.348495+07:00",
       "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001a.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001b.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001c.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/GT-002b.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/GT-002a.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/GT-003b.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/GT-003a.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/GT-004b.jpg": {
+      "checked": "2026-12-04T14:00:23.252645+07:00",
+      "new_leads": 0
     }
   },
   "adaptive_source_queue": [
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001a.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001b.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/GT-001c.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/GT-002b.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/GT-002a.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/GT-003b.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/GT-003a.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/GT-004b.jpg",
     "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/GT-004a.jpg",
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/basket.asp",
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/default.asp",
@@ -3766,7 +3826,29 @@
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/default.asp",
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/Images/KHMG325.1.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/Images/KHMG325a.2.jpg"
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-LANCIA-DELTA-HF-INTERGRAL-LAUNCH-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D325/Images/Images/Images/Images/Images/Images/KHMG325a.2.jpg",
+    "https://www.1999.co.jp/eng/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/Images/GT-001a.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/Images/GT-001b.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-PHANTOM-_-FREE-USA-SHIPPING/productinfo/7GT%2D591011%2DA/Images/Images/Images/Images/Images/Images/GT-001c.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/Images/GT-002b.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-GREY-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004AA/Images/Images/Images/Images/Images/Images/GT-002a.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/Images/GT-003b.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/Images/GT-003a.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/GT-004b.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/GT-004a.jpg"
   ],
   "Unknown manufacturer verify cursor": 114,
   "official_structured_evidence": {

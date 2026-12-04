@@ -9159,8 +9159,11 @@
     "checked": "2026-11-27T13:53:01.018023+07:00"
   },
   "https://www.diecastmodelswholesale.com/ferrari-458-italia-gt3-yellow-with-italian-flag-stripes-road64-series-1-64-diecast-model-car-by-tarmac-works/": {
-    "status": "no unambiguous product headings",
-    "checked": "2026-11-27T13:53:01.018023+07:00"
+    "manufacturer": "Tarmac Works",
+    "sku": "T64R-073-YL",
+    "title": "Ferrari 458 Italia GT3 Yellow with Italian Flag Stripes \"Road64\" Series 1/64 Diecast Model Car by Tarmac Works",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
   },
   "https://www.diecastmodelswholesale.com/datsun-510-74-daniel-wu-trans-am-b-sedan-2-5-challenge-2023-silver-and-red-hobby64-series-1-64-diecast-model-car-by-tarmac-works/": {
     "manufacturer": "Tarmac Works",
@@ -9205,8 +9208,8 @@
     "checked": "2026-11-27T13:53:01.018023+07:00"
   },
   "https://www.diecastmodelswholesale.com/shelby-mustang-gt500-gray-metallic-with-black-stripes-1-64-diecast-model-car-by-pop-race/": {
-    "checked": "2026-11-27T13:53:01.018023+07:00",
-    "error": "HTTP Error 500: Internal Server Error"
+    "checked": "2026-12-04T14:00:23.252645+07:00",
+    "error": "HTTP Error 404: Not Found"
   },
   "https://www.diecastmodelswholesale.com/mclaren-f1-orange-metallic-1-64-diecast-model-car-by-pop-race/": {
     "manufacturer": "Pop Race",
@@ -13381,5 +13384,40 @@
     "title": "1979 Jeep CJ-7 Golden Eagle \"Dixie\" Cream with Brown Top \"Hobby Exclusive\" 1/64 Diecast Model Car by Greenlight",
     "variant": "Default Title",
     "checked": "2026-12-04T12:53:33.348495+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/garbage-pail-kids-40th-anniversary-series-9-set-of-6-pieces-1-64-diecast-models-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "54130SET",
+    "title": "\"Garbage Pail Kids 40th Anniversary\" Series #9 Set of 6 pieces 1/64 Diecast Models by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/1977-ford-f-100-pickup-truck-free-wheelin-package-white-with-orange-stripes-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "GL30574",
+    "title": "1977 Ford F-100 Pickup Truck \"Free Wheelin' Package\" White with Orange Stripes \"Hobby Exclusive\" Series 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/78-ford-f-150-pickup-truck-free-wheelin-package-yellow-with-stripes-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "GL30573",
+    "title": "78 Ford F-150 Pickup Truck \"Free Wheelin' Package\" Yellow with Stripes \"Hobby Exclusive\" Series 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/77-ford-f-150-pickup-truck-free-wheelin-package-silver-metallic-with-stripes-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "GL30572",
+    "title": "77 Ford F-150 Pickup Truck \"Free Wheelin' Package\" Silver Metallic with Stripes \"Hobby Exclusive\" Series 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/1977-ford-f-100-pickup-truck-free-wheelin-package-black-with-stripes-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "GL30571",
+    "title": "1977 Ford F-100 Pickup Truck \"Free Wheelin' Package\" Black with Stripes \"Hobby Exclusive\" Series 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T14:00:23.252645+07:00"
   }
 }
