@@ -8284,8 +8284,11 @@
     "checked": "2026-11-27T11:53:21.681829+07:00"
   },
   "https://www.diecastmodelswholesale.com/mitsubishi-lancer-evolution-x-varis-rhd-right-hand-drive-light-blue-with-black-top-and-orange-stripes-1-64-diecast-model-car-by-cm-model/": {
-    "checked": "2026-11-27T11:53:21.681829+07:00",
-    "error": "HTTP Error 500: Internal Server Error"
+    "manufacturer": "CM Model",
+    "sku": "CM64-EVOX-01",
+    "title": "Mitsubishi Lancer Evolution X Varis RHD (Right Hand Drive) Light Blue with Black Top and Orange Stripes 1/64 Diecast Model Car by CM Model",
+    "variant": "Default Title",
+    "checked": "2026-12-04T12:53:33.348495+07:00"
   },
   "https://www.diecastmodelswholesale.com/pagani-huayra-codalunga-silver-metallic-with-sunroof-and-extra-wheels-1-64-diecast-model-car-by-cm-model/": {
     "manufacturer": "CM Model",
@@ -13371,5 +13374,12 @@
     "title": "Kenworth T2000 Transporter Black \"OPTIMA Batteries: The Ultimate Power Source\" \"Hobby Exclusive\" Series 1/64 Diecast Model by Greenlight",
     "variant": "Default Title",
     "checked": "2026-12-04T11:17:03.354949+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/1979-jeep-cj-7-golden-eagle-dixie-cream-with-brown-top-hobby-exclusive-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "30175",
+    "title": "1979 Jeep CJ-7 Golden Eagle \"Dixie\" Cream with Brown Top \"Hobby Exclusive\" 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T12:53:33.348495+07:00"
   }
 }

@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-03T23:22:21.538144+07:00",
+    "checked": "2026-12-04T12:53:33.348495+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 17
+    "v43_attempts": 18
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-03T23:22:21.538144+07:00",
+    "checked": "2026-12-04T12:53:33.348495+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 17
+    "v43_attempts": 18
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-03T23:22:21.538144+07:00",
+    "checked": "2026-12-04T12:53:33.348495+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 17
+    "v43_attempts": 18
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-03T23:22:21.538144+07:00",
+    "checked": "2026-12-04T12:53:33.348495+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 17
+    "v43_attempts": 18
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -49050,6 +49050,11 @@
   },
   "https://www.diecastmodelswholesale.com/kenworth-t2000-transporter-black-optima-batteries-the-ultimate-power-source-hobby-exclusive-series-1-64-diecast-model-by-greenlight/": {
     "checked": "2026-12-04T11:17:03.354949+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1979-jeep-cj-7-golden-eagle-dixie-cream-with-brown-top-hobby-exclusive-1-64-diecast-model-car-by-greenlight/": {
+    "checked": "2026-12-04T12:53:33.348495+07:00",
     "method": "product-json-v43",
     "status": "manual review required: no exact Shopify variant identifier"
   }
