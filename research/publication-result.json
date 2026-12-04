@@ -276,13 +276,6 @@
       "source": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550"
     },
     {
-      "sku": "JLSP395",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Classic Plastic George Barris Ice Cream Truck 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-plastic-george-barris-ice-cream-truck-1-64-scale-diecast-due-november-2024?variant=44598044524734"
-    },
-    {
       "sku": "JLSP302",
       "manufacturer": "Johnny Lightning",
       "reason": "vehicle make absent or ambiguous",
@@ -436,7 +429,7 @@
   "catalog_base_count": 599,
   "catalog_count": 599,
   "workflow_run": {
-    "run_id": "47392348633",
+    "run_id": "47403104809",
     "run_attempt": "1",
     "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971"
   }

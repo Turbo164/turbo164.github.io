@@ -156584,22 +156584,19 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|M2 Machines|82161-35|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|MINI GT|MGT01312-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Tarmac Works|T64-106-BK|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|GreenLight|43060F|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -156646,54 +156643,56 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Diecast Masters|84682CS|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Majorette|MJ8502105013|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|DCP/First Gear|69-2432|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Greenlight for ACME|51269|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Speccast|ZJD1741|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Code 3|CT12578|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Forces of Valor|FOV-805105": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|GreenLight|43060F|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|INNO64|IN64-RWB997-OBF|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "Johnny Lightning Street Freaks 1974 Pontiac GTO\u00a0(Black w/Flames) (Black/Red, Orange & Yellow) 1:64 Scale Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-1974-pontiac-gto-black-w-flames-black-red-orange-yellow-1-64-scale-diecast-due-late-october-2025?_pos=1&_psq=INNO64+RWB+997+Black+with+Orange+Burning+Flame+Graphics+1%2F64+Diecast+Model+Car+by+Inno+Models&_psid=4a115d6e9&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Majorette|MJ8502105013|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|CM Model|CM64-TUNDRA-05|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -156706,22 +156705,31 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Greenlight for ACME|51269|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Speccast|ZJD1741|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Code 3|CT12578|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "Johnny Lightning 1985 Fiero (Auto World Store Exclusive) 1:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-1984-fiero-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=1&_psq=Code+3+Mack+CF+Aerialscope+Fire+Engine+Red+and+White+Limited+Edition+to+1500+pieces+Worldwide+1%2F64+Diecast+Model+by+Code+3&_psid=e1b2076ec&_ss=e"
+      },
+      {
+        "title": "Auto World 1965 Ford GT40 Mk1 (Auto World Store Exclusive) 1:64 Diecast",
+        "url": "https://www.autoworldstore.com/products/pre-order-auto-world-1965-ford-gt40-mk1-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=2&_psq=Code+3+Mack+CF+Aerialscope+Fire+Engine+Red+and+White+Limited+Edition+to+1500+pieces+Worldwide+1%2F64+Diecast+Model+by+Code+3&_psid=e1b2076ec&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Forces of Valor|FOV-805105": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -156760,24 +156768,21 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|M2 Machines|31500-HS89|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|MINI GT|MGT01249-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Tarmac Works|T64-TL017-FU|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|GreenLight|43060F": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|INNO64|IN64-RWB997-OBF|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -156836,9 +156841,8 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|DCP/First Gear|60-2433|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Motor City Classics|464001|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -156855,47 +156859,51 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|First Gear|60-0325|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Era Car|NS20GTRSP24B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Greenlight for ACME|51269|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Speccast|ZJD1741|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Code 3|CT12578|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "1/64 Porsche 917 KH Test Car #22 - Curitiba64",
+        "url": "https://www.tarmacworks.com/products/curitiba64-1-64-porsche-917-kh-test-car-22?_pos=1&_psq=Code+3+Mack+CF+Aerialscope+Fire+Engine+Red+and+White+Limited+Edition+to+1500+pieces+Worldwide+1%2F64+Diecast+Model+by+Code+3&_psid=f564df8d7&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Forces of Valor|FOV-805105": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|M2 Machines|31500-HS89|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|INNO64|IN64-RWB997-OBF": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Majorette|MJ8502105006JA1|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -156946,7 +156954,7 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Schuco|4000|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -156997,24 +157005,22 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|First Gear|60-0325|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Era Car|NS20GTRSP24B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Greenlight for ACME|51269|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Speccast|ZJD1741|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Code 3|CT12578|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -157027,92 +157033,86 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Forces of Valor|FOV-805105": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Pop Race|PR640436|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|M2 Machines|31500-HS89|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|MINI GT|MGT01242-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Tarmac Works|T64-090-AD|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|GreenLight|43060E|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Majorette|MJ8502105006JA1|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|DCP/First Gear|60-2343|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|Schuco|4000|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Motor City Classics|464001|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Muscle Machines|11557RD|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Panzerkampf|12501AC|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|First Gear|60-0325|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Era Car|NS20GTRSP24B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|M2 Machines|31500-HS89": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|GreenLight|43060E|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|INNO64|IN64-LBMIURA-01|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Majorette|MJ8502105006JA1|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157163,87 +157163,78 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Paragon Models|PA-56261|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Schuco|4000|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Motor City Classics|464001|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Muscle Machines|11557RD|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|Panzerkampf|12501AC|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|First Gear|60-0325|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|PosterCars|H13B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Era Car|NS20GTRSP24B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Pop Race|PR640390|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|MINI GT|MGT01176-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|GreenLight|43060E": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|MotorHelix|M65421|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|INNO64|IN64-LBMIURA-01": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Majorette|MJ8502105006JA1": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|DCP/First Gear|60-2342|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|ERTL TOMY|45880|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|Auto World|64532B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157294,12 +157285,12 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Kyosho|KS07040A2|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|PosterCars|H13B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157314,24 +157305,23 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|M2 Machines|31500-HS88|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|MINI GT|MGT01176-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|MotorHelix|M65421|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|INNO64|IN64-LBMIURA-01": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|CM Model|CM64-720SEGTR-01|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -157382,42 +157372,40 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Paragon Models|PA-55878|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Schuco|8600": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Auto World|64532B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Kyosho|KS07040A2|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Muscle Machines|11555GRN": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Panzerkampf|12501AB|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|PosterCars|H13B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Pop Race|PR640390": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157468,47 +157456,56 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|MINI GT|MGT01176-BL": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|GreenLight|43060SET|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Model Model|MM64-FD2-HKTCS|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Majorette|MJ8502105002|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|DCP/First Gear|60-2342|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|IXO Models|U64TR015|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "Tarmac Works 1:64 Ferrari F40 Lightweight in Red",
+        "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ferrari-f40-lightweight-in-red?_pos=1&_psq=IXO+Models+1990+Ford+Aeromax+Truck+Tractor+Blue+Metallic+and+Red+with+White+Stripes+1%2F64+Diecast+Model+by+IXO+Models&_psid=a87ca5725&_ss=e"
+      },
+      {
+        "title": "Tarmac Works 1:64 Porsche 911 GT3 R in Yellow",
+        "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-911-gt3-r-in-yellow?_pos=2&_psq=IXO+Models+1990+Ford+Aeromax+Truck+Tractor+Blue+Metallic+and+Red+with+White+Stripes+1%2F64+Diecast+Model+by+IXO+Models&_psid=a87ca5725&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|ERTL TOMY|44400|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Schuco|8600": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Autoart|20040": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157539,24 +157536,22 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Muscle Machines|11555GRN": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Panzerkampf|12501AB|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|PosterCars|H13B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Pop Race|PR640390": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|M2 Machines|31500-HS88|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -157573,12 +157568,11 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|MINI GT|MGT01176-BL": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|GreenLight|43060SET|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157593,24 +157587,23 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Model Model|MM64-FD2-HKTCS": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|INNO64|IN64-RWB997-CDE26": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Majorette|MJ8502105002|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|DCP/First Gear|60-2342": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|IXO Models|U64TR015|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -157659,102 +157652,99 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|ERTL TOMY|44400|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Paragon Models|PA-55877": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Schuco|8600": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Auto World|64532A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Autoart|20040": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Kyosho|KS07040A2|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|Muscle Machines|11555GRN|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Panzerkampf|12501AB|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|M2 Machines|31500-HS88": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|GreenLight|43060SET|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|MotorHelix|M64021": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Model Model|MM64-FD2-HKTCS": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|INNO64|IN64-RWB997-CDE26": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Majorette|MJ8502105002|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|IXO Models|U64TR015": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|ERTL TOMY|44400|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|GCD|KS-038-217|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Paragon Models|PA-55877": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Schuco|8600": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Auto World|64532A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157805,22 +157795,20 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Muscle Machines|11555GRN": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Panzerkampf|12501AB|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|PosterCars|H12B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Pop Race|PR640362": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157845,32 +157833,28 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|GreenLight|43060SET": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|MotorHelix|M64021|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Model Model|MM64-FD2-HKTCS|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|INNO64|IN64-RWB997-CDE26": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Majorette|MJ8502105002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|DCP/First Gear|60-2341": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157893,22 +157877,21 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Johnny Lightning|JLCG033-JLSP387B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|SpecCast|UBC075|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|ERTL TOMY|44400|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|GCD|KS-038-217": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -157959,12 +157942,12 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Paragon Models|PA-55877": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Auto World|64532A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158015,34 +157998,32 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|PosterCars|H12B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Pop Race|PR640362": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|M2 Machines|31500-HS87|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|MINI GT|MGT01125-BL": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Tarmac Works|JC64-010-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|INNO64|IN64-RWB997-CDE26": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|CM Model|CM64-GTD-02|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -158091,22 +158072,22 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|DCP/First Gear|60-2341": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Johnny Lightning|JLCG033-JLSP387B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|SpecCast|UBC075|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|GCD|KS-038-217|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158121,47 +158102,44 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Paragon Models|PA-55877": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Auto World|64532A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Muscle Machines|11553WH": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|PosterCars|H12B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Pop Race|PR640362": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|M2 Machines|31500-HS87|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Tarmac Works|JC64-010-BL|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|BBR|BBRDIE6408": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|GreenLight|GL30555|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158176,12 +158154,11 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Model Model|MM64-RWB993-013|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Majorette|MJ8502103002|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158232,92 +158209,130 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|DCP/First Gear|60-2341": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|IXO Models|U64TR014": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Maisto|15700-24D-RD|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Johnny Lightning|JLCG033-JLSP387B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|SpecCast|UBC075|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|GCD|KS-038-217|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|Spark|64S025": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Autoart|20543|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "AUTOart 1:18 Toyota Sprinter Trueno (AE86) \u201cProject D\u201d Final Version",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-toyota-sprinter-trueno-ae86-project-d-final-version?_pos=1&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Porsche 911 (930) Turbo Wangan Midnight \u201cBlackbird\u201d Comic Version 1",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-porsche-911-930-turbo-wangan-midnight-blackbird-comic-version-1?_pos=2&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan Skyline GT-R (R34) V-Spec II in Bayside Blue",
+        "url": "https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r34-v-spec-ii-in-bayside-blue?_pos=3&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Liberty Walk Lamborghini Aventador Limited Edition in Martini Livery",
+        "url": "https://www.modelcarshouston.com/products/liberty-walk-lamborghini-aventador-limited-edition-in-martini-livery?_pos=4&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lamborghini Diablo SE30 in Viola SE30 Metallic Purple",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-lamborghini-diablo-se30-in-viola-se30-metallic-purple?_pos=5&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lamborghini Huracan GT LBWK Silhouette Works in Metallic Yellow",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-lamborghini-huracan-gt-lbwk-silhouette-works-in-metallic-yellow?_pos=6&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan Skyline GT-R (R34) NISMO Z-Tune in Black Pearl",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-nissan-skyline-gt-r-r34-nismo-z-tune-in-black-pearl?_pos=7&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan GT-R (R35) NISMO 2022 Special Edition in Nismo Stealth Gray",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-nissan-gt-r-r35-nismo-2022-special-edition-in-nismo-stealth-gray?_pos=8&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan GT-R (R35) NISMO 2022 Special Edition in Vibrant Red",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-nissan-gt-r-r35-nismo-2022-special-edition-in-vibrant-red?_pos=9&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Honda Civic Type-R (FK8) in Polished Metal Metallic",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-honda-civic-type-r-fk8-in-polished-metal-metallic?_pos=10&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Guardsman+Blue+Metallic+with+Performance+White+Stripes+1%2F64+Model+Car+by+Autoart&_psid=a871fb193&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Muscle Machines|11553WH": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|PosterCars|H12B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Pop Race|PR640362": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|M2 Machines|31500-HS87": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|MINI GT|KHMG284": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|BBR|BBRDIE6408": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|GreenLight|GL30555|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|MotorHelix|M62209": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Diecast Masters|71166|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Majorette|MJ8502103002|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158332,37 +158347,32 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|DCP/First Gear|60-2341": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|IXO Models|U64TR014": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Maisto|15700-24D-RD|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Johnny Lightning|JLCG033-JLSP387B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|SpecCast|UBC075|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Spark|64S025|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Paragon Models|PA-55800": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158403,67 +158413,65 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Muscle Machines|11553WH": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|M2 Machines|31500-HS87": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|MINI GT|KHMG284": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Tarmac Works|T64-TL017-LBWK2|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|BBR|BBRDIE6408": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|GreenLight|GL30555": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|MotorHelix|M62209": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Model Model|MM64-RWB964-006|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|Diecast Masters|71166|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Majorette|MJ8502103002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|IXO Models|U64TR014": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|ERTL TOMY|45996|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Paragon Models|PA-55800": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158500,44 +158508,39 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Muscle Machines|11553WH": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|PosterCars|H11B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Pop Race|PR640344": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|MINI GT|KHMG284": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Tarmac Works|T64-TL017-LBWK2|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|BBR|BBRDIE6408": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|GreenLight|GL30555": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|MotorHelix|M62209": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|BM Creations|64B0182|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -158550,52 +158553,50 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Diecast Masters|71166|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Majorette|MJ8502103002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|CM Model|CM64-F3ROSSO-03|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|DCP/First Gear|69-2271|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|IXO Models|U64TR014": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Maisto|15494-23D": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Johnny Lightning|JLCG033-JLSP387A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|SpecCast|KZE1333": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Paragon Models|PA-55800": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Auto World|64522-AWSP209B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158618,17 +158619,17 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|PosterCars|H11B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Pop Race|PR640344": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|M2 Machines|67500-MJS04": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158699,17 +158700,16 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Diecast Masters|71166|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|CM Model|CM64-F3ROSSO-03|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|DCP/First Gear|69-2271|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158760,52 +158760,50 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Maisto|15494-23D": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Johnny Lightning|JLCG033-JLSP387A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|SpecCast|KZE1333|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|ERTL TOMY|44463|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Paragon Models|PA-55800": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Auto World|64522-AWSP209B|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|Muscle Machines|15581BK": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|PosterCars|H11B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Pop Race|PR640344": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|M2 Machines|67500-MJS04": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158815,17 +158813,16 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|BBR|BBRFER64002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|GreenLight|62050F|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|MotorHelix|M65531DZ-CA": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158844,72 +158841,111 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Majorette|MJ8502101004": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|CM Model|CM64-F3ROSSO-03": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|DCP/First Gear|69-2271|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|IXO Models|U64TR013": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Maisto|15494-23D|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Johnny Lightning|JLCG033-JLSP387A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|SpecCast|KZE1333|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|ERTL TOMY|44463": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Autoart|20542|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [
+      {
+        "title": "AUTOart 1:18 Toyota Sprinter Trueno (AE86) \u201cProject D\u201d Final Version",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-toyota-sprinter-trueno-ae86-project-d-final-version?_pos=1&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Porsche 911 (930) Turbo Wangan Midnight \u201cBlackbird\u201d Comic Version 1",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-porsche-911-930-turbo-wangan-midnight-blackbird-comic-version-1?_pos=2&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan Skyline GT-R (R34) V-Spec II in Bayside Blue",
+        "url": "https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r34-v-spec-ii-in-bayside-blue?_pos=3&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Honda Civic Type-R (FK8) in Polished Metal Metallic",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-honda-civic-type-r-fk8-in-polished-metal-metallic?_pos=4&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lamborghini Diablo SE30 in Viola SE30 Metallic Purple",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-lamborghini-diablo-se30-in-viola-se30-metallic-purple?_pos=5&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan Skyline GT-R (R34) NISMO Z-Tune in Silver",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-nissan-skyline-gt-r-r34-nismo-z-tune-in-silver?_pos=6&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Nissan Skyline GT-R (R34) NISMO Z-Tune in Black Pearl",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-nissan-skyline-gt-r-r34-nismo-z-tune-in-black-pearl?_pos=7&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lamborghini Huracan GT LBWK Silhouette Works in Metallic Yellow",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-lamborghini-huracan-gt-lbwk-silhouette-works-in-metallic-yellow?_pos=8&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lamborghini Huracan GT LBWK Silhouette Works in Black",
+        "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-18-lamborghini-huracan-gt-lbwk-silhouette-works-in-black?_pos=9&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      },
+      {
+        "title": "AUTOart 1:18 Lexus LFA in Whitest White with Carbon Roof",
+        "url": "https://www.modelcarshouston.com/products/autoart-1-18-lexus-lfa-in-whitest-white-with-carbon-roof?_pos=10&_psq=Autoart+2004+Ford+Shelby+Cobra+Concept+Ebony+Black+Metallic+with+Bright+Argent+Silver+Stripes+1%2F64+Model+Car+by+Autoart&_psid=9a429893b&_ss=e"
+      }
+    ],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Muscle Machines|15581BK": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|PosterCars|H11B": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Pop Race|PR640344": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|M2 Machines|67500-MJS04": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|MINI GT|MGT01311-BL": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158919,17 +158955,17 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|BBR|BBRFER64002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|MotorHelix|M65531DZ-CA": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Model Model|MM64-MCS-001|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -158952,24 +158988,22 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Diecast Masters|71130|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|Majorette|MJ8502101004": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|CM Model|CM64-F3ROSSO-03": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|DCP/First Gear|69-2271|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Ignition Model|IG4175|model": {
     "checked": "2026-11-28T01:39:55.411994+07:00",
@@ -159064,32 +159098,29 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.autoworldstore.com|IXO Models|U64TR013": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|Maisto|15494-23D|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|Johnny Lightning|JLCG033-JLSP387A": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.kaidohouse.com|SpecCast|KZE1333|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.tarmacworks.com|ERTL TOMY|44463": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.modelcarshouston.com|Paragon Models|PA-55799": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -159126,17 +159157,16 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|Muscle Machines|15581BK": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|M2 Machines|67500-MJS04": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.autoworldstore.com|MINI GT|MGT01311-BL": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
@@ -159151,14 +159181,13 @@
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.tarmacworks.com|BBR|BBRFER64002": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
+    "checked": "2026-12-05T01:57:15.461389+07:00",
     "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   },
   "https://www.kaidohouse.com|GreenLight|62050E|model": {
-    "checked": "2026-11-28T01:39:55.411994+07:00",
-    "hits": [],
-    "status": "discovery only; exact SKU and variant not verified"
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
   },
   "https://www.modelcarshouston.com|MINI GT|KHMG236": {
     "checked": "2026-11-28T03:42:11.204812+07:00",
@@ -303261,6 +303290,48 @@
         "url": "https://www.autoworldstore.com/products/pre-order-auto-world-2020-ford-f-150-truck-velocity-blue-1-64-diecast-due-may-2025?_pos=6&_psq=Autoart+Ford+Shelby+Cobra+Concept+Tungsten+Silver+Metallic+with+Gray+Stripes+1%2F64+Model+Car+by+Autoart&_psid=1f1dc4d7e&_ss=e"
       }
     ],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://hotdc.sg|MotorHelix|M65145": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://www.kaidohouse.com|M2 Machines|67500-MJS13": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|M2 Machines|67500-MJS13": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|M2 Machines|67500-MJS13": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|M2 Machines|67500-MJS13": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.kaidohouse.com|M2 Machines|67500-MJS12": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "error": "adaptive skip: blocked source"
+  },
+  "https://www.modelcarshouston.com|M2 Machines|67500-MJS12": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.autoworldstore.com|M2 Machines|67500-MJS12": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
+    "status": "discovery only; exact SKU and variant not verified"
+  },
+  "https://www.tarmacworks.com|M2 Machines|67500-MJS12": {
+    "checked": "2026-12-05T01:57:15.461389+07:00",
+    "hits": [],
     "status": "discovery only; exact SKU and variant not verified"
   }
 }
