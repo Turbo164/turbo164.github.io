@@ -5878,16 +5878,16 @@
     "checked": "2026-11-27T08:06:12.668950+07:00"
   },
   "https://www.diecastmodelswholesale.com/porsche-911-gt1-26-allan-mcnish-stephane-ortelli-laurent-aiello-porsche-ag-winner-24-hours-of-le-mans-1998-1-64-diecast-model-car-by-trends-hobby/": {
-    "status": "no unambiguous product headings",
-    "checked": "2026-11-27T08:06:12.668950+07:00"
+    "checked": "2026-12-04T09:59:43.342609+07:00",
+    "error": "HTTP Error 404: Not Found"
   },
   "https://www.diecastmodelswholesale.com/toyota-land-cruiser-250-blue-with-white-top-1-64-diecast-model-car-by-trends-hobby/": {
     "status": "no unambiguous product headings",
-    "checked": "2026-11-27T08:06:12.668950+07:00"
+    "checked": "2026-12-04T09:59:43.342609+07:00"
   },
   "https://www.diecastmodelswholesale.com/toyota-land-cruiser-250-sand-with-white-top-1-64-diecast-model-car-by-trends-hobby/": {
     "status": "no unambiguous product headings",
-    "checked": "2026-11-27T08:06:12.668950+07:00"
+    "checked": "2026-12-04T09:59:43.342609+07:00"
   },
   "https://www.diecastmodelswholesale.com/1998-toyota-supra-caribbean-green-metallic-modern-muscle-series-1-64-diecast-model-car-by-auto-world/": {
     "manufacturer": "Auto World",
@@ -13350,5 +13350,19 @@
     "title": "1993 Chevrolet 454 SS Pickup Truck Blue Metallic with Black Hood and Car Trailer Blue Metallic \"Cole Joseph Motorsports\" \"Tow & Go\" Series 1/64 Diecast Model Car by Maisto",
     "variant": "Default Title",
     "checked": "2026-12-04T07:56:08.649211+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/2022-ford-bronco-sport-badlands-black-all-terrain-series-17-1-64-diecast-model-car-by-greenlight/": {
+    "manufacturer": "GreenLight",
+    "sku": "35310F",
+    "title": "2022 Ford Bronco Sport Badlands Black \"All Terrain\" Series 17 1/64 Diecast Model Car by Greenlight",
+    "variant": "Default Title",
+    "checked": "2026-12-04T09:59:43.342609+07:00"
+  },
+  "https://www.diecastmodelswholesale.com/mack-anthem-open-car-hauler-silver-with-stripes-leos-transport-services-and-1988-bmw-3-series-m3-silver-with-stripes-transporters-series-1-64-diecast-models-by-maisto/": {
+    "manufacturer": "Maisto",
+    "sku": "11454-BMW",
+    "title": "Mack Anthem Open Car Hauler Silver with Stripes \"Leo's Transport Services\" and 1988 BMW 3 Series M3 Silver with Stripes \"Transporters\" Series 1/64 Diecast Models by Maisto",
+    "variant": "Default Title",
+    "checked": "2026-12-04T09:59:43.342609+07:00"
   }
 }
