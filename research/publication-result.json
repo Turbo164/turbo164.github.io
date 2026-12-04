@@ -262,13 +262,6 @@
       "source": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542"
     },
     {
-      "sku": "JLSP345",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Rat Fink Dragster 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-rat-fink-dragster-1-64-scale-diecast?variant=42948415062206"
-    },
-    {
       "sku": "JLSP265",
       "manufacturer": "Johnny Lightning",
       "reason": "vehicle make absent or ambiguous",
@@ -429,7 +422,7 @@
   "catalog_base_count": 599,
   "catalog_count": 599,
   "workflow_run": {
-    "run_id": "47403104809",
+    "run_id": "47414719769",
     "run_attempt": "1",
     "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971"
   }
