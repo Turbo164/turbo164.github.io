@@ -10,7 +10,7 @@
   "Tarmac Works verify cursor": 218,
   "Hobby Japan verify cursor": 60,
   "Johnny Lightning verify cursor": 505,
-  "Auto World verify cursor": 99,
+  "Auto World verify cursor": 111,
   "ARBOX verify cursor": 1,
   "https://www.tarmacworks.com/collections/1-64-scale fingerprints": [
     "b1197a3ee4d3a72a5bd00cba8a41572e4e235c202a36a36e63aeee18a4fe8838",
@@ -69,7 +69,8 @@
     "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
     "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
     "190fe13af3f45a5f537e743159b34c9e75f1d12c9bab5d3aa9a799f1aa810bf5",
-    "a7aab1148dee1821b1f0924d0309545fa2e107ea704d4c9c26b974a0ba83a328"
+    "a7aab1148dee1821b1f0924d0309545fa2e107ea704d4c9c26b974a0ba83a328",
+    "49f5056825d1a41d45559f87c5e945daa2197cb08329998a99dd49a7d2e1a658"
   ],
   "https://www.tarmacworks.com/collections/1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project fingerprints": [
@@ -217,7 +218,8 @@
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
     "2dd92ad6337a2797751a7e1c82b2b5dc50d3be0acc0cbf440683f233d48fcd5d",
-    "016ec11e6c57daba56c8121d0789a7509c90089aed80baf5a1dde5488ea3902b"
+    "016ec11e6c57daba56c8121d0789a7509c90089aed80baf5a1dde5488ea3902b",
+    "055698926b5e968a53bfce26a5a7142ab4ee18d77a2376e84e3a28ec5b18a56c"
   ],
   "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": 1,
   "https://www.autoworldstore.com/collections/auto-world-1-64-scale fingerprints": [
@@ -274,7 +276,8 @@
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
     "b461a845bd5497af041b76275fc29ac5f6d4ab2daf325a445f2256a1ee7533eb",
-    "416457430293379970c3a9595abd3b1f740d3b613fb45f899f084db46a2136c4"
+    "416457430293379970c3a9595abd3b1f740d3b613fb45f899f084db46a2136c4",
+    "9cf1f704fd66f4ee1378e5f0ade68afdf207dd57d5928ae6eaa4e6844e5593d1"
   ],
   "https://www.autoworldstore.com/collections/auto-world-1-64-scale": 1,
   "https://www.modelcarshouston.com/collections/pgm": 1,
@@ -477,10 +480,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 7,
-  "v61 extra last wholesale": "9a85601db592a4b28f41cdfe4d73f705f653450e733e840629bdee65de45c2a1",
-  "v61 extra wholesale": 11,
-  "v61 historical cursor": 19,
+  "collection_rotation": 8,
+  "v61 extra last wholesale": "159eb4b36b9d30c4d74a6d1ba8cfc0cdc5c47e0dc16bbe2649489885fec1de9c",
+  "v61 extra wholesale": 21,
+  "v61 historical cursor": 27,
   "MINI GT verify cursor": 167,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 85,
@@ -522,7 +525,7 @@
   "Minichamps verify cursor": 0,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 915,
+  "wholesale search cursor": 1028,
   "Kyosho verify cursor": 1,
   "Muscle Machines verify cursor": 16,
   "Panzerkampf verify cursor": 0,
@@ -548,28 +551,28 @@
       "error": "adaptive skip: blocked source"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-12-02T19:56:49.275170+07:00",
-      "products": 158
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "products": 139
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-12-02T19:56:49.275170+07:00",
-      "products": 105
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "products": 99
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00",
-      "products": 244
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "products": 241
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
       "checked": "2026-11-29T15:40:16.173259+07:00",
       "products": 149
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00",
-      "products": 132
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "products": 113
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00",
-      "products": 101
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "products": 112
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
       "checked": "2026-11-29T15:40:16.173259+07:00",
@@ -646,7 +649,8 @@
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
     "a4bfe6c938ce137068b734035ec398075ba1ac49d87d164b798e08db9c7102c0",
-    "524806ac3431f4583f796c78be09925694d70a1e9ce69080eb4da40ae4eea16f"
+    "524806ac3431f4583f796c78be09925694d70a1e9ce69080eb4da40ae4eea16f",
+    "7dc381d34025d150d2796d219e7b4de9fc5906a0be1863dee4a3ac8ecc500e28"
   ],
   "https://www.autoworldstore.com/collections/die-cast-1": 1,
   "https://www.autoworldstore.com/collections/diecast fingerprints": [
@@ -675,78 +679,79 @@
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
     "ea67475c001dddd4c18356889386a31b0be1419cac0b15b01beae4763f27684f",
-    "5bcf06074fd1996a0357e0ef1f0d1efd08c39aff83b16831d1bad9d03f96c7b4"
+    "5bcf06074fd1996a0357e0ef1f0d1efd08c39aff83b16831d1bad9d03f96c7b4",
+    "168383b8bed222785bb3da84d479b5dcc3a2d1269e383f4669f4595c7c3228a7"
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 86,
-  "v63_retailer_rotation": 4,
+  "v63_retailer_rotation": 5,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/kaido-house": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/ignition-model": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/greenlight": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/m2-machines": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.kaidohouse.com/collections/diecast": {
       "checked": "2026-11-29T17:35:24.619996+07:00"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/pgm": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.modelcarshouston.com/collections/inno64": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.inno-models.com/scale/1-64/": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.armodel.com.cn/product.html?cid=22": {
       "checked": "2026-12-02T22:12:36.662663+07:00"
     },
     "https://poprace.net/en/": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://ig-model.com/": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.greenlightcollectibles.com/": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://www.m2machines.com/": {
-      "checked": "2026-12-02T19:56:49.275170+07:00"
+      "checked": "2026-12-05T20:58:59.490765+07:00"
     },
     "https://kaidohouse.com/": {
       "checked": "2026-12-02T22:12:36.662663+07:00"
@@ -5710,29 +5715,85 @@
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
       "checked": "2026-12-05T19:49:59.457039+07:00",
       "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006b.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006a.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_1.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_4.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG320.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG291_1.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/IG4100.jpg": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
+    },
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/default.asp": {
+      "checked": "2026-12-05T20:58:59.490765+07:00",
+      "new_leads": 0
     }
   },
   "adaptive_source_queue": [
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006b.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006a.jpg",
-    "https://www.1999.co.jp/eng/",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_1.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_4.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG320.jpg",
-    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG291_1.jpg",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/IG4100.jpg",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/Images/IG4213.jpg",
     "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
@@ -5832,7 +5893,27 @@
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
     "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-005b.jpg",
-    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-005a.jpg"
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-005a.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006b.jpg",
+    "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006a.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_1.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_4.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG320.jpg",
+    "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/KHMG291_1.jpg",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+    "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/IG4100.jpg"
   ],
   "Unknown manufacturer verify cursor": 114,
   "official_structured_evidence": {
