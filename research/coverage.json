@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T05:48:02.837328+07:00",
+  "time": "2026-12-05T06:48:43.763410+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 6976,
   "review_candidates": 1141,
-  "elapsed_research_seconds": 1686,
+  "elapsed_research_seconds": 1242,
   "catalog_count": 599,
   "lead_count": 6976,
   "sources": [
@@ -112,82 +112,23 @@
     [
       "wholesale",
       "new listing leads",
-      31,
+      41,
       0,
       "product links",
-      46
+      45
     ],
     [
       "wholesale",
       "new listing leads",
-      32,
+      42,
       0,
       "product links",
-      48
+      13
     ],
     [
       "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
+      "no parseable product links",
       43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      43
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      36
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      41
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      47
     ],
     [
       "hobbysearch",
@@ -197,49 +138,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1978guide.html",
+      "https://southtexasdiecast.com/hwguide/1985guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1979guide.html",
+      "https://southtexasdiecast.com/hwguide/1986guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
+      "https://southtexasdiecast.com/hwguide/1987guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980guide.html",
+      "https://southtexasdiecast.com/hwguide/1988guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1981guide.html",
+      "https://southtexasdiecast.com/hwguide/1989guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1982guide.html",
+      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
       0
     ],
     [
@@ -250,116 +191,122 @@
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-2022-DODGE-CHALLENGER-SRT-JAILBREAK-SILVER-W-BLUE-STRIPES-_-FREE-USA-SHIPPING/productinfo/7GT%2D693004BA/Images/Images/Images/Images/Images/Images/Images/GT-003a.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_4.jpg",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/Images/GT-004b.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/KHMG320.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/Images/GT-004a.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/KHMG291_1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/GT-005b.jpg",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-997-GT3-ORANGE-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4100/Images/Images/Images/Images/Images/Images/Images/IG4100.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/GT-005a.jpg",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/GT-006b.jpg",
+      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/IG4213.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/GT-006a.jpg",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/M62307.jpg",
+      0
     ],
     [
       "V6.1",
@@ -391,11 +338,11 @@
     [
       "V4.5",
       "independent storefront searches",
-      367,
+      93,
       "wholesale SKU backlog",
       1850,
       "new search records inspected",
-      367
+      93
     ],
     [
       "V4.7",
@@ -453,12 +400,12 @@
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "47441309730",
+  "run_id": "47449626263",
   "run_attempt": "1",
   "commit": "aa348b0a4a6fae60cdfb3aa7e09fbc6a5b6ad971",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-04T23:16:09.569054+00:00"
+  "report_completed_at": "2026-12-05T00:09:26.299975+00:00"
 }
