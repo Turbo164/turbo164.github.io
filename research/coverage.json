@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-05T21:47:36.819526+07:00",
+  "time": "2026-12-05T22:38:15.255201+07:00",
   "pilot_only": false,
   "version": "6.5",
   "catalog_master_commit": "f73942a40822bf24a4464325880f33f593620a07",
   "catalog_master_count": 609,
   "official_exact_candidates": 118,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 1,
   "historical_master_present": false,
-  "cumulative_count": 6988,
+  "cumulative_count": 6989,
   "review_candidates": 1143,
-  "elapsed_research_seconds": 1766,
+  "elapsed_research_seconds": 1314,
   "catalog_count": 609,
-  "lead_count": 6988,
+  "lead_count": 6989,
   "sources": [
     [
       "Ignition Model",
@@ -25,14 +25,14 @@
       "https://www.modelcarshouston.com/collections/m2-machines"
     ],
     [
-      "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/kaido-house"
-    ],
-    [
       "Hobby Japan",
       "exhausted collection cooldown",
       "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
+    ],
+    [
+      "Kaido House",
+      "exhausted collection cooldown",
+      "https://www.modelcarshouston.com/collections/kaido-house"
     ],
     [
       "GreenLight",
@@ -90,6 +90,16 @@
       "https://www.kaidohouse.com/collections/diecast"
     ],
     [
+      "ARBOX",
+      "archive links",
+      1
+    ],
+    [
+      "Kaido House",
+      "archive links",
+      0
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "adaptive skip: blocked source"
@@ -112,7 +122,7 @@
     [
       "wholesale",
       "new listing leads",
-      21,
+      31,
       0,
       "product links",
       46
@@ -120,74 +130,74 @@
     [
       "wholesale",
       "new listing leads",
-      22,
+      32,
       0,
       "product links",
-      48
+      47
     ],
     [
       "wholesale",
       "new listing leads",
-      23,
+      33,
       0,
       "product links",
-      45
+      44
     ],
     [
       "wholesale",
       "new listing leads",
-      24,
+      34,
       0,
       "product links",
-      48
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      25,
+      35,
       0,
       "product links",
-      46
+      43
     ],
     [
       "wholesale",
       "new listing leads",
-      26,
+      36,
       0,
       "product links",
-      48
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      27,
+      37,
       0,
       "product links",
-      48
+      33
     ],
     [
       "wholesale",
       "new listing leads",
-      28,
+      38,
       0,
       "product links",
-      48
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      29,
+      39,
       0,
       "product links",
-      48
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      30,
+      40,
       0,
       "product links",
-      46
+      47
     ],
     [
       "hobbysearch",
@@ -197,49 +207,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1989guide.html",
+      "https://southtexasdiecast.com/hwguide/1996guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
+      "https://southtexasdiecast.com/hwguide/1997guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1990guide.html",
+      "https://southtexasdiecast.com/hwguide/1998guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1991guide.html",
+      "https://southtexasdiecast.com/hwguide/1999guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1992guide.html",
+      "https://southtexasdiecast.com/hwguide/2000_2009_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1993guide.html",
+      "https://southtexasdiecast.com/hwguide/2000guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1994guide.html",
+      "https://southtexasdiecast.com/hwguide/2001guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1995guide.html",
+      "https://southtexasdiecast.com/hwguide/2002guide.html",
       0
     ],
     [
@@ -250,122 +260,122 @@
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/IGNITION-MODEL-1_64-RWB-993-MARTINI-SILVER-_-FREE-USA-SHIPPING/productinfo/7IM%2DIG4213/Images/Images/Images/Images/Images/Images/Images/Images/Images/IG4213.jpg",
+      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/Images/Images/Images/Images/Images/Images/Images/Images/559313-XX3.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ADRIANA-MET-PINK-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62307/Images/Images/Images/Images/Images/Images/Images/Images/Images/M62307.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01252-BL.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-NISSAN-SKYLINE-GT-R-C-WEST-2-FAST-2-FURIOUS-BRIAN-OCONNER-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01252/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01252-BL_1.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-RAMINTRA-MET-SILVER-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62303/Images/Images/Images/Images/Images/Images/Images/Images/Images/M62303.jpg",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01256-BL.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/MINI-GT-1_64-FAST-FURIOUS-DODGE-CHARGER-FAST-FIVE-DOMINIC-TORETTO-_-FREE-USA-SHIPPING/productinfo/7MGT%2D01256/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01256-BLO.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/MOTOR-HELIX-1_64-RWB-993-ROTANA-PURPLE-_-FREE-USA-SHIPPING/productinfo/7MH%2DM62302/Images/Images/Images/Images/Images/Images/Images/Images/Images/M62302.jpg",
+      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/Images/Images/Images/Images/Images/Images/31500-HS96.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      "https://www.1stopdiecast.com/M2-MACHINES-1_64-1995-FORD-RANGER-XLT-SPECIAL-EDITION-HOBBY-EXCLUSIVE-_-FREE-USA-SHIPPING/productinfo/7MJ%2DM2%2D31500%2DHS96/Images/Images/Images/Images/Images/Images/Images/Images/Images/31500-HS96O.jpg",
       0
     ],
     [
       "adaptive",
       "alternative inspected",
-      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
+      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
+      0
+    ],
+    [
+      "adaptive",
+      "alternative inspected",
+      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
       0
     ],
     [
       "adaptive",
       "alternative skipped",
-      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
+      "https://www.1stopdiecast.com/ALMOST-REAL-1_64-KAIZO-RWB-933-APPLE-SPECIAL-EDITION-_-FREE-USA-SHIPPING/productinfo/6MJ%2D6K0000301/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
       "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/2027-GREENLIGHT-1_64-1968-CHEVY-C10-BLACK-OUT-HOBBY-EXC-LUSIVE-_-FREE-SHIPPING/productinfo/7GL%2D30627/Images/Images/Images/Images/Images/Images/Images/Images/Images/30627.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/CAR-TUNED-1_64-2026-CONTAINER-RIGS-SERIES-4-SET-OF-4-_-FREE-USA-SHIPPING/productinfo/6CT%2D592648%2DXX4/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-      0
     ],
     [
       "V6.1",
@@ -377,13 +387,13 @@
     [
       "V4.1",
       "new page inspections",
-      0,
+      1,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      46158,
+      46183,
       "exact scale/SKU matches",
       240
     ],
@@ -392,16 +402,16 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      2107
+      2109
     ],
     [
       "V4.5",
       "independent storefront searches",
-      386,
+      1,
       "wholesale SKU backlog",
       1850,
       "new search records inspected",
-      386
+      1
     ],
     [
       "V4.7",
@@ -437,7 +447,7 @@
     [
       "official structured verification",
       "attempted",
-      0,
+      1,
       "exact records",
       0
     ],
@@ -453,18 +463,18 @@
       "historical master available",
       false,
       "combined records",
-      6988,
+      6989,
       "cross-source candidates",
       0
     ]
   ],
   "publication": "no eligible additions",
-  "run_id": "47532480010",
+  "run_id": "47537325478",
   "run_attempt": "1",
   "commit": "f73942a40822bf24a4464325880f33f593620a07",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-05T15:17:03.270158+00:00"
+  "report_completed_at": "2026-12-05T16:00:09.369493+00:00"
 }

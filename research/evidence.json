@@ -49248,5 +49248,10 @@
     "vendor": "AutoWorld",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.armodel.com.cn/product/detail.html?id=829": {
+    "checked": "2026-12-05T22:38:15.255201+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
   }
 }

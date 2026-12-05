@@ -303231,5 +303231,9 @@
   "https://www.kaidohouse.com|Auto World|AWSP219/24B|model": {
     "checked": "2026-12-05T21:47:36.819526+07:00",
     "error": "adaptive skip: blocked source"
+  },
+  "https://hotdc.sg|SpecCast|ELM001": {
+    "checked": "2026-12-05T22:38:15.255201+07:00",
+    "error": "HTTP Error 404: Not Found"
   }
 }
