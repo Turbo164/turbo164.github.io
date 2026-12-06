@@ -50,6 +50,7 @@ class ShopifyExactTests(unittest.TestCase):
             "https://www.tarmacworks.com.example.org/products/model-1?variant=101",
             "https://www.tarmacworks.com/collections/model-1?variant=101",
             "https://www.tarmacworks.com/products/model-1?variant=101&variant=102",
+            "https://www.tarmacworks.com/products/model-1?variant=101&variant=",
             "https://www.tarmacworks.com/products/model-1?variant=chase",
             "https://www.tarmacworks.com/products/model-1",
         ):
@@ -116,6 +117,16 @@ class ReplayTests(unittest.TestCase):
                 candidates, report = self.run_with({**live, "variants": variants})
                 self.assertEqual(candidates, [])
                 self.assertEqual(report["counts"], {"exact SKU missing or ambiguous at source": 1})
+                expected_conflicts = [("tarmacworks", "t64ex1")] if len(variants) > 1 else []
+                self.assertEqual(report["conflicting_exact_codes"], expected_conflicts)
+
+    def test_malformed_product_response_does_not_abort_replay(self):
+        for payload in (None, [], {"vendor": "Tarmac Works", "variants": None},
+                        {"vendor": "Tarmac Works", "variants": [None]}):
+            with self.subTest(payload=payload):
+                candidates, report = self.run_with(payload)
+                self.assertEqual(candidates, [])
+                self.assertEqual(report["counts"], {"source unavailable": 1})
 
     def test_source_error_is_a_reported_rejection(self):
         fetch = Mock(side_effect=TimeoutError("manufacturer request timed out"))

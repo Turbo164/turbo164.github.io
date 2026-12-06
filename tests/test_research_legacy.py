@@ -90,11 +90,9 @@ class LegacyArchiveTests(unittest.TestCase):
                 legacy.load_v7_archive(self.path)
 
     def test_actual_artifact_when_available(self):
-        paths = (legacy.DEFAULT_ARCHIVE, legacy.DEFAULT_ARCHIVE.parents[2] / "turbo164-v7-final.zip")
-        path = next((candidate for candidate in paths if candidate.is_file()), None)
-        if path is None:
+        if not legacy.DEFAULT_ARCHIVE.is_file():
             self.skipTest("V7 artifact absent")
-        actual = legacy.load_v7_archive(path)
+        actual = legacy.load_v7_archive()
         self.assertEqual(len(actual["state"]["candidates"]), 342)
         self.assertEqual(len(actual["report"]["shadow_candidates"]), 81)
         self.assertEqual(len(actual["paired"]), 24)
