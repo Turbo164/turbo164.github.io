@@ -1,79 +1,95 @@
 {
-  "published": 39,
-  "status": "verified readback",
+  "published": 0,
+  "status": "no eligible additions",
   "mode": "publish",
   "candidate_decisions": [
     {
-      "sku": "JLSS002",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64G-088-BL",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208",
-      "v7_observation": "v7-16e3816128b0fd72c1f51fab7ae3fb03"
+      "title": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
+      "v7_observation": "v7-6c1e8a05dc2e78588593a0487b8114ba"
     },
     {
-      "sku": "JLSS003",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64G-088-BL-B",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320",
-      "v7_observation": "v7-87fd1685325f275be192e3de81db2cd6"
+      "title": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097",
+      "v7_observation": "v7-0a06f976d560c25e65519f8001843660"
     },
     {
-      "sku": "JLSP333",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64G-023-EVA02-B",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning The Monkees Monkeemobile w/Tin display 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542",
-      "v7_observation": "v7-f851361265247c4adb1c5e8590b2773f"
+      "title": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
+      "source": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
+      "v7_observation": "v7-0984b4ce4967903a9784f45b3fe1daf8"
     },
     {
-      "sku": "JLSP265",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64-TL017-FU",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Modern Clue 2000 Corvette Z06 Mr Green, Billiard Room w/Revolver & Poker Chip 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550",
-      "v7_observation": "v7-9a74b8962a4b95acdf87539bffaadd87"
+      "title": "1/64 RWB 993 Furusato with Tarmac Cards - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801",
+      "v7_observation": "v7-4a3c9b7cca5def522b8319ad0b6e8d2c"
     },
     {
-      "sku": "JLSP303",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64-TL017-KJ",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Monster Truck Tiki Terror 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918",
-      "v7_observation": "v7-756080c53d06331996a287e4f165204b"
+      "title": "1/64 RWB 993 Karajishi Special Edition - Tarmac Works HOBBY64",
+      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64?variant=50367270617345",
+      "v7_observation": "v7-9ee1f979d375988b55829d72c81a070e"
     },
     {
-      "sku": "JLSP302",
-      "manufacturer": "Johnny Lightning",
+      "sku": "T64G-018-MN",
+      "manufacturer": "Tarmac Works",
       "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662",
-      "v7_observation": "v7-8c56a7b3ffe2c7437bad6d8f25ac9388"
+      "title": "1/64 VERTEX Silvia (S 14) Minnie Mouse - Tarmac Works GLOBAL64",
+      "source": "https://www.tarmacworks.com/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64?variant=49406253007105",
+      "v7_observation": "v7-77af0e5923db5786aeecd40a95f02d08"
     },
     {
-      "sku": "JLSP310",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit (Black Tire Edition) 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894",
-      "v7_observation": "v7-949788c74b956cf8f8bd34871f3606b8"
+      "sku": "IG2331",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752",
+      "v7_observation": "v7-32ef35916611b133b600a74601fac137"
     },
     {
-      "sku": "JLSP308",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! (Black Tire Edition) 1:64 Scale Diecast",
-      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390",
-      "v7_observation": "v7-282bc4de36292b69396cd412ac1107b4"
+      "sku": "IG2336",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152",
+      "v7_observation": "v7-dc28882c61d81bacd1e3f0f6e5474d26"
     },
     {
-      "sku": "JLBT024barris",
-      "manufacturer": "Johnny Lightning",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "Johnny Lightning Barris Kopper Kart w/Enclosed Car Trailer 1:64 Diecast",
-      "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302",
-      "v7_observation": "v7-17fd84fcde5f719d87d2e80c5cdb16cf"
+      "sku": "IG2334",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328",
+      "v7_observation": "v7-3674951f55bbe911ff4e6d6e4f01e562"
+    },
+    {
+      "sku": "IG2338",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592",
+      "v7_observation": "v7-ab243cdeec342a10a0a4490544abdb16"
+    },
+    {
+      "sku": "IG2339",
+      "manufacturer": "Tarmac Works",
+      "reason": "non-individual vehicle or manufacturer attribution requires review",
+      "title": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
+      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824",
+      "v7_observation": "v7-176eec4d94968880968aa7f22cbb48ee"
     },
     {
       "sku": "T64-106-BK",
@@ -81,13 +97,6 @@
       "reason": "vehicle make absent or ambiguous",
       "title": "1/64 LB-WORKS 720S Black - Tarmac Works HOBBY64",
       "source": "https://www.tarmacworks.com/products/1-64-lb-works-720s-black-tarmac-works-hobby64?variant=50161024729345"
-    },
-    {
-      "sku": "T64-TL017-FU",
-      "manufacturer": "Tarmac Works",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 RWB 993 Furusato with Tarmac Cards - Tarmac Works HOBBY64",
-      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801"
     },
     {
       "sku": "JLMC035B",
@@ -202,18 +211,18 @@
       "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-rwb-993-tarmac-works-10th-anniversary-hobby64?variant=46968110612737"
     },
     {
-      "sku": "T64G-088-BL",
-      "manufacturer": "Tarmac Works",
+      "sku": "JLSS003",
+      "manufacturer": "Johnny Lightning",
       "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
-      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985"
+      "title": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320"
     },
     {
-      "sku": "T64G-088-BL-B",
-      "manufacturer": "Tarmac Works",
+      "sku": "JLSS002",
+      "manufacturer": "Johnny Lightning",
       "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
-      "source": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097"
+      "title": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208"
     },
     {
       "sku": "T64G-061-SEAN with PL",
@@ -228,27 +237,6 @@
       "reason": "missing valid SKU or explicit 1:64 scale",
       "title": "1/64 LB-KAIDO WORKS R32 Skyline Buzz Lightyear Set with Display Base and Keychain",
       "source": "https://www.tarmacworks.com/products/1-64-lb-kaido-works-r32-skyline-buzz-lightyear-set-with-display-base-and-keychain?variant=51279497429249"
-    },
-    {
-      "sku": "T64G-023-EVA02-B",
-      "manufacturer": "Tarmac Works",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
-      "source": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729"
-    },
-    {
-      "sku": "T64-TL017-KJ",
-      "manufacturer": "Tarmac Works",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 RWB 993 Karajishi Special Edition - Tarmac Works HOBBY64",
-      "source": "https://www.tarmacworks.com/products/1-64-rwb-993-karajishi-special-edition-tarmac-works-hobby64?variant=50367270617345"
-    },
-    {
-      "sku": "T64G-018-MN",
-      "manufacturer": "Tarmac Works",
-      "reason": "vehicle make absent or ambiguous",
-      "title": "1/64 VERTEX Silvia (S 14) Minnie Mouse - Tarmac Works GLOBAL64",
-      "source": "https://www.tarmacworks.com/products/1-64-vertex-silvia-s-14-minnie-mouse-tarmac-works-global64?variant=49406253007105"
     },
     {
       "sku": "T64-084-25FUJ13 (ST)",
@@ -636,41 +624,6 @@
       "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-land-rover-defender-110-trek-edition-global64?variant=42903397269761"
     },
     {
-      "sku": "IG2331",
-      "manufacturer": "Tarmac Works",
-      "reason": "non-individual vehicle or manufacturer attribution requires review",
-      "title": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
-      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752"
-    },
-    {
-      "sku": "IG2336",
-      "manufacturer": "Tarmac Works",
-      "reason": "non-individual vehicle or manufacturer attribution requires review",
-      "title": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
-      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152"
-    },
-    {
-      "sku": "IG2334",
-      "manufacturer": "Tarmac Works",
-      "reason": "non-individual vehicle or manufacturer attribution requires review",
-      "title": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
-      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328"
-    },
-    {
-      "sku": "IG2338",
-      "manufacturer": "Tarmac Works",
-      "reason": "non-individual vehicle or manufacturer attribution requires review",
-      "title": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
-      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592"
-    },
-    {
-      "sku": "IG2339",
-      "manufacturer": "Tarmac Works",
-      "reason": "non-individual vehicle or manufacturer attribution requires review",
-      "title": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
-      "source": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824"
-    },
-    {
       "sku": "IG2337",
       "manufacturer": "Tarmac Works",
       "reason": "non-individual vehicle or manufacturer attribution requires review",
@@ -704,6 +657,55 @@
       "reason": "multi_or_random",
       "title": "Johnny Lightning Mystery Matinee 1985 Toyota SR5 Pickup 1:64 Scale Diecast",
       "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-mystery-matinee-1985-toyota-sr5-pickup-1-64-scale-diecast-due-late-july-2024?variant=44339349684414"
+    },
+    {
+      "sku": "JLSP333",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning The Monkees Monkeemobile w/Tin display 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542"
+    },
+    {
+      "sku": "JLSP265",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Modern Clue 2000 Corvette Z06 Mr Green, Billiard Room w/Revolver & Poker Chip 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550"
+    },
+    {
+      "sku": "JLSP302",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662"
+    },
+    {
+      "sku": "JLSP303",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Monster Truck Tiki Terror 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918"
+    },
+    {
+      "sku": "JLSP310",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit (Black Tire Edition) 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894"
+    },
+    {
+      "sku": "JLSP308",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! (Black Tire Edition) 1:64 Scale Diecast",
+      "source": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390"
+    },
+    {
+      "sku": "JLBT024barris",
+      "manufacturer": "Johnny Lightning",
+      "reason": "vehicle make absent or ambiguous",
+      "title": "Johnny Lightning Barris Kopper Kart w/Enclosed Car Trailer 1:64 Diecast",
+      "source": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302"
     },
     {
       "sku": "JLMC034A",
@@ -951,563 +953,14 @@
       "source": "https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-sl-500-koenig-specials-silver-global64?variant=45615652307201"
     }
   ],
-  "eligible": 39,
+  "eligible": 0,
   "conflicting_candidates": {},
-  "catalog_base_commit": "39a1f2d7e0699652192d31b4fdbf23246d963021",
-  "catalog_base_count": 609,
-  "commit": "f2a4cfb972d3195b57f796a03f84adb59f34e38f",
-  "additions": [
-    {
-      "id": "tarmac-works-t6408896lm44",
-      "number": "T64-088-96LM44",
-      "productCode": "T64-088-96LM44",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Ferrari F40 GTE 24h of Le Mans 1996 - Tarmac Works X iXO Models HOBBY64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-ferrari-f40-gte-24h-of-le-mans-1996-tarmac-works-hobby64?variant=48277092303105",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64ttl002dw",
-      "number": "T64T-TL002-DW",
-      "productCode": "T64T-TL002-DW",
-      "brand": "Mitsubishi",
-      "vehicleMake": "Mitsubishi",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mitsubishi Fuso Canter Mobile Display Truck - Tarmac Works TRUCK64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-fuso-canter-mobile-display-truck-truck64?variant=45785304695041",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp180b",
-      "number": "AWSP180B",
-      "productCode": "AWSP180B",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "Auto World 1990 Eagle Talon TSi (Gloss Black Body) 1:64 Diecast",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-gloss-black-body-1-64-diecast-due-march-2025?variant=44828610166974",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp196b",
-      "number": "AWSP196B",
-      "productCode": "AWSP196B",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "Auto World 1991 Eagle Talon Tsi (Medium Quartz Metallic) 1:64 Diecast",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-1991-eagle-talon-tsi-medium-quartz-metallic-1-64-diecast-due-october-2025?variant=45342803919038",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp196a",
-      "number": "AWSP196A",
-      "productCode": "AWSP196A",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "Auto World 1991 Eagle Talon Tsi (Bright White) 1:64 Diecast",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-1991-eagle-talon-tsi-bright-white-1-64-diecast-due-october-2025?variant=45342802247870",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp180a",
-      "number": "AWSP180A",
-      "productCode": "AWSP180A",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "Auto World 1990 Eagle Talon TSi (Flash Red Body Color w/Gloss Black Upper Roof & Trunk) 1:64 Diecast",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.autoworldstore.com/products/auto-world-1990-eagle-talon-tsi-flash-red-body-color-w-gloss-black-upper-roof-trunk-1-64-diecast?variant=47380437172414",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp21924a",
-      "number": "AWSP219/24A",
-      "productCode": "AWSP219/24A",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "\"PRE-ORDER\" Auto World 1990 Eagle Talon Tsi (Raspberry Red w/Black Top)\u00a01:64 Diecast (DUE JANUARY 2027)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Preorder",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-raspberry-red-w-black-top-1-64-diecast-due-january-2027?variant=49924108648638",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "auto-world-awsp21924b",
-      "number": "AWSP219/24B",
-      "productCode": "AWSP219/24B",
-      "brand": "Eagle",
-      "vehicleMake": "Eagle",
-      "manufacturer": "Auto World",
-      "name": "\"PRE-ORDER\" Auto World 1990 Eagle Talon Tsi (Daytona Blue Poly w/Black Top)\u00a01:64 Diecast (DUE JANUARY 2027)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Preorder",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-daytona-blue-poly-w-black-top-1-64-diecast-due-january-2027?variant=49924118020286",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6403019ba107",
-      "number": "T64-030-19BA107",
-      "productCode": "T64-030-19BA107",
-      "brand": "Bentley",
-      "vehicleMake": "Bentley",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Bentley Continental GT3 Bathurst 12 Hour 2019 #107 - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-bentley-continental-gt3-bathurst-12-hour-2019-107-tarmac-works-x-ixo-models-hobby64?variant=49232754540801",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6403020ba07",
-      "number": "T64-030-20BA07",
-      "productCode": "T64-030-20BA07",
-      "brand": "Bentley",
-      "vehicleMake": "Bentley",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Bentley Continental GT3 Bathurst 12 Hour 2020 Winner #7 Special Edition - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-bentley-continental-gt3-bathurst-12-hour-2020-winner-7-special-edition-tarmac-works-x-ixo-models-hobby64?variant=49232808378625",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6407123lm57",
-      "number": "T64-071-23LM57",
-      "productCode": "T64-071-23LM57",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Ferrari 488 GTE 24h of Le Mans 2023 #57 - Tarmac Works X iXO Models HOBBY64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-ferrari-488-gte-24h-of-le-mans-2023-57-hobby64?variant=45999235629313",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64r076re2",
-      "number": "T64R-076-RE2",
-      "productCode": "T64R-076-RE2",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Ferrari F40 Red - Tarmac Works X iXO Models ROAD64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-ferrari-f40-red-road64?variant=48113230577921",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g086re",
-      "number": "T64G-086-RE",
-      "productCode": "T64G-086-RE",
-      "brand": "Ford",
-      "vehicleMake": "Ford",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Ford Mustang GTD Red - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-ford-mustang-gtd-red-tarmac-works-global64?variant=49406919115009",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64gtl054sl",
-      "number": "T64G-TL054-SL",
-      "productCode": "T64G-TL054-SL",
-      "brand": "Koenigsegg",
-      "vehicleMake": "Koenigsegg",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Koenigsegg One:1 Silver - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-koenigsegg-one-1-silver-tarmac-works-global64?variant=49232885416193",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g082gy",
-      "number": "T64G-082-GY",
-      "productCode": "T64G-082-GY",
-      "brand": "Lexus",
-      "vehicleMake": "Lexus",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Lexus LS400 Flint Grey - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-lexus-ls400-flint-grey-tarmac-works-global64?variant=48503773364481",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6406225chn77",
-      "number": "T64-062-25CHN77",
-      "productCode": "T64-062-25CHN77",
-      "brand": "Mercedes-Benz",
-      "vehicleMake": "Mercedes-Benz",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mercedes-AMG GT3 GT World Challenge Asia 2025 - Beijing Season Finale Craft-Bamboo Racing #77 with Container - Craft-Bamboo Racing Special Edition - Tarmac Works HOBBY64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-amg-gt3-gt-world-challenge-asia-2025-beijing-season-finale-craft-bamboo-racing-77-with-container-craft-bamboo-racing-special-edition-hobby64?variant=48062125801729",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g072wh",
-      "number": "T64G-072-WH",
-      "productCode": "T64G-072-WH",
-      "brand": "Mercedes-Benz",
-      "vehicleMake": "Mercedes-Benz",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mercedes-Benz S-Class Wald Alabaster White - Lamley Special Edition - Tarmac Works GLOBAL64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-s-class-wald-alabaster-white-lamley-special-edition-global64?variant=46214902022401",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64ttl001eva",
-      "number": "T64T-TL001-EVA",
-      "productCode": "T64T-TL001-EVA",
-      "brand": "Mitsubishi",
-      "vehicleMake": "Mitsubishi",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mitsubishi Fuso Super Great EVA Racing - Tarmac Works TRUCK64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-fuso-super-great-eva-racing-truck64?variant=45716105658625",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g049sl",
-      "number": "T64G-049-SL",
-      "productCode": "T64G-049-SL",
-      "brand": "Mitsubishi",
-      "vehicleMake": "Mitsubishi",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mitsubishi Lancer GSR Evolution II Silver - TWOC Members Only Model Special Edition - Tarmac Works GLOBAL64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-lancer-gsr-evolution-ii-silver-twoc-members-only-model-global64-1?variant=45542121210113",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g050rs",
-      "number": "T64G-050-RS",
-      "productCode": "T64G-050-RS",
-      "brand": "Mitsubishi",
-      "vehicleMake": "Mitsubishi",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Mitsubishi Lancer RS\u00a0 Evolution III White - Lamley Special Edition - Tarmac Works GLOBAL64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-iii-white-lamley-special-edition-global64?variant=46158306803969",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6406795lm22",
-      "number": "T64-067-95LM22",
-      "productCode": "T64-067-95LM22",
-      "brand": "Nissan",
-      "vehicleMake": "Nissan",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Nissan NISMO GT-R LM 24h of Le Mans 1995 #22 - Tarmac Works HOBBY64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-nissan-nismo-gt-r-lm-24h-of-le-mans-1995-22-hobby64-1?variant=46434798633217",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g069re2",
-      "number": "T64G-069-RE2",
-      "productCode": "T64G-069-RE2",
-      "brand": "Porsche",
-      "vehicleMake": "Porsche",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Porsche 911 GT3 (type 996) Red - Diecast SuperCon Special Edition - Tarmac Works X iXO Models GLOBAL64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-type-996-red-diecast-supercon-special-edition-tarmac-works-global64?variant=48503780376833",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g083re",
-      "number": "T64G-083-RE",
-      "productCode": "T64G-083-RE",
-      "brand": "Porsche",
-      "vehicleMake": "Porsche",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Porsche 928 S Red - Tarmac Works x iXO Models GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-928-s-red-tarmac-works-x-ixo-models-global64?variant=50161239785729",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g060gr",
-      "number": "T64G-060-GR",
-      "productCode": "T64G-060-GR",
-      "brand": "Toyota",
-      "vehicleMake": "Toyota",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Toyota Sprinter Trueno AE86 Widebody Green - Designed by Jon Sibal - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-green-global64?variant=46741841969409",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g060trd",
-      "number": "T64G-060-TRD",
-      "productCode": "T64G-060-TRD",
-      "brand": "Toyota",
-      "vehicleMake": "Toyota",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Toyota Sprinter Trueno AE86 Widebody TRD - Tarmac Works   GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-sprinter-trueno-ae86-widebody-trd-global64?variant=45887037341953",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64011lgt22",
-      "number": "T64-011-LGT22",
-      "productCode": "T64-011-LGT22",
-      "brand": "Toyota",
-      "vehicleMake": "Toyota",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Toyota Supra RZ Logitech G AURORA with Container - Logitech Special Edition -Tarmac Works HOBBY64",
-      "variant": "Special Edition",
-      "editionType": "Special Edition",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/logitech-2-hobby64?variant=44093712105729",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g081re",
-      "number": "T64G-081-RE",
-      "productCode": "T64G-081-RE",
-      "brand": "Toyota",
-      "vehicleMake": "Toyota",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 VERTEX Toyota Aristo JZS161 Red with Tarmac Cards - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-red-with-tarmac-cards-tarmac-works-global64?variant=49405962780929",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64g081sl",
-      "number": "T64G-081-SL",
-      "productCode": "T64G-081-SL",
-      "brand": "Toyota",
-      "vehicleMake": "Toyota",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 VERTEX Toyota Aristo JZS161 Silver - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-silver-tarmac-works-global64?variant=48503778869505",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t6405088tha01",
-      "number": "T64-050-88THA01",
-      "productCode": "T64-050-88THA01",
-      "brand": "Volvo",
-      "vehicleMake": "Volvo",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64 Volvo 240 Turbo Thai Group A Championship Bira Circuit Pattaya Winner 1988 #1 - Tarmac Works HOBBY64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-volvo-240-turbo-thai-group-a-championship-bira-circuit-pattaya-winner-1988-1-hobby64?variant=46096260858113",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-t64gtl032yl",
-      "number": "T64G-TL032-YL",
-      "productCode": "T64G-TL032-YL",
-      "brand": "Dodge",
-      "vehicleMake": "Dodge",
-      "manufacturer": "Tarmac Works",
-      "name": "1/64\u00a0Dodge Van Yellow - Tarmac Works GLOBAL64",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-dodge-van-yellow-global64?variant=45133835731201",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe006e",
-      "number": "IXC.FSD.FE.006-E",
-      "productCode": "IXC.FSD.FE.006-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI 250 GTO 1962 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-250-gto-1962-english-version?variant=48062052696321",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe004e",
-      "number": "IXC.FSD.FE.004-E",
-      "productCode": "IXC.FSD.FE.004-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI 296 GTB 2021 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-296-gtb-2021-english-version?variant=46779297267969",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe001e",
-      "number": "IXC.FSD.FE.001-E",
-      "productCode": "IXC.FSD.FE.001-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI DAYTONA SP3 2021 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-daytona-sp3-2021-english-version?variant=45998933016833",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe005e",
-      "number": "IXC.FSD.FE.005-E",
-      "productCode": "IXC.FSD.FE.005-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI F12 TDF 2015 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-f12-tdf-2015-english-version?variant=46779118420225",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe009e",
-      "number": "IXC.FSD.FE.009-E",
-      "productCode": "IXC.FSD.FE.009-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI F40 1987 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-f40-1987-english-version?variant=48277078114561",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe002e",
-      "number": "IXC.FSD.FE.002-E",
-      "productCode": "IXC.FSD.FE.002-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI MONZA SP2 2018 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-monza-sp2-2018-english-version?variant=46089144271105",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe008e",
-      "number": "IXC.FSD.FE.008-E",
-      "productCode": "IXC.FSD.FE.008-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI ROMA 2020 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-roma-2020-english-version?variant=48062043455745",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe003e",
-      "number": "IXC.FSD.FE.003-E",
-      "productCode": "IXC.FSD.FE.003-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI SF90 STRADALE 2019 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-sf90-stradale-2019-english-version?variant=46158153679105",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    },
-    {
-      "id": "tarmac-works-ixcfsdfe010e",
-      "number": "IXC.FSD.FE.010-E",
-      "productCode": "IXC.FSD.FE.010-E",
-      "brand": "Ferrari",
-      "vehicleMake": "Ferrari",
-      "manufacturer": "Tarmac Works",
-      "name": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI TESTAROSSA 1984 (English Version)",
-      "variant": "Unverified",
-      "editionType": "Unverified",
-      "release": "Unverified",
-      "sourceUrl": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-testarossa-1984-english-version?variant=48277077328129",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending"
-    }
-  ],
+  "catalog_base_commit": "dc4eb47c82a3154fe5ab3f6c9add7e9076bbbe2b",
+  "catalog_base_count": 648,
   "catalog_count": 648,
   "workflow_run": {
-    "run_id": "47604505256",
+    "run_id": "47643297343",
     "run_attempt": "1",
-    "commit": "39a1f2d7e0699652192d31b4fdbf23246d963021"
+    "commit": "dc4eb47c82a3154fe5ab3f6c9add7e9076bbbe2b"
   }
 }
