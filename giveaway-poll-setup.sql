@@ -1,5 +1,5 @@
 -- Run this complete script in the Supabase SQL Editor for Turbo164.
--- Creates admin-managed monthly giveaway polls with an optional car photo.
+-- Creates admin-managed monthly giveaway polls with optional car photos.
 create table if not exists public.community_giveaway_polls (
   id uuid primary key default gen_random_uuid(),
   question text not null check (char_length(btrim(question)) between 1 and 180),
@@ -76,6 +76,52 @@ grant select on public.community_giveaway_polls,public.community_giveaway_poll_o
 grant insert,update,delete on public.community_giveaway_polls,public.community_giveaway_poll_options to authenticated;
 grant select,insert,update on public.community_giveaway_poll_votes to authenticated;
 grant usage,select on sequence public.community_giveaway_poll_options_id_seq to authenticated;
+
+alter table public.community_giveaway_polls
+  add column if not exists image_paths text[] not null default '{}';
+
+create or replace function public.community_publish_giveaway_poll(
+  p_id uuid, p_question text, p_choices text[], p_image_paths text[]
+) returns uuid
+language plpgsql security invoker set search_path = ''
+as $$
+declare
+  owner_id uuid := auth.uid();
+  photos text[] := coalesce(p_image_paths, '{}'::text[]);
+begin
+  if owner_id is null or not coalesce(public.is_arbox_photo_admin(),false) then
+    raise exception 'Only giveaway administrators may publish a poll.' using errcode='42501';
+  end if;
+
+  -- Serialize active-poll changes and allow a lost response to be retried.
+  perform pg_advisory_xact_lock(hashtextextended('community_publish_giveaway_poll',0));
+  if exists(select 1 from public.community_giveaway_polls where id=p_id and created_by=owner_id) then
+    return p_id;
+  end if;
+
+  if coalesce(cardinality(p_choices),0) not between 2 and 8 or exists(
+    select from unnest(p_choices) as choice(label)
+    where label is null or char_length(btrim(label)) not between 1 and 100
+  ) then raise exception 'A poll needs two to eight named choices.' using errcode='22023'; end if;
+
+  if exists(select from unnest(photos) as photo(path)
+            where path is null or split_part(path,'/',1) <> owner_id::text
+                  or split_part(path,'/',2) <> p_id::text) then
+    raise exception 'Invalid poll photo path.' using errcode='22023';
+  end if;
+
+  insert into public.community_giveaway_polls(id,question,image_path,image_paths,created_by)
+    values(p_id,btrim(p_question),photos[1],photos,owner_id);
+  insert into public.community_giveaway_poll_options(poll_id,label,sort_order)
+    select p_id,btrim(label),(position-1)::integer
+    from unnest(p_choices) with ordinality as choice(label,position);
+  update public.community_giveaway_polls set is_active=false where is_active;
+  update public.community_giveaway_polls set is_active=true where id=p_id;
+  return p_id;
+end;
+$$;
+revoke all on function public.community_publish_giveaway_poll(uuid,text,text[],text[]) from public, anon;
+grant execute on function public.community_publish_giveaway_poll(uuid,text,text[],text[]) to authenticated;
 
 create or replace function public.community_giveaway_poll_results(p_poll_id uuid)
 returns table(option_id bigint,vote_count bigint,selected boolean)
