@@ -1,20 +1,40 @@
-name: Turbo164 research V6.5
+name: Turbo164 research
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/turbo164-research.yml'
+      - 'research_engine/**'
+      - '.github/research-data/**'
+      - 'tests/test_research_*.py'
   push:
     branches: [main]
     paths:
       - '.github/workflows/turbo164-research.yml'
+      - 'research_engine/**'
+      - '.github/research-data/**'
   schedule:
     - cron: '0 * * * *'
 permissions:
-  contents: write
-  actions: read
+  contents: read
 concurrency:
-  group: turbo164-research-pilot
+  group: ${{ github.event_name == 'pull_request' && format('turbo164-research-pr-{0}', github.event.pull_request.number) || 'turbo164-research-pilot' }}
   cancel-in-progress: false
 jobs:
+  rehearsal:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test research and rehearse without writes
+        run: python -m unittest discover -s tests -p 'test_research_*.py'
   research:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: write
+      actions: read
     runs-on: ubuntu-latest
     timeout-minutes: 65
     steps:
@@ -48,12 +68,28 @@ jobs:
           git fetch origin main:refs/remotes/origin/main
           git show refs/remotes/origin/main:catalog.json > /tmp/turbo164-catalog-master.json
           python -c "import json; x=json.load(open('/tmp/turbo164-catalog-master.json')); assert isinstance(x,list) and x and len({r['id'] for r in x})==len(x); print('Live catalog master validated:',len(x))"
+      - name: Read the retained V7 archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TURBO164_V7_ARCHIVE: ${{ runner.temp }}/turbo164-v7-final.zip
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15966476420/zip" > "$TURBO164_V7_ARCHIVE.part"; then
+            mv "$TURBO164_V7_ARCHIVE.part" "$TURBO164_V7_ARCHIVE"
+          else
+            echo "::warning::V7 archive download unavailable. Current source research can continue."
+          fi
       - name: Collect research leads
         id: collect
+        env:
+          TURBO164_V7_ARCHIVE: ${{ runner.temp }}/turbo164-v7-final.zip
         run: |
           python - <<'PY'
           import csv, json, time, pathlib, urllib.error, urllib.request, urllib.parse, urllib.robotparser, datetime, hashlib
           from zoneinfo import ZoneInfo
+          from research_engine.evidence import corroborate_make
+          from research_engine.legacy import load_v7_archive
+          from research_engine.replay import replay
+          from research_engine.shopify import official_product_open, official_variants
           root=pathlib.Path('research')
           statefile=root/'state.json'
           state=json.loads(statefile.read_text()) if statefile.exists() else {}
@@ -105,10 +141,16 @@ jobs:
             ('M2 Machines','https://www.modelcarshouston.com/collections/m2-machines'),
             ('Kaido House','https://www.kaidohouse.com/collections/diecast'),
             ('Johnny Lightning','https://www.autoworldstore.com/collections/die-cast-1'),
-            ('Auto World','https://www.autoworldstore.com/collections/diecast')]
+            ('Auto World','https://www.autoworldstore.com/collections/diecast'),
+            ('Tarmac Works','https://www.tarmacworks.com/collections/all'),
+            ('Kaido House','https://www.kaidohouse.com/collections/all')]
+          fallback_for={
+            'https://www.tarmacworks.com/collections/all':'https://www.tarmacworks.com/collections/1-64-scale',
+            'https://www.kaidohouse.com/collections/all':'https://www.kaidohouse.com/collections/diecast',
+          }
           log=[]
           cooldown=state.setdefault('v64_cooldown',{})
-          def fetch(url):
+          def fetch(url, *, official_product=False):
             if time.monotonic()>=deadline: raise RuntimeError('research deadline reached')
             p=urllib.parse.urlsplit(url)
             url=urllib.parse.urlunsplit((p.scheme,p.netloc,urllib.parse.quote(p.path,safe="/%:@!$&'()*+,;=-._~"),urllib.parse.quote(p.query,safe='=&%+/:?'),''))
@@ -125,7 +167,8 @@ jobs:
               raise RuntimeError('robots disallows')
             time.sleep(max(2,robots.crawl_delay(ua) or 0))
             try:
-              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=20) as f:
+              open_source=official_product_open if official_product else urllib.request.urlopen
+              with open_source(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=20) as f:
                 return f.read(8_000_000)
             except urllib.error.HTTPError as e:
               if e.code in (401,403):
@@ -138,6 +181,20 @@ jobs:
               w=csv.DictWriter(f,fieldnames=cols);w.writeheader();w.writerows(rows)
             tmp.replace(master)
             statefile.write_text(json.dumps(state,indent=2))
+          # Revisit retained V7 leads through the current exact-variant checks.
+          try:
+            archive=load_v7_archive()
+          except (OSError,ValueError) as error:
+            restored=[]
+            replay_report={'counts':{},'archive_status':'unavailable or invalid','error':str(error),'conflicting_exact_codes':[]}
+          else:
+            restored, replay_report=replay(
+              archive,catalog,lambda url: fetch(url,official_product=True),
+              checked=now,start=state.get('v7_replay_cursor',0),limit=12,deadline=time.monotonic()+45)
+            state['v7_replay_cursor']=replay_report['next_start']
+            replay_report.pop('decisions')
+          (root/'v7-research-replay.json').write_text(json.dumps(replay_report,indent=2))
+          log.append(['V7 research replay',replay_report['counts']])
           # V5.4: broaden discovery with additional retailer collections.
           # V5.2: rotate collection priority and revisit previously seen pages for changes.
           offset=state.get('collection_rotation',0)%len(sources)
@@ -147,6 +204,9 @@ jobs:
           sources.sort(key=lambda pair: (not retry_due(health.get(pair[1],{}),6) if health.get(pair[1],{}).get('error') else False, sum(1 for x in catalog if str(x.get('manufacturer','')).casefold()==pair[0].casefold())))
           state['collection_rotation']=offset+1
           for brand,base in sources:
+            primary=fallback_for.get(base)
+            if primary and not health.get(primary,{}).get('error') and retry_due(cooldown.get(primary),72):
+              continue
             page=state.get(base,1)
             if not retry_due(cooldown.get(base),72):
               log.append([brand,'exhausted collection cooldown',base]);continue
@@ -203,10 +263,12 @@ jobs:
           archives=[
             ('MINI GT','https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p='),
             ('INNO64','https://www.inno-models.com/scale/1-64/'),
+            ('INNO64','https://www.inno-models.com/'),
             ('ARBOX','https://www.armodel.com.cn/product.html?cid=22'),
             ('PGM','https://www.modelcarshouston.com/collections/pgm'),
             ('POP RACE','https://poprace.net/en/'),
             ('Ignition Model','https://ig-model.com/'),
+            ('Ignition Model','https://ig-model.com/collections/1-64'),
             ('GreenLight','https://www.greenlightcollectibles.com/'),
             ('M2 Machines','https://www.m2machines.com/'),
             ('Kaido House','https://kaidohouse.com/')]
@@ -692,7 +754,7 @@ jobs:
             finally:
               officialfile.write_text(json.dumps(official_discovery,indent=2))
           # V5.0: independently fetch official exact variant payloads.
-          verified_official=[]
+          verified_official=list(restored)
           official_errors=[]
           for item in candidate_rows:
             if time.monotonic()>=deadline-30: break
@@ -709,16 +771,9 @@ jobs:
               p=urllib.parse.urlsplit(url)
               if not official_host(brand,url) or '/products/' not in p.path: continue
               try:
-                endpoint=urllib.parse.urlunsplit((p.scheme,p.netloc,p.path.rstrip('/')+'.js','',''))
-                product=json.loads(fetch(endpoint))
-                for v in product.get('variants',[]):
-                  title=str(product.get('title',''))+' '+str(v.get('title',''))
-                  if str(v.get('sku') or '').strip().casefold()!=sku.strip().casefold() or scales(title)!={'64'}: continue
-                  if brandkey(product.get('vendor'))!=brandkey(brand): continue
-                  if re.search(r'\b(bundle|combo|multipack|assortment|trading.card|gift.set|set of|case of|multi.pack|2.pack|3.pack)\b',title,re.I): continue
-                  if catalog_index.get((brandkey(brand),norm(sku))): continue
-                  if not v.get('id'): continue
-                  verified_official.append({'manufacturer':brand,'method':'official-exact-v63','productCode':sku,'name':product.get('title'),'variant':v.get('title'),'sourceUrl':url.split('?')[0]+'?variant='+str(v.get('id')),'checked':now,'verification':'Official SKU and scale matched; edition, release and identity review pending','retailerSource':item.get('sourceUrl')})
+                if catalog_index.get((brandkey(brand),norm(sku))): continue
+                verified_official.extend({**match,'retailerSource':item.get('sourceUrl')} for match in
+                  official_variants(brand,sku,url,lambda endpoint: fetch(endpoint,official_product=True),now))
               except Exception as e:
                 official_errors.append({'sku':sku,'url':url,'error':str(e)})
           (root/'official-variant-verification.json').write_text(json.dumps({'matches':verified_official,'errors':official_errors},indent=2))
@@ -768,6 +823,9 @@ jobs:
           official_identities=defaultdict(set)
           for item in verified_official:
             official_identities[(norm(item['manufacturer']),norm(item['productCode']))].add((norm(item['name']),norm(item['variant']),item['sourceUrl']))
+          conflicting_exact_codes={k for k,claims in official_identities.items() if len(claims)>1}
+          conflicting_exact_codes.update(tuple(k) for k in replay_report['conflicting_exact_codes'])
+          (root/'official-sku-conflicts.json').write_text(json.dumps(sorted(conflicting_exact_codes),indent=2))
           for item in verified_official:
             key=(norm(item['manufacturer']),norm(item['productCode']))
             if key in final_keys or catalog_index.get(key) or len(official_identities[key])!=1: continue
@@ -807,6 +865,12 @@ jobs:
           assert not official_host('Tarmac Works','https://tarmacworks.com.evil.example/products/example')
           print('Evidence regression assertions passed')
           proofs=defaultdict(list)
+          fresh_make_evidence=defaultdict(list)
+          def remember_make_proof(proof,checked):
+            if checked==now:
+              fresh_make_evidence[(proof['manufacturer'],proof['sku'].casefold())].append({
+                'manufacturer':proof['brand'],'productCode':proof['sku'],'name':proof['title'],
+                'variant':proof['variant_title'],'sourceUrl':proof['url']})
           for row in rows:
             url=row['Source URL'];ev=evidence.get(url,{})
             if ev.get('method')!='product-json-v43' or ev.get('product_scales')!=['64'] or not ev.get('sku_match') or brandkey(ev.get('vendor'))!=brandkey(row['Manufacturer']): continue
@@ -817,11 +881,15 @@ jobs:
               if not title.endswith(' '+variant): continue
               title=title[:-len(variant)-1]
             p=proof_record(row['Manufacturer'],str(ev.get('variant_sku') or ''),title,variant,url)
-            if p: proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+            if p:
+              proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+              remember_make_proof(p,ev.get('checked'))
           for url,ev in wholesale_evidence.items():
             if not ev.get('sku'): continue
             p=proof_record(ev['manufacturer'],ev['sku'],ev['title'],ev['variant'],url)
-            if p: proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+            if p:
+              proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+              remember_make_proof(p,ev.get('checked'))
           for rec in hit_evidence.values():
             brand=str(rec.get('manufacturer_requested') or '')
             for match in rec.get('matches',[]):
@@ -830,7 +898,15 @@ jobs:
               vid=str(match.get('variant_id') or '')
               if not vid or urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get('variant',[''])[0]!=vid: continue
               p=proof_record(brand,str(match.get('sku') or ''),str(match.get('title') or ''),str(match.get('variant') or ''),url)
-              if p: proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+              if p:
+                proofs[(p['manufacturer'],p['sku'].casefold())].append(p)
+                remember_make_proof(p,rec.get('checked'))
+          for item in verified_official:
+            p=proof_record(item['manufacturer'],item['productCode'],item['name'],item['variant'],item['sourceUrl'])
+            if p: remember_make_proof(p,item.get('checked'))
+          def with_corroborated_make(item):
+            key=(brandkey(item['manufacturer']),item['productCode'].casefold())
+            return corroborate_make(item,fresh_make_evidence[key])
           cross_ready=[]
           for key,items in proofs.items():
             if catalog_index.get((key[0],norm(key[1]))): continue
@@ -839,6 +915,7 @@ jobs:
             if not pairs or len({(x['model'],x['variant']) for x in items})!=1: continue
             a,b=pairs[0]
             cross_ready.append({'manufacturer':a['brand'],'productCode':a['sku'],'name':a['title'],'variant':a['variant_title'],'sourceUrl':a['url'],'corroboratingSource':b['url'],'proofs':[a,b],'verification':'Independent exact product evidence: matching manufacturer, SKU, scale and variant','method':'cross-source-exact-v61'})
+          cross_ready=[with_corroborated_make(item) for item in cross_ready]
           (root/'cross-publication-review.json').write_text(json.dumps(cross_ready,indent=2))
           log.append(['V6.1','independent exact-variant publication candidates',len(cross_ready)])
           # Independently reviewed exact official SKUs: the official titles omit the car make.
@@ -902,6 +979,7 @@ jobs:
             save()
           for entry in structured_cache.values():
             if entry.get('record'): final_review.append(entry['record'])
+          final_review=[with_corroborated_make(item) for item in final_review]
           log.append(['official structured verification','attempted',attempted,'exact records',sum(bool(e.get('record')) for e in structured_cache.values())])
           (root/'final-publication-review.json').write_text(json.dumps(final_review,indent=2))
           log.append(['V5.1','unique official candidates for final review',len(final_review),'approved for publication',0])
@@ -958,158 +1036,12 @@ jobs:
             old.unlink()
           shutil.copyfile(master,root/('Turbo164_Pilot_Leads_'+stamp+'.csv'))
           shutil.copyfile(root/'cumulative-master.csv',root/('Turbo164_Master_Catalog_'+stamp+'.csv'))
-          (root/'coverage.json').write_text(json.dumps({'time':now,'pilot_only':False,'version':'6.5','catalog_master_commit':master_commit,'catalog_master_count':len(catalog),'official_exact_candidates':len(final_review),'independent_exact_candidates':len(cross_ready),'new_leads':len(rows)-initial_lead_count,'historical_master_present':historical.exists(),'cumulative_count':len(combined),'review_candidates':len(review),'elapsed_research_seconds':round(time.monotonic()-started),'catalog_count':len(catalog),'lead_count':len(rows),'sources':log,'publication':'pending separate publication step; see publication-result.json'},indent=2))
+          (root/'coverage.json').write_text(json.dumps({'time':now,'pilot_only':False,'version':'8.0','catalog_master_commit':master_commit,'catalog_master_count':len(catalog),'official_exact_candidates':len(final_review),'independent_exact_candidates':len(cross_ready),'new_leads':len(rows)-initial_lead_count,'historical_master_present':historical.exists(),'cumulative_count':len(combined),'review_candidates':len(review),'elapsed_research_seconds':round(time.monotonic()-started),'catalog_count':len(catalog),'lead_count':len(rows),'sources':log,'v7_research_replay':replay_report['counts'],'publication':'pending separate publication step; see publication-result.json'},indent=2))
           print(json.dumps(log))
           PY
       - name: Publish verified missing models
         id: publish
-        run: |
-          python - <<'PY'
-          import json,pathlib,re,subprocess,csv,urllib.parse
-          root=pathlib.Path('research')
-          report={'published':None,'status':'not started'}
-          def git(*args):
-            return subprocess.check_output(['git',*args],text=True).strip()
-          def norm(s):
-            return re.sub(r'[^a-z0-9]','',str(s or '').lower())
-          official_hosts={'tarmacworks':'tarmacworks.com','kaidohouse':'kaidohouse.com','autoworld':'autoworldstore.com','johnnylightning':'autoworldstore.com'}
-          def exact_official(brand,url):
-            p=urllib.parse.urlsplit(url)
-            return bool(p.scheme=='https' and p.hostname and p.hostname.removeprefix('www.')==official_hosts.get(brand) and re.fullmatch(r'/products/[^/]+',p.path) and re.fullmatch(r'\d+',urllib.parse.parse_qs(p.query).get('variant',[''])[0]))
-          def duplicate_key(brand,sku):
-            return (norm(brand),norm(sku))
-          assert duplicate_key('Tarmac Works','ABC-001')!=duplicate_key('Tarmac Works','ABC-002')
-          assert duplicate_key('Tarmac Works','ABC-001')==duplicate_key('Tarmac Works','abc-001')
-          assert exact_official('kaidohouse','https://www.kaidohouse.com/products/test?variant=1')
-          assert not exact_official('kaidohouse','https://kaidohouse.com.evil.example/products/test?variant=1')
-          print('Publication identity regression assertions passed')
-          try:
-            git('fetch','origin','main')
-            git('checkout','--detach','origin/main')
-            p=pathlib.Path('catalog.json')
-            original=json.loads(p.read_text())
-            assert isinstance(original,list)
-            ids={x['id'] for x in original}
-            assert len(ids)==len(original)
-            codes={(norm(x.get('manufacturer')),norm(x.get(k))) for x in original for k in ('number','productCode') if x.get(k)}
-            # Names and shared page URLs are not identities when exact SKUs differ.
-            unresolved_names={(norm(x.get('manufacturer')),norm(x.get('name'))) for x in original if not (x.get('number') or x.get('productCode'))}
-            existing_urls={(norm(x.get('manufacturer')),str(x.get('sourceUrl') or '')) for x in original if x.get('sourceUrl')}
-            candidate_claims={}
-            blocked={}
-            decisions=[]
-            additions=[]
-            makes=['Mercedes-Benz','Alfa Romeo','Land Rover','Aston Martin','Volkswagen','Porsche','Ferrari','Nissan','Toyota','Honda','Mitsubishi','Subaru','Mazda','BMW','Audi','Ford','Chevrolet','Dodge','Lamborghini','McLaren','Hyundai','Lancia','Fiat','Peugeot','Renault','Bentley','Lotus','Pagani','Bugatti','Suzuki','Isuzu','Volvo','Acura','Lexus','Datsun','Jaguar','Pontiac','Cadillac']
-            makes += ["Koenigsegg","Saab","Opel","Chrysler","Jeep","Buick","Plymouth","Oldsmobile","Lincoln","Mercury","AMC","Holden","Rover","MG","Austin","Alpine","Citroën","Citroen","De Tomaso","Maserati","Rolls-Royce","Tesla","Hummer","GMC","Ram","Studebaker","Hudson","Packard","Shelby","Scion","Infiniti","Genesis","Daihatsu","Hino","Kenworth","Peterbilt","Mack","Freightliner","International","MAN","Scania"]
-            aliases = {"Chevy":"Chevrolet","Mercedes-AMG":"Mercedes-Benz"}
-            def recognize_make(title):
-              found={m for m in makes if re.search(r'\b'+re.escape(m)+r'\b',title,re.I)}
-              found.update(m for a,m in aliases.items() if re.search(r'\b'+re.escape(a)+r'\b',title,re.I))
-              if 'Land Rover' in found: found.discard('Rover')
-              return sorted(found)
-            assert recognize_make('1981 Chevy Silverado')==['Chevrolet']
-            assert recognize_make('Mercedes-AMG GT3')==['Mercedes-Benz']
-            assert recognize_make('Koenigsegg Gemera')==['Koenigsegg']
-            assert recognize_make('Land Rover Defender')==['Land Rover']
-            assert len(recognize_make('Ford Chevrolet'))==2
-            candidates=json.loads((root/'final-publication-review.json').read_text())+json.loads((root/'cross-publication-review.json').read_text())
-            for x in candidates:
-              k=duplicate_key(x.get('manufacturer'),x.get('productCode'))
-              candidate_claims.setdefault(k,set()).add((norm(x.get('name')),norm(x.get('variant')) if str(x.get('variant') or '').lower() not in ('','default title','regular','standard') else ''))
-            for x in candidates:
-              sku=str(x.get('productCode') or '').strip()
-              title=str(x.get('name') or '').strip()
-              variant=str(x.get('variant') or '').strip()
-              url=str(x.get('sourceUrl') or '')
-              manufacturer=str(x.get('manufacturer') or '').strip()
-              key=(norm(manufacturer),norm(sku))
-              if not manufacturer or not sku or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{2,60}',sku) or set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d{1,3})(?!\d)',title+' '+variant))!={'64'}: continue
-              if x.get('method')=='cross-source-exact-v61':
-                evidence=x.get('proofs',[])
-                if len(evidence)!=2: continue
-                a,b=evidence
-                if any(p.get('manufacturer')!=key[0] or str(p.get('sku','')).casefold()!=sku.casefold() or urllib.parse.urlsplit(p.get('url','')).scheme!='https' for p in evidence): continue
-                if a.get('host')==b.get('host') or a.get('model')!=b.get('model') or len(a.get('model',''))<10 or a.get('variant')!=b.get('variant'): continue
-                if a.get('url')!=url or b.get('url')!=x.get('corroboratingSource') or a.get('title')!=title or a.get('variant_title')!=variant: continue
-              elif x.get('method')=='official-structured-v65':
-                hosts={'minigt':'minigt.tsm-models.com','inno64':'inno-models.com','arbox':'armodel.com.cn','poprace':'poprace.net','ignitionmodel':'ig-model.com','greenlight':'greenlightcollectibles.com','m2machines':'m2machines.com','tiny':'tiny.com.hk'}
-                parsed=urllib.parse.urlsplit(url)
-                if parsed.scheme!='https' or (parsed.hostname or '').removeprefix('www.')!=hosts.get(key[0]) or variant: continue
-              elif x.get('method')!='official-exact-v63' or not exact_official(key[0],url): continue
-              if len(candidate_claims.get(key,()))!=1:
-                blocked[sku]='conflicting candidate identities';continue
-              if key in codes or (key[0],norm(title)) in unresolved_names:
-                decisions.append({'sku':sku,'manufacturer':manufacturer,'reason':'existing SKU or unresolved existing name'});continue
-              if (key[0],url) in existing_urls: continue
-              if re.search(r'\b(bundle|combo|set of|multipack|assortment|trading.card|gift.set|case of)\b',title,re.I): continue
-              if re.search(r'\b(display case|sealed case|[2-9][ -]car (?:set|case)|[2-9][ -]pack|ignition model)\b',title,re.I):
-                decisions.append({'sku':sku,'manufacturer':manufacturer,'reason':'non-individual vehicle or manufacturer attribution requires review','title':title,'source':url});continue
-              found=recognize_make(title)
-              if not found and x.get('verifiedMake') in makes and x.get('makeEvidence'): found=[x['verifiedMake']]
-              if len(found)!=1:
-                decisions.append({'sku':sku,'manufacturer':manufacturer,'reason':'vehicle make absent or ambiguous','title':title,'source':url});continue
-              if re.search(r'\b(random|mystery|chance|assortment|choose|bundle|set of)\b',title+' '+variant,re.I): continue
-              # A distinct exact SKU is required; ambiguous shared-SKU chase variants remain pending.
-              make=found[0]
-              edition='Unverified'
-              for pattern,label in [(r'\bchase\b','Chase'),(r'\bevent (?:special|exclusive)\b','Event Exclusive'),(r'\bexclusive\b','Exclusive'),(r'\blimited edition\b','Limited Edition'),(r'\bspecial edition\b','Special Edition')]:
-                if re.search(pattern,title+' '+variant,re.I): edition=label;break
-              release='Preorder' if re.search(r'\bpre[- ]?order\b',title,re.I) else 'Unverified'
-              ident=re.sub(r'[^a-z0-9]+','-',manufacturer.lower()).strip('-')+'-'+norm(sku)
-              if ident in ids: continue
-              addition={'id':ident,'number':sku,'productCode':sku,'brand':make,'vehicleMake':make,'manufacturer':manufacturer,'name':title,'variant':variant if variant.lower() not in ('','default title','regular','standard') else edition,'editionType':edition,'release':release,'sourceUrl':url,'verification':x.get('verification','Exact SKU and scale confirmed; edition and release may remain unverified.')}
-              if x.get('corroboratingSource') or x.get('makeEvidence'): addition['verificationSource']=x.get('corroboratingSource') or x.get('makeEvidence')
-              additions.append(addition)
-              ids.add(ident);codes.add(key);existing_urls.add((key[0],url))
-            report['candidate_decisions']=decisions
-            report['eligible']=len(additions)
-            report['conflicting_candidates']=blocked
-            report['catalog_base_commit']=git('rev-parse','HEAD')
-            report['catalog_base_count']=len(original)
-            if additions:
-              merged=original+additions
-              p.write_text(json.dumps(merged,ensure_ascii=False,indent=2)+'\n')
-              assert json.loads(p.read_text())[:len(original)]==original
-              assert len({x['id'] for x in merged})==len(merged)
-              git('config','user.name','github-actions[bot]')
-              git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
-              git('add','--','catalog.json')
-              assert git('diff','--cached','--name-only')=='catalog.json'
-              git('commit','-m','Turbo164: add verified missing 1:64 models')
-              commit=git('rev-parse','HEAD')
-              git('push','origin','HEAD:refs/heads/main')
-              git('fetch','origin','main')
-              remote=json.loads(git('show','origin/main:catalog.json'))
-              assert all(x in remote for x in additions)
-              assert all(x in remote for x in original), 'Existing catalog entries not preserved in readback'
-              (root/'catalog-master.json').write_text(json.dumps(remote,ensure_ascii=False,indent=2))
-              report.update(published=len(additions),status='verified readback',commit=commit,additions=additions,catalog_count=len(remote))
-            else:
-              report.update(published=0,status='no eligible additions',catalog_count=len(original))
-              (root/'catalog-master.json').write_text(json.dumps(original,ensure_ascii=False,indent=2))
-            # Reconcile only exact source/SKU matches, preserving all historical identity fields.
-            if report['published']:
-              for filename in ('cumulative-master.csv','pilot-leads.csv'):
-                f=root/filename
-                if not f.exists(): continue
-                with f.open(encoding='utf-8-sig',newline='') as inp:
-                  reader=csv.DictReader(inp);fields=reader.fieldnames;records=list(reader)
-                for row in records:
-                  for entry in additions:
-                    if row['Manufacturer'].casefold()==entry['manufacturer'].casefold() and row['Product Code'].casefold()==entry['productCode'].casefold() and row['Source URL'] in (entry['sourceUrl'],entry.get('verificationSource')):
-                      row['GitHub Status']='ALREADY IN GITHUB';row['GitHub Model ID']=entry['id'];row['Verification']=entry['verification']
-                temp=f.with_suffix('.tmp')
-                with temp.open('w',encoding='utf-8',newline='') as out:
-                  writer=csv.DictWriter(out,fieldnames=fields);writer.writeheader();writer.writerows(records)
-                temp.replace(f)
-          except Exception as e:
-            report['status']='deferred or uncertain; do not retry blindly'
-            report['error']=str(e)
-            raise
-          finally:
-            (root/'publication-result.json').write_text(json.dumps(report,indent=2))
-            print(json.dumps(report))
-          PY
+        run: python -m research_engine.publish
       - name: Finalize research report
         if: always()
         env:
