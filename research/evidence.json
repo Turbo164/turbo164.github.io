@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-07T08:43:55.930941+07:00",
+    "checked": "2026-12-08T07:20:11.873176+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 23
+    "v43_attempts": 24
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-07T08:43:55.930941+07:00",
+    "checked": "2026-12-08T07:20:11.873176+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 23
+    "v43_attempts": 24
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-07T08:43:55.930941+07:00",
+    "checked": "2026-12-08T07:20:11.873176+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 23
+    "v43_attempts": 24
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-07T08:43:55.930941+07:00",
+    "checked": "2026-12-08T07:20:11.873176+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 23
+    "v43_attempts": 24
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -52952,5 +52952,130 @@
     "vendor": "Tarmac Works",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/1980-gmc-general-truck-with-dry-goods-trailer-black-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1974-kenworth-w925-truck-with-dry-goods-trailer-green-metallic-with-light-green-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1950-kenworth-bullnose-truck-with-vintage-chrome-trailer-red-with-white-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1994-kenworth-w900-truck-tractor-black-with-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1978-ford-ltl-9000-truck-tractor-cream-with-purple-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1973-peterbilt-359-truck-tractor-blue-and-tan-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/2003-freightliner-century-class-112-truck-tractor-silver-metallic-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1952-peterbilt-350-truck-tractor-green-metallic-and-white-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/2018-freightliner-cascadia-truck-tractor-black-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/peterbilt-379-truck-tractor-pink-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1963-peterbilt-381-truck-tractor-red-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1976-kenworth-k100-aerodyne-truck-tractor-tan-and-green-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/2003-freightliner-century-class-112-truck-tractor-blue-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1970-gmc-astro-95-truck-tractor-white-and-red-with-black-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1980-ford-aeromax-truck-tractor-red-with-gray-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1973-peterbilt-359-truck-tractor-blue-and-pink-with-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/ford-cl9000-truck-tractor-silver-metallic-and-gray-with-blue-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1967-toyota-2000gt-rhd-right-hand-drive-23-white-with-blue-hood-1-64-diecast-model-car-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/modern-dry-goods-trailer-white-with-skirts-and-two-axles-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/modern-refrigerated-trailer-white-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/dallara-indycar-60-felix-rosenqvist-siriusxm-meyer-shank-racing-champion-110th-indianapolis-500-2026-1-64-diecast-model-car-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/2007-mitsubishi-lancer-evolution-x-rhd-right-hand-drive-los-angeles-street-edition-black-with-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1976-chevrolet-cheyenne-k20-fleetside-pickup-truck-st-nick-s-christmas-tree-farm-green-and-white-with-green-interior-christmas-exclusive-1-64-diecast-model-car-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1970-kenworth-w925-truck-tractor-white-with-american-flag-graphics-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1970-kenworth-w925-truck-tractor-black-with-gold-stripes-1-64-diecast-model-by-ixo-models/": {
+    "checked": "2026-12-08T07:20:11.873176+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
   }
 }
