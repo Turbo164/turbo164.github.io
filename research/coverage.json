@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-10T07:34:18.036819+07:00",
+  "time": "2026-12-10T18:24:38.518551+07:00",
   "pilot_only": false,
   "version": "8.0",
-  "catalog_master_commit": "dc4eb47c82a3154fe5ab3f6c9add7e9076bbbe2b",
+  "catalog_master_commit": "28147c4cca3c42c01a6cce0ea7ff34c7a7d7e3dd",
   "catalog_master_count": 648,
   "official_exact_candidates": 104,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 12,
   "historical_master_present": false,
-  "cumulative_count": 7348,
+  "cumulative_count": 7360,
   "review_candidates": 1174,
-  "elapsed_research_seconds": 2098,
-  "catalog_count": 648,
-  "lead_count": 7348,
+  "elapsed_research_seconds": 1344,
+  "catalog_count": 692,
+  "lead_count": 7360,
   "sources": [
     [
       "V7 research replay",
@@ -20,20 +20,17 @@
         "live exact match for publication review": 9,
         "existing catalog SKU": 291,
         "multi_or_random": 21,
-        "source unavailable": 3,
-        "pending live recheck": 16,
-        "accessory": 2
+        "source unavailable": 2,
+        "accessory": 2,
+        "exact SKU missing or ambiguous at source": 1,
+        "pending live recheck": 16
       }
     ],
     [
       "Ignition Model",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/ignition-model"
-    ],
-    [
-      "M2 Machines",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/m2-machines"
+      "page collected",
+      1,
+      250
     ],
     [
       "Kaido House",
@@ -47,68 +44,51 @@
     ],
     [
       "Hobby Japan",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project"
-    ],
-    [
-      "Kaido House",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/kaido-house"
-    ],
-    [
-      "GreenLight",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/greenlight"
-    ],
-    [
-      "POP RACE",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pop-race"
+      "page collected",
+      1,
+      250
     ],
     [
       "MINI GT",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/mini-gt"
-    ],
-    [
-      "PGM",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/pgm"
-    ],
-    [
-      "INNO64",
-      "exhausted collection cooldown",
-      "https://www.modelcarshouston.com/collections/inno64"
+      "page collected",
+      1,
+      250
     ],
     [
       "Auto World",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/diecast"
+      "page collected",
+      1,
+      97
     ],
     [
       "Auto World",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/auto-world-1-64-scale"
+      "page collected",
+      1,
+      112
     ],
     [
       "Johnny Lightning",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/die-cast-1"
+      "page collected",
+      1,
+      137
     ],
     [
       "Johnny Lightning",
-      "exhausted collection cooldown",
-      "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale"
+      "page collected",
+      1,
+      111
     ],
     [
       "Tarmac Works",
-      "exhausted collection cooldown",
-      "https://www.tarmacworks.com/collections/all"
+      "page collected",
+      1,
+      250
     ],
     [
       "Tarmac Works",
-      "exhausted collection cooldown",
-      "https://www.tarmacworks.com/collections/1-64-scale"
+      "page collected",
+      1,
+      229
     ],
     [
       "Hot Wheels",
@@ -133,23 +113,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
+      1,
+      10,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      2,
       0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      1,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      1,
       "product links",
       45
     ],
     [
       "wholesale",
       "new listing leads",
-      42,
+      7,
       0,
       "product links",
-      17
+      48
     ],
     [
       "wholesale",
-      "no parseable product links",
-      43
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      46
     ],
     [
       "hobbysearch",
@@ -159,49 +198,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_guide.html",
+      "https://southtexasdiecast.com/hwguide/n_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/number_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_guide.html",
+      "https://southtexasdiecast.com/hwguide/number_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/o_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_guide.html",
+      "https://southtexasdiecast.com/hwguide/o_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/m_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/p_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/m_guide.html",
+      "https://southtexasdiecast.com/hwguide/p_guide.html",
       0
     ],
     [
@@ -210,162 +249,22 @@
       98
     ],
     [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-FORD-GT-40-MK1-61-BLACK-W-YELLOW-STRIPE-_-FREE-USA-SHIPPING/productinfo/7GT%2D693006BA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-004a.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-005b.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINESE-NY-LION-79-_-FREE-USA-SHIPPING/productinfo/7GT%2D693011EA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-005a.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006b.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/GT-MAX-1_64-PORSCHE-911-GT3-R-EVO-CHINA-GT-BAD-GUY-69-_-FREE-USA-SHIPPING/productinfo/7GT%2D693009CA/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/GT-006a.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_1.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-REXY-GLOW-IN-THE-DARK-SKELETON-PORSCHE-911-GT3-R-77-AO-RACING-2026-IMSA-PETIT-LE-MANS-_-FREE-USA-SHIPPIN/productinfo/7MGT%2D01436/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/MGT01436-BL_4.jpg",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/basket.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative inspected",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/default.asp",
-      0
-    ],
-    [
-      "adaptive",
-      "alternative skipped",
-      "https://www.1stopdiecast.com/MINI-GT-1_64-KAIDO-HOUSE-CHEVY-SILVERADO-DUALLY-KH-RACING-_-FREE-USA-SHIPPING/productinfo/7MGTK%2D320/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/Images/NEW-ITEMS/products/14/",
-      "HTTP Error 404: Not Found"
-    ],
-    [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      12,
       "exact listing details",
-      1952
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
+      1964
     ],
     [
       "V4.1",
       "new page inspections",
-      4,
+      12,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      46900,
+      46950,
       "exact scale/SKU matches",
       243
     ],
@@ -374,21 +273,21 @@
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      2152
+      2153
     ],
     [
       "V4.5",
       "independent storefront searches",
-      1999,
+      1730,
       "wholesale SKU backlog",
-      1875,
+      1887,
       "new search records inspected",
-      1999
+      1730
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      78,
+      84,
       "excluded or duplicate",
       165
     ],
@@ -435,7 +334,7 @@
       "historical master available",
       false,
       "combined records",
-      7348,
+      7360,
       "cross-source candidates",
       0
     ]
@@ -444,17 +343,18 @@
     "live exact match for publication review": 9,
     "existing catalog SKU": 291,
     "multi_or_random": 21,
-    "source unavailable": 3,
-    "pending live recheck": 16,
-    "accessory": 2
+    "source unavailable": 2,
+    "accessory": 2,
+    "exact SKU missing or ambiguous at source": 1,
+    "pending live recheck": 16
   },
-  "publication": "no eligible additions",
-  "run_id": "48440848866",
+  "publication": "verified readback",
+  "run_id": "48535033790",
   "run_attempt": "1",
-  "commit": "dc4eb47c82a3154fe5ab3f6c9add7e9076bbbe2b",
-  "published": 0,
-  "eligible_verified": 0,
+  "commit": "28147c4cca3c42c01a6cce0ea7ff34c7a7d7e3dd",
+  "published": 44,
+  "eligible_verified": 44,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-10T01:09:16.822733+00:00"
+  "report_completed_at": "2026-12-10T11:47:05.305806+00:00"
 }
