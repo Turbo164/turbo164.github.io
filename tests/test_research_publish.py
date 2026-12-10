@@ -10,6 +10,27 @@ from research_engine.publish import main
 
 
 class ReadOnlyPublicationTests(unittest.TestCase):
+    def test_official_tarmac_suffix_preserves_sku_and_deduplicates_base(self):
+        candidate = {
+            "manufacturer": "Tarmac Works", "productCode": "T64-TEST-905 (ST)",
+            "name": "1/64 Audi R8 Blue - Tarmac Works HOBBY64", "variant": "Default Title",
+            "sourceUrl": "https://www.tarmacworks.com/products/test?variant=905",
+            "method": "official-exact-v63",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            rows = [candidate, {**candidate, "productCode": "T64-TEST-905"},
+                    {**candidate, "productCode": "T64-TEST-906 (Bundle)"}]
+            (root / "final-publication-review.json").write_text(json.dumps(rows))
+            (root / "cross-publication-review.json").write_text("[]")
+            with contextlib.redirect_stdout(io.StringIO()):
+                main(["--dry-run", "--research-dir", directory])
+            report = json.loads((root / "publication-result.json").read_text())
+        self.assertEqual([row["productCode"] for row in report["eligible_additions"]],
+                         ["T64-TEST-905 (ST)"])
+        self.assertEqual([row["reason"] for row in report["candidate_decisions"]],
+                         ["existing SKU or unresolved existing name", "missing valid SKU or explicit 1:64 scale"])
+
     def test_dry_run_uses_same_gate_without_touching_catalog(self):
         official = {
             "manufacturer": "Auto World",

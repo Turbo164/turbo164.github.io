@@ -23,6 +23,11 @@ def explicit_eagle_make(candidate, title, url):
 def duplicate_key(brand,sku):
   return (norm(brand),norm(sku))
 
+def tarmac_base_sku(manufacturer, sku):
+  if norm(manufacturer) == 'tarmacworks':
+    return re.sub(r' \(ST\)$', '', sku, flags=re.I)
+  return sku
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--research-dir', type=pathlib.Path, default=pathlib.Path('research'))
@@ -51,6 +56,8 @@ def main(argv=None):
       ids={x['id'] for x in original}
       assert len(ids)==len(original)
       codes={(norm(x.get('manufacturer')),norm(x.get(k))) for x in original for k in ('number','productCode') if x.get(k)}
+      model_codes = {duplicate_key(x.get('manufacturer'), tarmac_base_sku(x.get('manufacturer'), str(x[k])))
+                     for x in original for k in ('number','productCode') if x.get(k)}
       # Names and shared page URLs are not identities when exact SKUs differ.
       unresolved_names={(norm(x.get('manufacturer')),norm(x.get('name'))) for x in original if not (x.get('number') or x.get('productCode'))}
       existing_urls={(norm(x.get('manufacturer')),str(x.get('sourceUrl') or '')) for x in original if x.get('sourceUrl')}
@@ -89,7 +96,10 @@ def main(argv=None):
           if x.get('v7Observation'):
             decision['v7_observation'] = x['v7Observation']
           decisions.append(decision)
-        if not manufacturer or not sku or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{2,60}',sku) or set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d{1,3})(?!\d)',title+' '+variant))!={'64'}:
+        base_sku = tarmac_base_sku(manufacturer, sku)
+        validated_sku = base_sku if x.get('method') == 'official-exact-v63' and exact_official(manufacturer,url) else sku
+        model_key = duplicate_key(manufacturer,base_sku)
+        if not manufacturer or not sku or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]{2,60}',validated_sku) or set(re.findall(r'(?<!\d)1\s*[:/]\s*(\d{1,3})(?!\d)',title+' '+variant))!={'64'}:
           reject('missing valid SKU or explicit 1:64 scale')
           continue
         if x.get('method')=='cross-source-exact-v61':
@@ -110,7 +120,7 @@ def main(argv=None):
           blocked[sku]='conflicting candidate identities'
           reject(blocked[sku])
           continue
-        if key in codes or (key[0],norm(title)) in unresolved_names:
+        if model_key in model_codes or key in codes or (key[0],norm(title)) in unresolved_names:
           reject('existing SKU or unresolved existing name')
           continue
         if (key[0],url) in existing_urls:
@@ -123,6 +133,9 @@ def main(argv=None):
         if re.search(r'\b(bundle|combo|set of|multipack|assortment|trading.card|gift.set|case of)\b',title,re.I): continue
         if re.search(r'\b(display case|sealed case|[2-9][ -]car (?:set|case)|[2-9][ -]pack|ignition model)\b',title,re.I):
           reject('non-individual vehicle or manufacturer attribution requires review')
+          continue
+        if base_sku != sku and (not re.match(r'^T64', base_sku, re.I) or 'tarmac works' not in title.casefold()):
+          reject('manufacturer attribution requires review')
           continue
         found=recognize_make(title)
         if not found and explicit_eagle_make(x,title,url): found=['Eagle']
@@ -143,6 +156,7 @@ def main(argv=None):
           continue
         addition={'id':ident,'number':sku,'productCode':sku,'brand':make,'vehicleMake':make,'manufacturer':manufacturer,'name':title,'variant':variant if variant.lower() not in ('','default title','regular','standard') else edition,'editionType':edition,'release':release,'sourceUrl':url,'verification':x.get('verification','Exact SKU and scale confirmed; edition and release may remain unverified.')}
         if x.get('corroboratingSource') or x.get('makeEvidence'): addition['verificationSource']=x.get('corroboratingSource') or x.get('makeEvidence')
+        model_codes.add(model_key)
         additions.append(addition)
         ids.add(ident);codes.add(key);existing_urls.add((key[0],url))
       report['candidate_decisions']=decisions

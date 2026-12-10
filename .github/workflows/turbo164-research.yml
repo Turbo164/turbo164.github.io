@@ -84,7 +84,7 @@ jobs:
           TURBO164_V7_ARCHIVE: ${{ runner.temp }}/turbo164-v7-final.zip
         run: |
           python - <<'PY'
-          import csv, json, time, pathlib, urllib.error, urllib.request, urllib.parse, urllib.robotparser, datetime, hashlib
+          import csv, json, re, time, pathlib, urllib.error, urllib.request, urllib.parse, urllib.robotparser, datetime, hashlib
           from zoneinfo import ZoneInfo
           from research_engine.evidence import corroborate_make
           from research_engine.legacy import load_v7_archive
@@ -150,6 +150,7 @@ jobs:
           }
           log=[]
           cooldown=state.setdefault('v64_cooldown',{})
+          official_payloads={}
           def fetch(url, *, official_product=False):
             if time.monotonic()>=deadline: raise RuntimeError('research deadline reached')
             p=urllib.parse.urlsplit(url)
@@ -165,11 +166,14 @@ jobs:
               blocked_sources[p.hostname]={'reason':'robots disallows','checked':now}
               statefile.write_text(json.dumps(state,indent=2))
               raise RuntimeError('robots disallows')
+            if official_product and url in official_payloads: return official_payloads[url]
             time.sleep(max(2,robots.crawl_delay(ua) or 0))
             try:
               open_source=official_product_open if official_product else urllib.request.urlopen
               with open_source(urllib.request.Request(url,headers={'User-Agent':ua}),timeout=20) as f:
-                return f.read(8_000_000)
+                payload=f.read(8_000_000)
+                if official_product: official_payloads[url]=payload
+                return payload
             except urllib.error.HTTPError as e:
               if e.code in (401,403):
                 blocked_sources[p.hostname]={'reason':str(e),'checked':now}
@@ -208,17 +212,18 @@ jobs:
             if primary and not health.get(primary,{}).get('error') and retry_due(cooldown.get(primary),72):
               continue
             page=state.get(base,1)
-            if not retry_due(cooldown.get(base),72):
-              log.append([brand,'exhausted collection cooldown',base]);continue
+            refresh_only=not retry_due(cooldown.get(base),72)
+            if refresh_only: page=1
             if health.get(base,{}).get('error') and not retry_due(health[base],6):
               log.append([brand,'collection cooling down',base]);continue
             try:
               round_digests=set()
-              for _ in range(8):
+              for _ in range(1 if refresh_only else 8):
                 if time.monotonic()>min(deadline,started+12*60): break
                 url=base+'/products.json?limit=250&page='+str(page)
                 products=json.loads(fetch(url))['products']
                 if not products:
+                  if refresh_only: break
                   state[base]=1;cooldown[base]={'checked':now};save();break
                 digest=hashlib.sha256(json.dumps([p.get('id') for p in products]).encode()).hexdigest()
                 if digest in round_digests:
@@ -227,10 +232,11 @@ jobs:
                   cooldown[base]={'checked':now};save()
                   break
                 round_digests.add(digest)
-                if digest in state.get(base+' fingerprints',[]):
+                if not refresh_only and digest in state.get(base+' fingerprints',[]):
                   log.append([brand,'previously seen page; advancing cursor',page])
                   page+=1;state[base]=page;save();continue
                 for p in products:
+                  if re.search(r'\b(?:tee|t-shirt|hoodie|sweatshirt)\b',p['title'],re.I): continue
                   for v in p.get('variants',[]):
                     sku=str(v.get('sku') or '').strip()
                     link=base.split('/collections/')[0]+'/products/'+p['handle']+'?variant='+str(v['id'])
@@ -242,6 +248,8 @@ jobs:
                     rows.append(row)
                 health[base]={'checked':now,'products':len(products)}
                 log.append([brand,'page collected',page,len(products)])
+                if refresh_only:
+                  save();break
                 state[base+' fingerprints']=(state.get(base+' fingerprints',[])+[digest])[-100:]
                 page+=1;state[base]=page;save()
             except Exception as e:
@@ -284,7 +292,7 @@ jobs:
                 link=urllib.parse.urljoin(url,href)
                 if not title or urllib.parse.urlsplit(link).netloc!=urllib.parse.urlsplit(url).netloc: continue
                 if not any(s in link.lower() for s in ('product/detail','product-detail','product_detail','product-info','product_id=','/products/','/product/','action=product')): continue
-                if 'product-list' in link or link==url: continue
+                if 'product-list' in link or link==url or not crawl_page(link): continue
                 key=(brand,link,'','')
                 if key in seen: continue
                 seen.add(key);count+=1
@@ -414,6 +422,11 @@ jobs:
           alternatives=[('Unknown manufacturer','https://www.amiami.com/eng/'),('Unknown manufacturer','https://www.hlj.com/'),('Unknown manufacturer','https://www.1999.co.jp/eng/'),('Unknown manufacturer','https://hotdc.sg/'),('Unknown manufacturer','https://www.modelcarworld.com/en/'),('Unknown manufacturer','https://www.diecastsociety.com/'),('Unknown manufacturer','https://www.hobbydb.com/'),('Unknown manufacturer','https://www.1stopdiecast.com/'),('Unknown manufacturer','https://www.diecastgarage.org/'),('Unknown manufacturer','https://www.tiny.com.hk/'),('Unknown manufacturer',"https://www.ebay.com/sch/i.html?_nkw=1%3A64+diecast"),('Unknown manufacturer',"https://www.amazon.com/s?k=1%3A64+diecast"),('Unknown manufacturer',"https://www.lazada.co.th/tag/diecast-car-model-1-64/"),('Unknown manufacturer',"https://shopee.co.th/search?keyword=1%3A64%20diecast"),('Unknown manufacturer',"https://www.aliexpress.com/w/wholesale-1-64-diecast.html"),('Unknown manufacturer',"https://www.taobao.com/"),('Unknown manufacturer',"https://www.xiaohongshu.com/"),('Unknown manufacturer',"https://www.tmall.com/"),('Unknown manufacturer',"https://www.jd.com/"),('Unknown manufacturer',"https://jp.mercari.com/search?keyword=1%2F64"),('Unknown manufacturer',"https://auctions.yahoo.co.jp/"),('Unknown manufacturer',"https://www.gift2kids.co.th/")]
           registry=state.setdefault('adaptive_source_registry',{})
           queue=state.setdefault('adaptive_source_queue',[])
+          def crawl_page(url):
+            path=urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold()
+            return not (re.search(r'/(?:images?|assets|scripts|css)/|\.(?:jpg|jpeg|png|gif|webp|svg|pdf|js|css)$',path)
+                        or re.search(r'/productinfo/[^/]+/.+',path))
+          queue[:]=[url for url in queue if crawl_page(url)]
           for brand,url in alternatives:
             if url not in registry and url not in queue: queue.append(url)
           adaptive_deadline=min(deadline-300,time.monotonic()+6*60)
@@ -427,7 +440,7 @@ jobs:
               count=0
               for link,title in listing_links(url):
                 p=urllib.parse.urlsplit(link)
-                if p.scheme!='https' or p.hostname!=host or link==url: continue
+                if p.scheme!='https' or p.hostname!=host or link==url or not crawl_page(link): continue
                 if re.search(r'1\s*[:/]\s*64|1-64|1_64|1%2f64',title+' '+link,re.I):
                   if link not in registry and link not in queue and len(queue)<500: queue.append(link)
                   if re.search(r'1\s*[:/]\s*64',title,re.I):
@@ -639,6 +652,9 @@ jobs:
           if wholesale_queries:
             offset=int(state.get('wholesale search cursor',0))%len(wholesale_queries)
             wholesale_queries=wholesale_queries[offset:]+wholesale_queries[:offset]
+          first_seen={row['Source URL']:row['First Seen Date'] for row in rows}
+          recent_cutoff=(datetime.datetime.fromisoformat(now)-datetime.timedelta(days=3)).isoformat()
+          wholesale_queries.sort(key=lambda row:first_seen.get(row['Source URL'], '')>=recent_cutoff,reverse=True)
           for row in wholesale_queries+review:
             sku=row['Product Code'].strip()
             if not sku: continue
@@ -805,7 +821,7 @@ jobs:
             if not official_host(item['manufacturer'],url): continue
             try:
               endpoint=urllib.parse.urlunsplit((p.scheme,p.netloc,p.path.rstrip('/')+'.js','',''))
-              product=json.loads(fetch(endpoint))
+              product=json.loads(fetch(endpoint,official_product=True))
               variant_id=urllib.parse.parse_qs(p.query).get('variant',[''])[0]
               v=next((v for v in product.get('variants',[]) if str(v.get('id'))==variant_id and str(v.get('sku') or '').casefold()==item['productCode'].casefold()),None)
               if v is None: continue
