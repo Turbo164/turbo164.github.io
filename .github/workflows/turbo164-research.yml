@@ -185,6 +185,14 @@ jobs:
               w=csv.DictWriter(f,fieldnames=cols);w.writeheader();w.writerows(rows)
             tmp.replace(master)
             statefile.write_text(json.dumps(state,indent=2))
+          from research_engine.discovery import discover, STOREFRONTS
+          # Capture newly discovered URLs before replay and legacy collection.
+          discover(rows,catalog,state,fetch,now,log)
+          fresh_rows=rows[initial_lead_count:]
+          for row in fresh_rows:
+            for column in cols: row.setdefault(column,'')
+            seen.add((row['Manufacturer'],row['Source URL'],row['Product Code'],row['Color/Variant']))
+          save()
           # Revisit retained V7 leads through the current exact-variant checks.
           try:
             archive=load_v7_archive()
@@ -268,6 +276,10 @@ jobs:
             def handle_endtag(self,tag):
               if tag=='a' and self.href:
                 self.links.append((self.href,' '.join(self.parts).strip())); self.href=None
+          def crawl_page(url):
+            path=urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold()
+            return not (re.search(r'/(?:images?|assets|scripts|css)/|\.(?:jpg|jpeg|png|gif|webp|svg|pdf|js|css)$',path)
+                        or re.search(r'/productinfo/[^/]+/.+',path))
           archives=[
             ('MINI GT','https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p='),
             ('INNO64','https://www.inno-models.com/scale/1-64/'),
@@ -422,10 +434,6 @@ jobs:
           alternatives=[('Unknown manufacturer','https://www.amiami.com/eng/'),('Unknown manufacturer','https://www.hlj.com/'),('Unknown manufacturer','https://www.1999.co.jp/eng/'),('Unknown manufacturer','https://hotdc.sg/'),('Unknown manufacturer','https://www.modelcarworld.com/en/'),('Unknown manufacturer','https://www.diecastsociety.com/'),('Unknown manufacturer','https://www.hobbydb.com/'),('Unknown manufacturer','https://www.1stopdiecast.com/'),('Unknown manufacturer','https://www.diecastgarage.org/'),('Unknown manufacturer','https://www.tiny.com.hk/'),('Unknown manufacturer',"https://www.ebay.com/sch/i.html?_nkw=1%3A64+diecast"),('Unknown manufacturer',"https://www.amazon.com/s?k=1%3A64+diecast"),('Unknown manufacturer',"https://www.lazada.co.th/tag/diecast-car-model-1-64/"),('Unknown manufacturer',"https://shopee.co.th/search?keyword=1%3A64%20diecast"),('Unknown manufacturer',"https://www.aliexpress.com/w/wholesale-1-64-diecast.html"),('Unknown manufacturer',"https://www.taobao.com/"),('Unknown manufacturer',"https://www.xiaohongshu.com/"),('Unknown manufacturer',"https://www.tmall.com/"),('Unknown manufacturer',"https://www.jd.com/"),('Unknown manufacturer',"https://jp.mercari.com/search?keyword=1%2F64"),('Unknown manufacturer',"https://auctions.yahoo.co.jp/"),('Unknown manufacturer',"https://www.gift2kids.co.th/")]
           registry=state.setdefault('adaptive_source_registry',{})
           queue=state.setdefault('adaptive_source_queue',[])
-          def crawl_page(url):
-            path=urllib.parse.unquote(urllib.parse.urlsplit(url).path).casefold()
-            return not (re.search(r'/(?:images?|assets|scripts|css)/|\.(?:jpg|jpeg|png|gif|webp|svg|pdf|js|css)$',path)
-                        or re.search(r'/productinfo/[^/]+/.+',path))
           queue[:]=[url for url in queue if crawl_page(url)]
           for brand,url in alternatives:
             if url not in registry and url not in queue: queue.append(url)
@@ -522,6 +530,7 @@ jobs:
           for brand,items in groups.items():
             cursor=state.get(brand+' verify cursor',0)%len(items)
             ordered=items[cursor:]+items[:cursor]
+            ordered.sort(key=lambda row: row.get('First Seen Date')!=now)
             queues[brand]=deque(row for row in ordered if evidence_due(evidence.get(row['Source URL'],{})))
           blocked_hosts=set()
           inspected=0
@@ -591,6 +600,7 @@ jobs:
           searchfile=root/'independent-search.json'
           searches=json.loads(searchfile.read_text()) if searchfile.exists() else {}
           retailers=['https://www.modelcarshouston.com','https://www.autoworldstore.com','https://www.tarmacworks.com','https://www.kaidohouse.com','https://hotdc.sg']
+          retailers.extend(store for store in STOREFRONTS if store not in retailers)
           rotation=int(state.get('v63_retailer_rotation',0))%len(retailers)
           retailers=retailers[rotation:]+retailers[:rotation]
           state['v63_retailer_rotation']=rotation+1
@@ -655,7 +665,9 @@ jobs:
           first_seen={row['Source URL']:row['First Seen Date'] for row in rows}
           recent_cutoff=(datetime.datetime.fromisoformat(now)-datetime.timedelta(days=3)).isoformat()
           wholesale_queries.sort(key=lambda row:first_seen.get(row['Source URL'], '')>=recent_cutoff,reverse=True)
-          for row in wholesale_queries+review:
+          search_rows=wholesale_queries+review
+          search_rows.sort(key=lambda row:first_seen.get(row['Source URL'])!=now)
+          for row in search_rows:
             sku=row['Product Code'].strip()
             if not sku: continue
             for base in retailers:
@@ -1005,7 +1017,7 @@ jobs:
               if norm(row['Manufacturer'])!=norm(item['manufacturer']) or norm(row['Product Code'])!=norm(item['productCode']): continue
               if row['Source URL']!=item['sourceUrl']: continue
               row['Verification']='Official exact SKU and 1:64 scale confirmed; edition and release pending'
-              row['Last Checked Date']=item['checked']
+              row['Last Checked Date']=item.get('checked',now)
           save()
           # Preserve historical master separately from the pilot evidence queue.
           historical=pathlib.Path('research-master/historical.csv')
