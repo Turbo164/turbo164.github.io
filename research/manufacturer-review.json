@@ -1009,6 +1009,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Norev",
+      "productCode": "311000",
+      "name": "1:64 Mercedes Benz Renntransporter + 1954 W196 -- Blue/Silver -- Norev",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-renntransporter-1954-w196-blue-silver-norev?variant=41664130154579",
+      "vendor": "Norev",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Kyosho",
+      "productCode": "07133LB",
+      "name": "(Pre-Order) 1:64 Initial D - Mazda RX7 (FD3S) -- Yellow -- Kyosho 07133LB",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-initial-d-mazda-rx7-fd3s-yellow-kyosho-07133lb?variant=46307178840147",
+      "vendor": "Kyosho",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-RWB930-007",
+      "name": "1:64 RWB 930 (Porsche 911) -- \"Painkiller\" Red -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-painkiller-red-model-model?variant=68024350769235",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-RWB930-006",
+      "name": "(Pre-Order) 1:64 RWB 930 (Porsche 911) -- Tiffany Blue -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-930-tiffany-blue-model-model?variant=45999297364051",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Kyosho",
+      "productCode": "07133LC",
+      "name": "(Pre-Order) 1:64 Initial D - Mazda RX7 Savanna (FC3S) -- White -- Kyosho 07133LC",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-initial-d-mazda-rx7-savanna-fc3s-white-kyosho-07133lc?variant=46307222716499",
+      "vendor": "Kyosho",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRFER64041",
+      "name": "1:64 Ferrari 296 GTB Asseto Fiorano -- F2004 Tribute Livery -- BBR BBRFER64041",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ferrari-296-gtb-asseto-fiorano-f2004-tribute-livery-bbr-bbrfer64041?variant=68291878781011",
+      "vendor": "BBR",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -3394,6 +3466,126 @@
       "variant": "Default Title",
       "vendor": "Tarmac Works",
       "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mitsubishi-fuso-canter-mobile-display-truck-in-white?variant=45202579325184"
+    },
+    {
+      "manufacturer": "Schuco & Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "T64S-017-MG",
+      "variant_id": 46093831831635,
+      "title": "1:64 Porsche 911 (964) Carrera RS -- Mint Green -- Tarmac Works x Schuco",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-964-carrera-rs-mint-green-tarmac-works-x-schuco?variant=46093831831635"
+    },
+    {
+      "manufacturer": "Almost Real",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "640008011",
+      "variant_id": 68204582994003,
+      "title": "(Pre-Order) 1:64 2026 Fuji GT -- Absolute Racing -- #911 EVA R Porsche 911 GT3 R -- AR Box",
+      "variant": "Default Title",
+      "vendor": "AR Box",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2026-fuji-gt-absolute-racing-911-eva-r-porsche-911-gt3-r-ar-box?variant=68204582994003"
+    },
+    {
+      "manufacturer": "MotorHelix",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "M67104",
+      "variant_id": 44633363054675,
+      "title": "(Pre-Order) 1:64 Subaru lmpreza Wagon WRX STi Version VI -- Cashmere Yellow -- Motorhelix",
+      "variant": "Default Title",
+      "vendor": "Motorhelix",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-subaru-lmpreza-wagon-wrx-sti-version-vi-cashmere-yellow-motorhelix?variant=44633363054675"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKRX7-10",
+      "variant_id": 45813189935187,
+      "title": "(Pre-Order) 1:64 Mazda RX7 (FD3S) LB-Super Silhouette \"MEIJI\" -- Blue/White -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mazda-rx7-fd3s-lb-super-silhouette-meiji-blue-white-inno64?variant=45813189935187"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64R-MK2P-BLUE",
+      "variant_id": 44514617262163,
+      "title": "1:64 Ford Escort Mk2 Pandem -- Blue \"Emotion\" Retro Havoc -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-ford-escort-mk2-pandem-blue-emotion-retro-havoc-inno64?variant=44514617262163"
+    },
+    {
+      "manufacturer": "Shoom64 Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "103014-MJ1",
+      "variant_id": 45918657806419,
+      "title": "1:64 2003 Dodge Ram SRT-10 Pickup -- Electric Blue w/White Stripes -- SHOOM64",
+      "variant": "Default Title",
+      "vendor": "SHOOM64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-2003-dodge-ram-srt-10-pickup-electric-blue-pearl-w-white-stripes-shoom64?variant=45918657806419"
+    },
+    {
+      "manufacturer": "Almost Real",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "630001001",
+      "variant_id": 67711815680083,
+      "title": "(Pre-Order) 1:64 BMW M4 GT3 EVO (G82) -- Presentation Car -- AR Box",
+      "variant": "Default Title",
+      "vendor": "AR Box",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-bmw-m4-gt3-evo-g82-presentation-car-ar-box?variant=67711815680083"
+    },
+    {
+      "manufacturer": "MotorHelix",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "M67103",
+      "variant_id": 44633356599379,
+      "title": "(Pre-Order) 1:64 Subaru lmpreza Wagon WRX STi Version VI -- Arctic Silver -- Motorhelix",
+      "variant": "Default Title",
+      "vendor": "Motorhelix",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-subaru-lmpreza-wagon-wrx-sti-version-vi-silver-motorhelix?variant=44633356599379"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RX7MM-02",
+      "variant_id": 45813170307155,
+      "title": "(Pre-Order) 1:64 Mad Mike -- MADBUL Gen6 - Mazda RX7 (FD3S) -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mad-mike-madbul-gen6-mazda-rx7-fd3s-inno64?variant=45813170307155"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64R-MK2P-RED",
+      "variant_id": 44514617131091,
+      "title": "1:64 Ford Escort Mk2 Pandem -- Red \"Emotion\" Retro Havoc -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-ford-escort-mk2-pandem-red-emotion-retro-havoc-inno64?variant=44514617131091"
+    },
+    {
+      "manufacturer": "AR Box",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "640008011",
+      "variant_id": 51239758070016,
+      "title": "*PREORDER* Almost Real \"AR Box\" 1:64 Porsche 911 GT3 R 2026 GT World Challenge Asia Fuji - Absolute Racing #911",
+      "variant": "Default Title",
+      "vendor": "Almost Real",
+      "url": "https://www.modelcarshouston.com/products/preorder-almost-real-ar-box-1-64-porsche-911-gt3-r-2026-gt-world-challenge-asia-fuji-absolute-racing-911?variant=51239758070016"
+    },
+    {
+      "manufacturer": "Schuco & Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "T64S-017-RS",
+      "variant_id": 45987839180883,
+      "title": "1:64 Porsche 911 964 RS -- Ruby Star -- Tarmac Works x Schuco",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-964-rs-ruby-star-tarmac-works?variant=45987839180883"
     }
   ]
 }
