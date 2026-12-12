@@ -935,9 +935,21 @@ jobs:
           def with_corroborated_make(item):
             key=(brandkey(item['manufacturer']),item['productCode'].casefold())
             return corroborate_make(item,fresh_make_evidence[key])
+          from research_engine.reviewed import reviewed_pair
+          reviewed_listings={(norm(entry['manufacturer']),entry['sku'].casefold()):entry
+                            for entry in json.loads(pathlib.Path('.github/research-data/reviewed-listings.json').read_text())}
           cross_ready=[]
           for key,items in proofs.items():
             if catalog_index.get((key[0],norm(key[1]))): continue
+            if key in reviewed_listings and time.monotonic()<deadline-90:
+              try:
+                reviewed=reviewed_pair(reviewed_listings[key],items,fetch,wholesale_record)
+              except (OSError,ValueError,KeyError,TypeError,RuntimeError) as e:
+                reviewed=[]
+                log.append(['reviewed listings',key[1],'live recheck unavailable',str(e)])
+              if reviewed:
+                items=reviewed
+                log.append(['reviewed listings',key[1],'live sources confirmed',len(items)])
             pairs=[(a,b) for i,a in enumerate(items) for b in items[i+1:] if exact_pair(a,b)]
             # Reject conflicting claims about the same manufacturer SKU, not merely ambiguous pairs.
             if not pairs or len({(x['model'],x['variant']) for x in items})!=1: continue
