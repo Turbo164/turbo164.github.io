@@ -1081,6 +1081,42 @@
       "photo": null
     },
     {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-E30P-WHI",
+      "name": "(Pre-Order) 1:64 BMW E30 M3 PANDEM -- White -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-bmw-e30-m3-pandem-white-inno64?variant=45813229224019",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640450",
+      "name": "1:64 Lamborghini Countach LP1 800-4 -- Arancia Atlas (Orange) -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-countach-lp1-800-4-arancia-atlas-orange-pop-race?variant=68413519724627",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-RWB930-005",
+      "name": "(Pre-Order) 1:64 RWB 930 (Porsche 911) -- \"Valkyrie\" Yellow -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-930-valkyrie-yellow-model-model?variant=45897810378835",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -3586,6 +3622,56 @@
       "variant": "Default Title",
       "vendor": "Tarmac Works",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-964-rs-ruby-star-tarmac-works?variant=45987839180883"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4216",
+      "variant_id": 68319559024723,
+      "title": "1:64 RWB 993 (Porsche 911) -- \"Army Girl\" White Metallic -- Ignition Model IG4216",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-993-porsche-911-army-girl-white-metallic-ignition-model-ig4216?variant=68319559024723"
+    },
+    {
+      "manufacturer": "Almost Real",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "6K0000301",
+      "variant_id": 68117695823955,
+      "title": "1:64 RWB 930 (Porsche 911) -- #89 Apple Computers -- AR Kaizo 6K0000301",
+      "variant": "Default Title",
+      "vendor": "AR Box",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-porsche-911-89-apple-computers-ar-kaizo-6k0000301?variant=68117695823955"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64-106-BK",
+      "variant_id": 45987850649683,
+      "title": "1:64 McLaren 720S LB-WORKS -- Black -- Tarmac Works x CM-Model",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-720s-lb-works-black-tarmac-works-x-cm-model?variant=45987850649683"
+    },
+    {
+      "manufacturer": "Autoart",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "20686",
+      "variant_id": 43333455970387,
+      "title": "1:64 Nissan Fairlady Z -- Wangan Midnight Akuma Z (Comic #4 Version) -- AUTOart",
+      "variant": "Default Title",
+      "vendor": "AUTOart",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-wangan-midnight-akuma-z-comic-4-version-autoart-20686?variant=43333455970387"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4211",
+      "variant_id": 68318708367443,
+      "title": "1:64 RWB 993 (Porsche 911) -- \"Rauh Passion\" Light Blue -- Ignition Model IG4211",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-993-porsche-911-rauh-passion-light-blue-ignition-model-ig4211?variant=68318708367443"
     }
   ]
 }

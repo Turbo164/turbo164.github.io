@@ -486,10 +486,10 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 16,
-  "v61 extra last wholesale": "6fbc5651088616fedc610eb33cab878d1ace78a89f9f55bcc9eb611c3d728ee7",
-  "v61 extra wholesale": 1,
-  "v61 historical cursor": 15,
+  "collection_rotation": 17,
+  "v61 extra last wholesale": "28d0959a72405be9fa83b4d03a46088675c58353c4d730f28762767d7c69f54c",
+  "v61 extra wholesale": 11,
+  "v61 historical cursor": 23,
   "MINI GT verify cursor": 169,
   "DCP/First Gear verify cursor": 58,
   "INNO64 verify cursor": 121,
@@ -518,7 +518,7 @@
   "SpecCast verify cursor": 93,
   "ERTL TOMY verify cursor": 150,
   "GCD verify cursor": 10,
-  "Spark verify cursor": 13,
+  "Spark verify cursor": 19,
   "Paragon Models verify cursor": 97,
   "GCD x Enchery verify cursor": 0,
   "Norev verify cursor": 0,
@@ -531,7 +531,7 @@
   "Minichamps verify cursor": 3,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1846,
+  "wholesale search cursor": 405,
   "Kyosho verify cursor": 7,
   "Muscle Machines verify cursor": 16,
   "Panzerkampf verify cursor": 0,
@@ -549,64 +549,72 @@
   "Code 3 verify cursor": 0,
   "v63_source_health": {
     "https://www.modelcarshouston.com/collections/ignition-model": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 250
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.kaidohouse.com/collections/diecast": {
-      "checked": "2026-12-12T08:07:22.407803+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "adaptive skip: blocked source"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 137
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 97
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 228
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 250
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 111
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 112
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 250
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/m2-machines": {
-      "checked": "2026-11-28T15:39:29.682665+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/pgm": {
-      "checked": "2026-11-28T15:39:29.682665+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/pop-race": {
-      "checked": "2026-11-28T15:39:29.682665+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.modelcarshouston.com/collections/kaido-house": {
-      "checked": "2026-11-28T15:39:29.682665+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.kaidohouse.com/collections/all": {
-      "checked": "2026-12-12T08:07:22.407803+07:00",
+      "checked": "2026-12-12T17:15:02.890868+07:00",
       "error": "adaptive skip: blocked source"
     },
     "https://www.tarmacworks.com/collections/all": {
-      "checked": "2026-12-12T12:12:05.259711+07:00",
-      "products": 250
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "https://www.modelcarshouston.com/collections/greenlight": {
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "https://www.modelcarshouston.com/collections/inno64": {
+      "checked": "2026-12-12T17:15:02.890868+07:00",
+      "error": "HTTP Error 429: Too Many Requests"
     }
   },
   "https://www.kaidohouse.com/collections/diecast fingerprints": [
@@ -702,7 +710,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 86,
-  "v63_retailer_rotation": 3,
+  "v63_retailer_rotation": 4,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -778,10 +786,10 @@
       "checked": "2026-12-09T16:25:44.696888+07:00"
     },
     "https://www.inno-models.com/": {
-      "checked": "2026-12-09T16:25:44.696888+07:00"
+      "checked": "2026-12-12T17:15:02.890868+07:00"
     },
     "https://ig-model.com/collections/1-64": {
-      "checked": "2026-12-09T16:25:44.696888+07:00"
+      "checked": "2026-12-12T17:15:02.890868+07:00"
     }
   },
   "adaptive_blocked_sources": {
@@ -7464,7 +7472,7 @@
       "record": null
     }
   },
-  "v7_replay_cursor": 15,
+  "v7_replay_cursor": 59,
   "https://www.tarmacworks.com/collections/all fingerprints": [
     "9fcfe12c088b08f5f3c52dfe1333885b757200643f1227ea5705f1c2bbd0d67c",
     "591cb83e6843fde4354fbfdc97de1a0cd1140c81d01ef8b0d76ea1b535e7a2e0",

@@ -1,107 +1,151 @@
 {
-  "time": "2026-12-12T12:12:05.259711+07:00",
+  "time": "2026-12-12T17:15:02.890868+07:00",
   "pilot_only": false,
   "version": "8.0",
-  "catalog_master_commit": "69dfe1cf7611eb2f125b4e9b61de4e4bc954047b",
+  "catalog_master_commit": "ff1e4167978666ac5599c7ec437d1b35c5d0792f",
   "catalog_master_count": 692,
   "official_exact_candidates": 60,
-  "independent_exact_candidates": 0,
-  "new_leads": 324,
+  "independent_exact_candidates": 6,
+  "new_leads": 6,
   "historical_master_present": false,
-  "cumulative_count": 7685,
+  "cumulative_count": 7691,
   "review_candidates": 1454,
-  "elapsed_research_seconds": 1978,
-  "catalog_count": 692,
-  "lead_count": 7685,
+  "elapsed_research_seconds": 1561,
+  "catalog_count": 698,
+  "lead_count": 7691,
   "sources": [
     [
       "https://www.modelcarshouston.com",
+      "fresh feed unavailable",
+      1,
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "https://www.modelcarshouston.com",
       "new manufacturer/SKU pairs",
-      108,
+      0,
       "new source listings",
-      117
+      0
+    ],
+    [
+      "https://www.anthonysdiecasts.com.au",
+      "fresh feed unavailable",
+      1,
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "https://www.anthonysdiecasts.com.au",
       "new manufacturer/SKU pairs",
-      199,
+      0,
       "new source listings",
-      207
+      0
     ],
     [
       "V7 research replay",
       {
-        "existing catalog SKU": 291,
         "multi_or_random": 21,
+        "existing catalog SKU": 291,
         "live exact match for publication review": 9,
-        "source unavailable": 3,
-        "pending live recheck": 16,
-        "accessory": 2
+        "source unavailable": 2,
+        "accessory": 2,
+        "exact SKU missing or ambiguous at source": 1,
+        "pending live recheck": 16
       }
     ],
     [
       "Ignition Model",
-      "page collected",
-      1,
-      250
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "M2 Machines",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "Kaido House",
+      "blocked",
+      "adaptive skip: blocked source"
     ],
     [
       "Hobby Japan",
-      "page collected",
-      1,
-      250
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "Kaido House",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "Kaido House",
+      "blocked",
+      "adaptive skip: blocked source"
+    ],
+    [
+      "GreenLight",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "POP RACE",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "MINI GT",
-      "page collected",
-      1,
-      250
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "PGM",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "INNO64",
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Auto World",
-      "page collected",
-      1,
-      112
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Auto World",
-      "page collected",
-      1,
-      97
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Johnny Lightning",
-      "page collected",
-      1,
-      111
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Johnny Lightning",
-      "page collected",
-      1,
-      137
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Tarmac Works",
-      "page collected",
-      1,
-      250
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
       "Tarmac Works",
-      "page collected",
-      1,
-      228
+      "blocked",
+      "HTTP Error 429: Too Many Requests"
     ],
     [
-      "Kaido House",
-      "collection cooling down",
-      "https://www.kaidohouse.com/collections/all"
+      "INNO64",
+      "blocked",
+      "adaptive skip: blocked source"
     ],
     [
-      "Kaido House",
-      "collection cooling down",
-      "https://www.kaidohouse.com/collections/diecast"
+      "Ignition Model",
+      "archive links",
+      0
     ],
     [
       "Hot Wheels",
@@ -126,23 +170,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
-      0,
+      1,
+      6,
       "product links",
-      43
+      48
     ],
     [
       "wholesale",
       "new listing leads",
-      42,
+      2,
       0,
       "product links",
-      1
+      48
     ],
     [
       "wholesale",
-      "no parseable product links",
-      43
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      44
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      46
     ],
     [
       "hobbysearch",
@@ -152,49 +255,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1970guide.html",
+      "https://southtexasdiecast.com/hwguide/1978guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1971guide.html",
+      "https://southtexasdiecast.com/hwguide/1979guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1972guide.html",
+      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1973guide.html",
+      "https://southtexasdiecast.com/hwguide/1980guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1974guide.html",
+      "https://southtexasdiecast.com/hwguide/1981guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1975guide.html",
+      "https://southtexasdiecast.com/hwguide/1982guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1976guide.html",
+      "https://southtexasdiecast.com/hwguide/1983guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1977guide.html",
+      "https://southtexasdiecast.com/hwguide/1984guide.html",
       0
     ],
     [
@@ -205,45 +308,45 @@
     [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      6,
       "exact listing details",
-      1965
+      1971
     ],
     [
       "V4.1",
       "new page inspections",
-      324,
+      6,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      47297,
+      47400,
       "exact scale/SKU matches",
-      249
+      267
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      2179
+      2211
     ],
     [
       "V4.5",
       "independent storefront searches",
-      449,
+      453,
       "wholesale SKU backlog",
-      1888,
+      1894,
       "new search records inspected",
-      449
+      453
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      90,
+      93,
       "excluded or duplicate",
-      177
+      182
     ],
     [
       "V5.0",
@@ -265,9 +368,45 @@
       297
     ],
     [
+      "reviewed listings",
+      "m67104",
+      "live sources confirmed",
+      3
+    ],
+    [
+      "reviewed listings",
+      "241086-b",
+      "live sources confirmed",
+      2
+    ],
+    [
+      "reviewed listings",
+      "241086-a",
+      "live sources confirmed",
+      2
+    ],
+    [
+      "reviewed listings",
+      "m65811",
+      "live sources confirmed",
+      2
+    ],
+    [
+      "reviewed listings",
+      "m65810",
+      "live sources confirmed",
+      2
+    ],
+    [
+      "reviewed listings",
+      "u64tr029",
+      "live sources confirmed",
+      2
+    ],
+    [
       "V6.1",
       "independent exact-variant publication candidates",
-      0
+      6
     ],
     [
       "official structured verification",
@@ -288,26 +427,27 @@
       "historical master available",
       false,
       "combined records",
-      7685,
+      7691,
       "cross-source candidates",
       0
     ]
   ],
   "v7_research_replay": {
-    "existing catalog SKU": 291,
     "multi_or_random": 21,
+    "existing catalog SKU": 291,
     "live exact match for publication review": 9,
-    "source unavailable": 3,
-    "pending live recheck": 16,
-    "accessory": 2
+    "source unavailable": 2,
+    "accessory": 2,
+    "exact SKU missing or ambiguous at source": 1,
+    "pending live recheck": 16
   },
-  "publication": "no eligible additions",
-  "run_id": "48934867069",
+  "publication": "verified readback",
+  "run_id": "48962049783",
   "run_attempt": "1",
-  "commit": "69dfe1cf7611eb2f125b4e9b61de4e4bc954047b",
-  "published": 0,
-  "eligible_verified": 0,
+  "commit": "ff1e4167978666ac5599c7ec437d1b35c5d0792f",
+  "published": 6,
+  "eligible_verified": 6,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-12T05:45:03.696611+00:00"
+  "report_completed_at": "2026-12-12T10:41:06.160221+00:00"
 }
