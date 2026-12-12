@@ -3,20 +3,21 @@
   "archive_sha256": "b7c53f3a6ffc663cd42669b4160fe64fdc500f08f9d33189631379e660ec7a46",
   "shadow_run": "47599995901",
   "archive_catalog_commit": "f73942a40822bf24a4464325880f33f593620a07",
-  "checked": "2026-12-11T14:54:37.951741+07:00",
+  "checked": "2026-12-12T08:07:22.407803+07:00",
   "archived_observations": 342,
   "retained_candidates": 81,
   "migrated_leads": 6989,
   "pairs": 24,
   "attempts": 12,
   "counts": {
-    "existing catalog SKU": 291,
     "source unavailable": 2,
-    "live exact match for publication review": 10,
+    "accessory": 2,
+    "existing catalog SKU": 291,
+    "exact SKU missing or ambiguous at source": 1,
+    "live exact match for publication review": 9,
     "multi_or_random": 21,
-    "pending live recheck": 16,
-    "accessory": 2
+    "pending live recheck": 16
   },
   "conflicting_exact_codes": [],
-  "next_start": 37
+  "next_start": 63
 }
