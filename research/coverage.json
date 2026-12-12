@@ -1,81 +1,55 @@
 {
-  "time": "2026-12-12T17:15:02.890868+07:00",
+  "time": "2026-12-12T23:27:35.373629+07:00",
   "pilot_only": false,
   "version": "8.0",
-  "catalog_master_commit": "ff1e4167978666ac5599c7ec437d1b35c5d0792f",
-  "catalog_master_count": 692,
+  "catalog_master_commit": "1be0e642c522447afa5b22ad6b1aac24dc32444d",
+  "catalog_master_count": 698,
   "official_exact_candidates": 60,
-  "independent_exact_candidates": 6,
-  "new_leads": 6,
+  "independent_exact_candidates": 0,
+  "new_leads": 174,
   "historical_master_present": false,
-  "cumulative_count": 7691,
-  "review_candidates": 1454,
-  "elapsed_research_seconds": 1561,
+  "cumulative_count": 7865,
+  "review_candidates": 1620,
+  "elapsed_research_seconds": 2074,
   "catalog_count": 698,
-  "lead_count": 7691,
+  "lead_count": 7865,
   "sources": [
     [
       "https://www.modelcarshouston.com",
-      "fresh feed unavailable",
-      1,
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "https://www.modelcarshouston.com",
       "new manufacturer/SKU pairs",
-      0,
+      71,
       "new source listings",
-      0
-    ],
-    [
-      "https://www.anthonysdiecasts.com.au",
-      "fresh feed unavailable",
-      1,
-      "HTTP Error 429: Too Many Requests"
+      75
     ],
     [
       "https://www.anthonysdiecasts.com.au",
       "new manufacturer/SKU pairs",
-      0,
+      91,
       "new source listings",
-      0
+      97
     ],
     [
       "V7 research replay",
       {
-        "multi_or_random": 21,
-        "existing catalog SKU": 291,
         "live exact match for publication review": 9,
-        "source unavailable": 2,
-        "accessory": 2,
-        "exact SKU missing or ambiguous at source": 1,
-        "pending live recheck": 16
+        "existing catalog SKU": 291,
+        "multi_or_random": 21,
+        "source unavailable": 3,
+        "pending live recheck": 16,
+        "accessory": 2
       }
     ],
     [
       "Ignition Model",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "M2 Machines",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "adaptive skip: blocked source"
+      "page collected",
+      1,
+      250
     ],
     [
       "Hobby Japan",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      250
     ],
     [
       "Kaido House",
@@ -83,69 +57,56 @@
       "adaptive skip: blocked source"
     ],
     [
-      "GreenLight",
+      "Kaido House",
       "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "POP RACE",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "adaptive skip: blocked source"
     ],
     [
       "MINI GT",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "PGM",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
-    ],
-    [
-      "INNO64",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      250
     ],
     [
       "Auto World",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      112
     ],
     [
       "Auto World",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      97
     ],
     [
       "Johnny Lightning",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      111
     ],
     [
       "Johnny Lightning",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      137
     ],
     [
       "Tarmac Works",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "page collected",
+      1,
+      228
     ],
     [
       "Tarmac Works",
-      "blocked",
-      "HTTP Error 429: Too Many Requests"
+      "previously seen page; advancing cursor",
+      1
     ],
     [
-      "INNO64",
-      "blocked",
-      "adaptive skip: blocked source"
-    ],
-    [
-      "Ignition Model",
-      "archive links",
-      0
+      "Tarmac Works",
+      "page collected",
+      2,
+      126
     ],
     [
       "Hot Wheels",
@@ -170,15 +131,7 @@
     [
       "wholesale",
       "new listing leads",
-      1,
-      6,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      2,
+      11,
       0,
       "product links",
       48
@@ -186,15 +139,7 @@
     [
       "wholesale",
       "new listing leads",
-      3,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      4,
+      12,
       0,
       "product links",
       48
@@ -202,23 +147,15 @@
     [
       "wholesale",
       "new listing leads",
-      5,
+      13,
       0,
       "product links",
-      44
+      42
     ],
     [
       "wholesale",
       "new listing leads",
-      6,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      7,
+      14,
       0,
       "product links",
       48
@@ -226,7 +163,7 @@
     [
       "wholesale",
       "new listing leads",
-      8,
+      15,
       0,
       "product links",
       48
@@ -234,18 +171,42 @@
     [
       "wholesale",
       "new listing leads",
-      9,
+      16,
       0,
       "product links",
-      44
+      48
     ],
     [
       "wholesale",
       "new listing leads",
-      10,
+      17,
       0,
       "product links",
       46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      18,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      19,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      20,
+      0,
+      "product links",
+      45
     ],
     [
       "hobbysearch",
@@ -255,49 +216,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1978guide.html",
+      "https://southtexasdiecast.com/hwguide/1985guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1979guide.html",
+      "https://southtexasdiecast.com/hwguide/1986guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980_1989_guide.html",
+      "https://southtexasdiecast.com/hwguide/1987guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1980guide.html",
+      "https://southtexasdiecast.com/hwguide/1988guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1981guide.html",
+      "https://southtexasdiecast.com/hwguide/1989guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1982guide.html",
+      "https://southtexasdiecast.com/hwguide/1990_1999_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1983guide.html",
+      "https://southtexasdiecast.com/hwguide/1990guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1984guide.html",
+      "https://southtexasdiecast.com/hwguide/1991guide.html",
       0
     ],
     [
@@ -308,45 +269,65 @@
     [
       "V6.1",
       "wholesale product pages attempted",
-      6,
+      0,
       "exact listing details",
       1971
     ],
     [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
       "V4.1",
       "new page inspections",
-      6,
+      178,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      47400,
+      48178,
       "exact scale/SKU matches",
-      267
+      289
     ],
     [
       "V4.9",
       "cached product requests avoided",
-      0,
+      463,
       "unique cached endpoints",
-      2211
+      2429
     ],
     [
       "V4.5",
       "independent storefront searches",
-      453,
+      492,
       "wholesale SKU backlog",
-      1894,
+      1888,
       "new search records inspected",
-      453
+      492
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      93,
+      109,
       "excluded or duplicate",
-      182
+      204
     ],
     [
       "V5.0",
@@ -368,45 +349,9 @@
       297
     ],
     [
-      "reviewed listings",
-      "m67104",
-      "live sources confirmed",
-      3
-    ],
-    [
-      "reviewed listings",
-      "241086-b",
-      "live sources confirmed",
-      2
-    ],
-    [
-      "reviewed listings",
-      "241086-a",
-      "live sources confirmed",
-      2
-    ],
-    [
-      "reviewed listings",
-      "m65811",
-      "live sources confirmed",
-      2
-    ],
-    [
-      "reviewed listings",
-      "m65810",
-      "live sources confirmed",
-      2
-    ],
-    [
-      "reviewed listings",
-      "u64tr029",
-      "live sources confirmed",
-      2
-    ],
-    [
       "V6.1",
       "independent exact-variant publication candidates",
-      6
+      0
     ],
     [
       "official structured verification",
@@ -427,27 +372,26 @@
       "historical master available",
       false,
       "combined records",
-      7691,
+      7865,
       "cross-source candidates",
       0
     ]
   ],
   "v7_research_replay": {
-    "multi_or_random": 21,
-    "existing catalog SKU": 291,
     "live exact match for publication review": 9,
-    "source unavailable": 2,
-    "accessory": 2,
-    "exact SKU missing or ambiguous at source": 1,
-    "pending live recheck": 16
+    "existing catalog SKU": 291,
+    "multi_or_random": 21,
+    "source unavailable": 3,
+    "pending live recheck": 16,
+    "accessory": 2
   },
-  "publication": "verified readback",
-  "run_id": "48962049783",
+  "publication": "no eligible additions",
+  "run_id": "48997606793",
   "run_attempt": "1",
-  "commit": "ff1e4167978666ac5599c7ec437d1b35c5d0792f",
-  "published": 6,
-  "eligible_verified": 6,
+  "commit": "1be0e642c522447afa5b22ad6b1aac24dc32444d",
+  "published": 0,
+  "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-12T10:41:06.160221+00:00"
+  "report_completed_at": "2026-12-12T17:02:09.997999+00:00"
 }

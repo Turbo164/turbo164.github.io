@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-12T08:07:22.407803+07:00",
+    "checked": "2026-12-12T23:27:35.373629+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 29
+    "v43_attempts": 30
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-12T08:07:22.407803+07:00",
+    "checked": "2026-12-12T23:27:35.373629+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 29
+    "v43_attempts": 30
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-12T08:07:22.407803+07:00",
+    "checked": "2026-12-12T23:27:35.373629+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 29
+    "v43_attempts": 30
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-12T08:07:22.407803+07:00",
+    "checked": "2026-12-12T23:27:35.373629+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 29
+    "v43_attempts": 30
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -57384,5 +57384,2265 @@
     "checked": "2026-12-12T17:15:02.890868+07:00",
     "method": "product-json-v43",
     "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-honda-prelude-ba4-j-collection-in-white?variant=46761047261440": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Honda Prelude (BA4) J-Collection in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46761047261440",
+    "variant_sku": "JC64-TL009-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-minigt-1-64-hiroshi-tamura-collection-shusho-the-final-chapter-set-special-edition?variant=52329415442688": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "*PREORDER* MINIGT 1:64 Hiroshi Tamura Collection (Sh\u016bsh\u014d) \u2013 The Final Chapter Set \u2013 Special Edition Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "52329415442688",
+    "variant_sku": "",
+    "vendor": "MINI GT",
+    "sku_match": false,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nismo-400r-nissan-skyline-r33-gtr-purple-metallic-ignition-model-ig4274?variant=68032305070163": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 NISMO 400R (Nissan Skyline R33 GTR) -- Purple Metallic -- Ignition Model IG4274 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032305070163",
+    "variant_sku": "IG4274",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-gr86-autobacs-zl86-zen-low-x-ayrton-low-inno64?variant=68022133227603": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Toyota GR86 -- AUTOBACS ZL86 \"Zen Low x Ayrton Low\" -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022133227603",
+    "variant_sku": "IN64-ZL86-01",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1-64-honda-s2000-js-racing-ap1-maou-pop-race?variant=68100951212115": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Honda S2000 J's Racing (AP1) -- MAOU -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68100951212115",
+    "variant_sku": "PR640625",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-f80-rosso-corsa-red-bbr?variant=67996361523283": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari F80 -- Rosso Corsa Red -- BBR Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996361523283",
+    "variant_sku": "BBRFER64047",
+    "vendor": "BBR",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-pagani-zonda-r-in-carbon-fiber?variant=46730800922880": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Pagani Zonda R in Carbon Fiber Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46730800922880",
+    "variant_sku": "M69101",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-fabio-scherer-64-ford-mustang-gt3-majorette-motorsport-dtm-deluxe?variant=68007696629843": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Fabio Scherer -- #64 Ford Mustang GT3 -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007696629843",
+    "variant_sku": "MAJ82560-MAINI",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-soarer-jzz30-vertex-red-carbon-liomio?variant=68024451694675": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Soarer JZZ30 Vertex -- Red/Carbon -- Liomio Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024451694675",
+    "variant_sku": "LI64-TSV-HKTCS",
+    "vendor": "Liomio",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-fist-team-hino-300-custom-drop-bed-car-transporter-blue-gcd-x-shoom64?variant=67996527001683": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 FIST Team Hino 300 Custom Drop-Bed Car Transporter -- Blue -- GCD x SHOOM64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996527001683",
+    "variant_sku": "SHOOM-10-033",
+    "vendor": "GCD",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2026-kimi-antonelli-world-champion-12-mercedes-w17e-minichamps-f1?variant=68049659560019": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2026 Kimi Antonelli -- World Champion -- #12 Mercedes W17E -- Minichamps F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68049659560019",
+    "variant_sku": "640261912",
+    "vendor": "Minichamps",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/kyosho-1-64-nissan-nismo-400r-in-red-kl-tokyo-auto-salon-edition-motn-led-base-compatible?variant=46558717116672": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Kyosho 1:64 Nissan Nismo 400R Tokyo Auto Salon KL Edition in Red (MOTN LED Base Compatible) ONE PER CUSTOMER PER ORDER Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46558717116672",
+    "variant_sku": "07128IR",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-gr86-tuned-by-cusco-edition?variant=46762344907008": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Toyota GR86 Tuned by \"CUSCO\" Edition Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762344907008",
+    "variant_sku": "IN64-GR86-CUSCO",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2009-super-taikyu-series-67-honda-civic-type-r-fd2-model-model?variant=68024433639507": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2009 Super Taikyu Series -- #67 Honda Civic Type R FD2 -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024433639507",
+    "variant_sku": "MM64-FD2-HKTCS",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2025-imsa-daytona-24-hrs-78-lamborghini-huracan-gt3-evo2-mini-gt-mgt01441?variant=68101191204947": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2025 IMSA Daytona 24 Hrs -- #78 Lamborghini Huracan GT3 EVO2 -- Mini GT MGT01441 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101191204947",
+    "variant_sku": "MGT01441-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-wettenhalls-transport-mack-prime-mover-highway-replicas-truck?variant=67871137169491": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Wettenhalls Transport -- Mack Prime Mover -- Highway Replicas Truck Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67871137169491",
+    "variant_sku": "12048",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-kranky-holden-hq-monaro-orange-oz-wheels-fsd?variant=67916860948563": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 \"Kranky\" Holden HQ Monaro -- Orange -- Oz Wheels FSD Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67916860948563",
+    "variant_sku": "OZ64-FSDKrankyHQ",
+    "vendor": "Oz Wheels",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2026-nurburgring-24h-81-bmw-m3-touring-station-wagon-ar-box?variant=67996313452627": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2026 Nurburgring 24h -- #81 BMW M3 Touring Station Wagon -- AR Box Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996313452627",
+    "variant_sku": "630013001",
+    "vendor": "AR Box",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-fl5-idemitsu-motion-in-red?variant=46780644524288": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda Civic Type-R (FL5) Idemitsu Motion in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46780644524288",
+    "variant_sku": "M65427",
+    "vendor": "MOTORHELIX",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-autoart-1-64-nissan-fairlady-z-wangan-midnight-akuma-no-z-comic-4-verison?variant=46723021177088": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "AUTOart 1:64 Nissan Fairlady Z Wangan Midnight Akuma no Z, Comic #4 Verison Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46723021177088",
+    "variant_sku": "20686",
+    "vendor": "AUTOart",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-supra-a90-pearl-white-cm-model?variant=68024498290771": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Supra (A90) -- Pearl White -- CM-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024498290771",
+    "variant_sku": "CM64-Supra-01",
+    "vendor": "CM-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-alfa-romeo-8c-competizione-2008-grigio-nuvolari-silver-motorhelix-m69057?variant=68024497602643": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Alfa Romeo 8C Competizione 2008 -- Grigio Nuvolari (Silver) -- Motorhelix M69057 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024497602643",
+    "variant_sku": "M69057",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-tarmac-works-1-64-porsche-911-gt3-type-996-in-red?variant=46761044017408": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Tarmac Works 1:64 Porsche 911 GT3 (Type 996) in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46761044017408",
+    "variant_sku": "T64G-069-RE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nismo-400r-nissan-skyline-r33-gtr-red-ignition-model-ig4271?variant=68032303759443": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 NISMO 400R (Nissan Skyline R33 GTR) -- Red -- Ignition Model IG4271 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032303759443",
+    "variant_sku": "IG4271",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-964-porsche-911-inno-x-black-crow-inno64?variant=68022122807379": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 RWB 964 (Porsche 911) -- \"INNO x BLACK CROW\" -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022122807379",
+    "variant_sku": "IN64-BC-RWB964-01",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-supra-a90-lb-works-red-white-pop-race?variant=68100937318483": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Toyota Supra (A90) LB-Works -- Red/White -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68100937318483",
+    "variant_sku": "PR640597",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-f50-open-top-rosso-corsa-red-bbr?variant=67996355985491": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari F50 (Open Top) -- Rosso Corsa Red -- BBR Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996355985491",
+    "variant_sku": "BBRFER64050",
+    "vendor": "BBR",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-mazda-787b-picture-frame-edition?variant=46715067859200": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Mazda 787B Picture Frame Edition (ONE PER PERSON PER ORDER) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46715067859200",
+    "variant_sku": "MH64-787B-FRAME",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-arjun-maini-36-ford-mustang-gt3-majorette-motorsport-dtm-deluxe?variant=68007694008403": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Arjun Maini -- #36 Ford Mustang GT3 -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007694008403",
+    "variant_sku": "MAJ82560-MAINI",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-supra-a90-varis-black-purple-event-exclusive-liomio?variant=67928081006675": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Toyota Supra A90 Varis -- Black/Purple -- EVENT EXCLUSIVE -- Liomio Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67928081006675",
+    "variant_sku": "LI64-A90-APA26",
+    "vendor": "Liomio",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-darwinpro-airforce-hino-300-custom-drop-bed-car-transporter-grey-gcd?variant=67996506357843": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 DarwinPRO AIRFORCE Hino 300 Custom Drop-Bed Car Transporter -- Grey -- GCD x SHOOM64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996506357843",
+    "variant_sku": "SHOOM-10-24",
+    "vendor": "GCD",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-kyosho-1-64-nissan-gt-r-nismo-gt-3-presentation-with-motn-led-base-compatible-in-white?variant=46445542244608": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Kyosho 1:64 Nissan GT-R Nismo GT-3 Presentation (MOTN LED Compatible) in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46445542244608",
+    "variant_sku": "07131LW",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fc3s-pandem-rocket-bunny-in-purple?variant=46762343268608": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-7 (FC3S) \"PANDEM ROCKET BUNNY\" in Purple Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762343268608",
+    "variant_sku": "IN64-RX7FCP-PB",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-fd-rocket-bunny-gold-black-model-model?variant=68024406147155": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda RX7 FD Rocket Bunny -- Gold / Black -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024406147155",
+    "variant_sku": "MM64-RX7FDR-HKTCS2026",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-jaguar-c-x75-satin-grey-mini-gt-mgt01440?variant=68101183078483": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Jaguar C-X75 -- Satin Grey -- Mini GT MGT01440 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101183078483",
+    "variant_sku": "MGT01440-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-power-cruise-100-twin-set-holden-hq-monaro-wagon-oz-wheels-fsd?variant=67916469665875": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Power Cruise 100 Twin Set -- Holden HQ Monaro / Wagon -- Oz Wheels FSD Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67916469665875",
+    "variant_sku": "OZ64-FSDTWINPC100",
+    "vendor": "Oz Wheels",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-gt-r-r35-track-edition-in-millennium-jade?variant=46780659925248": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Nissan GT-R (R35) Track Edition in Millennium Jade Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46780659925248",
+    "variant_sku": "M63504",
+    "vendor": "MOTORHELIX",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-autoart-1-64-nissan-fairlady-z-wangan-midnight-akuma-no-z-comic-1-verison?variant=46723019735296": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "AUTOart 1:64 Nissan Fairlady Z Wangan Midnight Akuma no Z, Comic #1 Verison Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46723019735296",
+    "variant_sku": "20685",
+    "vendor": "AUTOart",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-720s-gt3x-papaya-orange-cm-model?variant=68024464572499": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mclaren 720S GT3X -- Papaya Orange -- CM-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024464572499",
+    "variant_sku": "CM64-720SGT3X-03",
+    "vendor": "CM-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-alfa-romeo-8c-competizione-2008-metallic-black-motorhelix-m69053?variant=68024496848979": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Alfa Romeo 8C Competizione 2008 -- Metallic Black -- Motorhelix M69053 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024496848979",
+    "variant_sku": "M69053",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-s-cargo-presentation-model-car-trading-cards-combo-set-in-white?variant=46761041625344": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Nissan S-Cargo Presentation Model Car + Trading Cards Combo Set in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46761041625344",
+    "variant_sku": "T64G-073-PRE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-skyline-r34-gtr-mines-midnight-purple-ignition-model-ig4095?variant=68032303235155": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Skyline R34 GTR Mine's -- Midnight Purple -- Ignition Model IG4095 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032303235155",
+    "variant_sku": "IG4095",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-pocket-bunny-r34-gtr-pandem-purple-inno64?variant=68022115991635": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 \u201cPOCKET BUNNY\u201d R34 GTR PANDEM -- Purple -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022115991635",
+    "variant_sku": "IN64-R34PB-PURPLE",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr86-pandem-cusco-pop-race?variant=68023981768787": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR86 PANDEM -- Cusco -- Pop Race PR640337 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023981768787",
+    "variant_sku": "PR640337",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-296-speciale-piloti-51-red-yellow-bbr?variant=67996355133523": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari 296 Speciale Piloti -- #51 Red / Yellow -- BBR Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996355133523",
+    "variant_sku": "BBRFER64049",
+    "vendor": "BBR",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-ek9-mugen-in-black-tmcs-special-event-edition-one-per-person-per-order?variant=46715066351872": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda Civic Type-R (EK9) MUGEN in Black TMCS Special Event Edition (ONE PER PERSON PER ORDER) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46715066351872",
+    "variant_sku": "M65038DZ-MY",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-marco-wittmann-11-bmw-m4-gt3-evo-majorette-motorsport-dtm-deluxe?variant=68007692468307": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Marco Wittmann -- #11 BMW M4 GT3 EVO -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007692468307",
+    "variant_sku": "MAJ82560-WITTMANN",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-kyosho-1-64-motn-led-base-system-for-1-64-kyosho-models?variant=46324757135616": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Kyosho 1:64 MOTN Led Base System For 1:64 Kyosho Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46324757135616",
+    "variant_sku": "07125",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-rx34-top-secret-in-stealth-gray?variant=46762341466368": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan FAIRLADY Z (RX34) TOP SECRET in Stealth Gray Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762341466368",
+    "variant_sku": "IN64-Z34TS-SG",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-964-kimera-black-model-model?variant=68024371150931": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 964 (Porsche 911) -- \"Kimera\" Black -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024371150931",
+    "variant_sku": "MM64-RWB964-006",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-aston-martin-valkyrie-cobalt-blue-mini-gt-mgt01439?variant=68101179637843": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Aston Martin Valkyrie -- Cobalt Blue -- Mini GT MGT01439 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101179637843",
+    "variant_sku": "MGT01439-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-skyline-r34-gt-r-z-tune-in-bayside-blue?variant=46780645114112": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Nissan Skyline (R34) GT-R Z-Tune in Bayside Blue Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46780645114112",
+    "variant_sku": "M63416",
+    "vendor": "MOTORHELIX",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-autoart-1-64-porsche-911-930-turbo-wangan-midnight-blackbird?variant=46723015377152": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "AUTOart 1:64 Porsche 911 (930) Turbo Wangan Midnight \u201cBlackbird\u201d Comic Version 1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46723015377152",
+    "variant_sku": "20636",
+    "vendor": "AUTOart",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gtr-r34-skyline-nismo-sonic-metallic-silver-motorhelix-m63464?variant=68024496422995": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GTR (R34) Skyline NISMO -- Sonic Metallic Silver -- Motorhelix M63464 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024496422995",
+    "variant_sku": "M63464",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-956-le-mans-1984-47?variant=46693416698112": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "*PREORDER* Tarmac Works 1:64 Porsche 956 Le Mans 1984 #47 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693416698112",
+    "variant_sku": "T64S-019-84LM47",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-skyline-r34-gtr-mines-millennium-jade-ignition-model-ig4093?variant=68032302547027": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Skyline R34 GTR Mine's -- Millennium Jade -- Ignition Model IG4093 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032302547027",
+    "variant_sku": "IG4093",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-r34-skyline-gtr-top-secret-2001-gold-inno64?variant=68022106587219": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan R34 Skyline GTR TOP SECRET -- \"2001\" Gold -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022106587219",
+    "variant_sku": "IN64-R34TS-2001",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a80-top-secret-gt300-chrome-gold-pop-race-pr640274-1?variant=68023947264083": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra (A80) TOP SECRET GT300 -- Chrome Gold -- Pop Race PR640274 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023947264083",
+    "variant_sku": "PR640274",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-599xx-evo-512-yellow-bbr?variant=67996354674771": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari 599XX Evo -- #512 Yellow -- BBR Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996354674771",
+    "variant_sku": "BBRFER64048",
+    "vendor": "BBR",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-ek9-racing-livery-tmcs-special-event-edition-one-per-person-per-order?variant=46715066188032": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda Civic Type-R (EK9) Racing Livery TMCS Special Event Edition (ONE PER PERSON PER ORDER) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46715066188032",
+    "variant_sku": "M65037DZ-MY",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rene-rast-33-bmw-m4-gt3-evo-majorette-motorsport-dtm-deluxe?variant=68007688437843": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rene Rast -- #33 BMW M4 GT3 EVO -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007688437843",
+    "variant_sku": "MAJ82560-RAST",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-kyosho-1-64-nissan-skyline-bnr34-gt-r-nismo-crs-version-motn-led-base-compatible?variant=46324754776320": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Kyosho 1:64 Nissan Skyline (BNR34) GT-R NISMO CRS Version (MOTN LED Base Compatible) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46324754776320",
+    "variant_sku": "07130LGR",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-supra-a80-top-secret-gt300-in-red?variant=46762338451712": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Toyota Supra (A80) TOP SECRET GT300 in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762338451712",
+    "variant_sku": "IN64-A80TS-RED",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-painkiller-red-model-model?variant=68024350769235": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 930 (Porsche 911) -- \"Painkiller\" Red -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024350769235",
+    "variant_sku": "MM64-RWB930-007",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2023-le-mans-24hr-chevrolet-camaro-zl1-nascar-mini-gt-mgt01188?variant=68101172363347": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2023 Le Mans 24Hr -- Chevrolet Camaro ZL1 NASCAR -- Mini GT MGT01188 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101172363347",
+    "variant_sku": "MGT01188-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/motorhelix-1-64-cadillac-escalade-2022-in-gloss-black?variant=46780641345792": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Mitsubishi Lancer EVO IV Muddy Version in Rally White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46780641345792",
+    "variant_sku": "M64015",
+    "vendor": "MOTORHELIX",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gtr-r34-skyline-nismo-bayside-blue-motorhelix-m63486?variant=68024489934931": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GTR (R34) Skyline NISMO -- Bayside Blue -- Motorhelix M63486 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024489934931",
+    "variant_sku": "M63486",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-fairlady-z-s30-widebody-by-jon-sibal-in-blue?variant=46693412307200": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Nissan Fairlady Z S30 Widebody By Jon Sibal in Blue Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693412307200",
+    "variant_sku": "T64G-062-BL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-r35-gtr-pandem-white-purple-metallic-ignition-model-ig4276?variant=68032301465683": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan R35 GTR PANDEM -- White/Purple Metallic -- Ignition Model IG4276 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032301465683",
+    "variant_sku": "IG4276",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mercedes-amg-gt-darwinpro-imp-design-inno64?variant=68022090268755": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Mercedes-AMG GT Convertible DarwinPRO -- IMP Design -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022090268755",
+    "variant_sku": "IN64-AMGGT-D02",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-pandem-silver-pop-race?variant=68023912235091": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 PANDEM -- Silver -- Pop Race PR640451 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023912235091",
+    "variant_sku": "PR640451",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-ek9-mugen-in-blue-tmcs-special-event-edition-one-per-person-per-order?variant=46715064385792": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda Civic Type-R (EK9) Spoon Sports in Blue TMCS Special Event Edition (ONE PER PERSON PER ORDER) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46715064385792",
+    "variant_sku": "M65036DZ-MY",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-thomas-preining-91-porsche-911-gt3-r-majorette-motorsport-dtm-deluxe?variant=68007683358803": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Thomas Preining -- #91 Porsche 911 GT3 R -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007683358803",
+    "variant_sku": "MAJ82560-PREINING",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-kyosho-1-64-nissan-nismo-400-r-in-yellow-motn-led-base-compatible?variant=46324750418176": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Kyosho 1:64 Nissan Nismo 400 R in Yellow (MOTN LED Base Compatible) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46324750418176",
+    "variant_sku": "07128LY",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-pandem-rocket-bunny-madbul-madlab-collection-001?variant=46762337763584": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-7 \"PANDEM ROCKET BUNNY\" MADBUL MADLAB COLLECTION 001 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762337763584",
+    "variant_sku": "IN64-MADLAB01-MADBUL",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-alphard-customised-version-white-model-model?variant=68024326619219": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Alphard \"Customised Version\" -- White -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024326619219",
+    "variant_sku": "MM64-Alphard-002",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-inozetek-x-tbc-set-2026-show-edition-mini-gt-mgts0028?variant=67996759720019": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 INOZETEK x TBC (The Boring Concept) Set 2026 Show Edition -- Mini GT MGTS0028 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996759720019",
+    "variant_sku": "MGTS0028",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gtr-r34-skyline-nismo-white-pearl-motorhelix-m63487?variant=68024482824275": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GTR (R34) Skyline NISMO -- White Pearl -- Motorhelix M63487 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024482824275",
+    "variant_sku": "M63487",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ferrari-488-gt3-51-macau-gt-cup-2022?variant=46547417694464": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Ferrari 488 GT3 #51 Macau GT Cup 2022 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46547417694464",
+    "variant_sku": "T64-072-22MGP51",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-r35-gtr-pandem-purple-green-metallic-ignition-model-ig4275?variant=68032300318803": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan R35 GTR PANDEM -- Purple/Green Metallic -- Ignition Model IG4275 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68032300318803",
+    "variant_sku": "IG4275",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-skyline-2000-gt-r-kpgc110-kenmeri-lbwk-blue-inno64?variant=68022070411347": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Skyline 2000 GTR (KPGC110) \"KENMERI\" LBWK -- Blue -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022070411347",
+    "variant_sku": "IN64-KPGC110LB-BLUE",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-nsx-r-yellow-pop-race?variant=68023889428563": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda NSX-R -- Yellow -- Pop Race PR640433 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023889428563",
+    "variant_sku": "PR640433",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-ek9-mugen-in-white-tmcs-special-event-edition-one-per-person-per-order?variant=46715063107840": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda Civic Type-R (EK9) MUGEN in White TMCS Special Event Edition (ONE PER PERSON PER ORDER) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46715063107840",
+    "variant_sku": "M65039DZ-MY",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-tim-heinemann-9-porsche-911-gt3-r-majorette-motorsport-dtm-deluxe?variant=68007664615507": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Tim Heinemann -- #9 Porsche 911 GT3 R -- Majorette: Motorsport DTM Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007664615507",
+    "variant_sku": "MAJ82560-HEINEMANN",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-fast-furious-brians-nissan-r34-skyline-gtr-kyosho?variant=67996488761427": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Fast & Furious -- Brian's Nissan R34 Skyline GTR -- Kyosho Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996488761427",
+    "variant_sku": "07134LFFA",
+    "vendor": "Kyosho",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-r89c-le-mans-1989-no23-masahiro-hasemi-kazuyoshi-hoshino-toshio-suzuki?variant=46762332487936": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan R89C Le Mans 1989 No23  Masahiro Hasemi / Kazuyoshi Hoshino / Toshio Suzuki Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46762332487936",
+    "variant_sku": "IN64-R89C-89LM23",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-alphard-customised-version-black-model-model?variant=68024313839699": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Alphard \"Customised Version\" -- Black -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024313839699",
+    "variant_sku": "MM64-Alphard-001",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-inozetek-x-liberty-walk-r32-set-2026-show-edition-set-mini-gt-mgts0027?variant=67996718497875": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 INOZETEK x Liberty Walk R32 Set 2026 Show Edition -- Mini GT MGTS0027 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996718497875",
+    "variant_sku": "MGTS0027",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1991-le-mans-24h-18-mazda-787b-motorhelix-m60113?variant=68024475091027": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1991 Le Mans 24h -- #18 Mazda 787B -- Motorhelix M60113 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024475091027",
+    "variant_sku": "M60113",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-rwb-964-in-green?variant=46547367264512": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 RWB 964 in Green Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46547367264512",
+    "variant_sku": "T64-TL037-GR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mad-mike-madmac-mclaren-p1-gtr-x-inno64?variant=68022061203539": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Mad Mike -- MADMAC - McLaren P1 GTR-X -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68022061203539",
+    "variant_sku": "IN64-MM-P1-01",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-280zx-pandem-advan-pop-race?variant=68023874846803": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady 280ZX PANDEM -- ADVAN -- Pop Race PR640335 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023874846803",
+    "variant_sku": "PR640335",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/motorhelix-1-64-nissan-gt-r-r35-track-edition-in-solid-red?variant=46293743010048": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Nissan GT-R (R35) Track Edition in Solid Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46293743010048",
+    "variant_sku": "M63512",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r35-gtr-colour-shift-purple-majorette-showroom-deluxe?variant=68007638401107": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R35 GTR -- Colour-Shift Purple -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68007638401107",
+    "variant_sku": "MAJ77443-CS",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-gr86-pandem-in-yellow?variant=46693407981824": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Toyota GR86 \"PANDEM\" in Yellow Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693407981824",
+    "variant_sku": "IN64-GR86P-YELLOW",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1968-marathon-de-la-route-19-mazda-cosmo-sport-model-model?variant=68024162254931": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1968 Marathon De La Route -- #19 Mazda Cosmo Sport -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024162254931",
+    "variant_sku": "MM64-MCS-001",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-royal-hk-police-tai-po-district-land-rover-defender-110-mini-gt-mgt01313?variant=67956934410323": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Royal HK Police Tai Po District -- Land Rover Defender 110 -- Mini GT MGT01313 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67956934410323",
+    "variant_sku": "MGT01313-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-amg-gt3-2-nurburgring-24h-2020?variant=46547343606016": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-AMG GT3 #2 N\u00fcrburgring 24h 2020 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46547343606016",
+    "variant_sku": "T64-062-20NUR02",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-by-singer-sccs-homage-yellow-silver-pop-race?variant=68023855546451": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 by Singer -- SCCS Homage - Yellow/Silver -- Pop Race PR640201 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023855546451",
+    "variant_sku": "PR640201",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/motorhelix-1-64-nissan-gt-r-r35-track-edition-in-bayside-blue?variant=46293522481408": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Nissan GT-R (R35) Track Edition in Bayside Blue Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46293522481408",
+    "variant_sku": "M63513",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-honda-civic-fk8-type-r-in-white?variant=46693407195392": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Honda Civic (FK8) Type-R in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693407195392",
+    "variant_sku": "IN64-FK8-WHI",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1968-mazda-cosmo-sport-white-model-model?variant=68024119165011": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1968 Mazda Cosmo Sport -- White -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68024119165011",
+    "variant_sku": "MM64-MCS-002",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-japan-cup-sugo-race-2-winner-9-mobil-porsche-911-gt3-r-992-mini-gt-mgt01435?variant=67934280384595": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2026 Japan Cup Sugo Race 2 Winner -- #9 Mobil Porsche 911 GT3 R (992) -- Mini GT MGT01435 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67934280384595",
+    "variant_sku": "MGT01435-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ford-rs200-rallye-catalunya-1986?variant=46547311984896": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Ford RS200 Rallye Catalunya 1986 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46547311984896",
+    "variant_sku": "T64P-001-86RC04",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r32-skyline-gtr-jtc-1992-bp-11-pop-race-pr640291?variant=68023842177107": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R32 Skyline GTR -- JTC 1992 BP #11 -- Pop Race PR640291 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68023842177107",
+    "variant_sku": "PR640291",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-katayama-racing-livery?variant=46693406376192": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-3 Savanna LBWK \"KATAYAMA RACING\" Livery Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693406376192",
+    "variant_sku": "IN64-RX3-KTYM",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-s15-vertex-blue-event-exclusive-model-model?variant=67928305533011": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan S15 VERTEX -- Blue -- EVENT EXCLUSIVE -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67928305533011",
+    "variant_sku": "MM64-S15-APA",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-lamborghini-huracan-gt-lb-works-ruby-purple-mini-gt-mgt01424?variant=67934275043411": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Lamborghini Hurac\u00e1n GT LB-WORKS -- Ruby Purple -- Mini GT MGT01424 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67934275043411",
+    "variant_sku": "MGT01424-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-s-cargo-in-white?variant=46528218300672": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Nissan S-Cargo in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46528218300672",
+    "variant_sku": "T64G-073-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-datsun-620-ute-pandem-grey-pop-race?variant=67996286779475": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Datsun 620 Ute PANDEM -- Grey -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996286779475",
+    "variant_sku": "PR640635",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r50-by-italdesign-in-red?variant=46693404737792": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R50 by ITALDESIGN in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693404737792",
+    "variant_sku": "IN64-R50-RED",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-180sx-rocket-bunny-gold-black-model-model?variant=67928178917459": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan 180SX Rocket Bunny -- Gold/Black -- EVENT EXCLUSIVE -- Model-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67928178917459",
+    "variant_sku": "MM64-180SX-APA26",
+    "vendor": "Model-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mazda-mx-5-na-pandem-classic-red-mini-gt-mgt01421?variant=67934270292051": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Mazda MX5 (NA) Pandem -- Classic Red -- Mini GT MGT01421 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67934270292051",
+    "variant_sku": "MGT01421-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-pagani-huayra-r-in-matte-black-carbon-fiber?variant=46528213254400": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Pagani Huayra R in Matte Black Carbon Fiber Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46528213254400",
+    "variant_sku": "T64G-TL035-MBCF",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-civic-eg6-pandem-18-white-red-gold-pop-race?variant=67996277473363": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Honda Civic EG6 PANDEM -- #18 White/Red/Gold -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996277473363",
+    "variant_sku": "PR640633",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r34-top-secret-in-gold?variant=46693403689216": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan Skyline GT-R (R34) TOP SECRET in Gold Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693403689216",
+    "variant_sku": "IN64-R34TS-GOLD",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-chevrolet-corvette-zr1-torch-red-mini-gt-mgt01420?variant=67934265114707": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Chevrolet Corvette (C8) ZR1 -- Torch Red -- Mini GT MGT01420 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67934265114707",
+    "variant_sku": "MGT01420-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-911-964-rs-in-ruby-star?variant=46528211845376": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Porsche 911 964 RS in Ruby Star Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46528211845376",
+    "variant_sku": "T64S-017-RS",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-pocket-bunny-r34-gtr-pandem-purple-pop-race?variant=67996259319891": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 \u201cPOCKET BUNNY\u201d R34 GTR PANDEM -- Purple -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996259319891",
+    "variant_sku": "PR640618",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r32-top-secret-in-stealth-gray?variant=46693402706176": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan Skyline GT-R (R32) TOP SECRET in Stealth Gray Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46693402706176",
+    "variant_sku": "IN64-R32TS-STGR",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-aston-martin-valkyrie-escaping-white-mini-gt-mgt01419?variant=67934261575763": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Aston Martin Valkyrie -- Escaping White -- Mini GT MGT01419 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67934261575763",
+    "variant_sku": "MGT01419-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-silvia-s13-vertex-in-blue-grey?variant=46528206307584": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Nissan Silvia (S13) VERTEX in Blue/Grey Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46528206307584",
+    "variant_sku": "T64G-025-PU",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-pocket-bunny-r32-gtr-pandem-yellow-black-pop-race?variant=67996220358739": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 \u201cPOCKET BUNNY\u201d R32 GTR PANDEM -- Yellow/Black -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996220358739",
+    "variant_sku": "PR640583",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mitsubishi-pajero-evolution-in-satin-green?variant=46574560903424": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mitsubishi Pajero Evolution in Satin Green Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574560903424",
+    "variant_sku": "IN64-EVOP-SGRE",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2026-imsa-petit-le-mans-77-skeleton-rexy-porsche-911-gt3-r-mini-gt-mgt01436?variant=67778920546387": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2026 IMSA Petit Le Mans -- #77 \"Skeleton Rexy\" Porsche 911 GT3 R -- Mini GT MGT01436 Standard Box Packaging",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67778920546387",
+    "variant_sku": "MGT01436-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-ayrton-senna?variant=46528203096320": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-Benz 190 E 2.3-16 Race of Champion 1984 Ayrton Senna Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46528203096320",
+    "variant_sku": "T64G-047-84ROC11",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-930-porsche-911-8-silver-orange-pop-race?variant=67996192079955": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 RWB 930 (Porsche 911) -- #8 Silver / Orange -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996192079955",
+    "variant_sku": "PR640530",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fc3s-pandem-in-white?variant=46574557626624": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-7 (FC3S) \"PANDEM\" in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574557626624",
+    "variant_sku": "IN64-RX7FCP-WHI1",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2026-imsa-petit-le-mans-77-skeleton-rexy-porsche-911-gt3-r-mini-gt-mgt01436?variant=67778920579155": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2026 IMSA Petit Le Mans -- #77 \"Skeleton Rexy\" Porsche 911 GT3 R -- Mini GT MGT01436 Blister Packaging",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67778920579155",
+    "variant_sku": "MGT01436-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-hiace-widebody-toyo-tires-in-blue?variant=46478505214208": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Toyota Hiace Widebody Toyo Tires in Blue Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46478505214208",
+    "variant_sku": "T64-038-TOYO",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mitsubishi-fuso-flatbed-transporter-pandem-blue-pop-race-x-enigma?variant=67927944495187": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Mitsubishi Fuso Flatbed Transporter PANDEM -- Blue -- Pop Race x Enigma Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67927944495187",
+    "variant_sku": "PRE042",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-2000gt-r-kpgc10-1-takahashi-kunimitsu-fuji-masters-250km-1971?variant=46574552023296": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan Skyline 2000GT-R (KPGC10) #1 Takahashi Kunimitsu Fuji Masters 250Km 1971 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574552023296",
+    "variant_sku": "IN64-KPGC10-FM1971",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ford-rs200-in-white?variant=46478500856064": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Ford RS200 in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46478500856064",
+    "variant_sku": "T64P-001-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-nsx-r-gt-spectraflame-purple-pop-race-x-enigma?variant=67927877681235": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Honda NSX-R GT -- Spectraflame Purple -- Pop Race x Enigma Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67927877681235",
+    "variant_sku": "PRE041",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-mr2-sw20-in-red?variant=46574546092288": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Toyota MR2 (SW20) in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574546092288",
+    "variant_sku": "IN64-MR2SW20-RED",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-rwb-964-in-silver?variant=46478491156736": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 RWB 964 in Silver Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46478491156736",
+    "variant_sku": "T64-037-SL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-civic-ef9-tahitian-green-pop-race-x-enigma?variant=67927815585875": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Honda Civic (EF9) -- Tahitian Green -- Pop Race x Enigma Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67927815585875",
+    "variant_sku": "PRE040",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r35-nismo-in-black?variant=46574545305856": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R (R35) NISMO in Black Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574545305856",
+    "variant_sku": "IN64-R35N-BLA",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-tarmac-works-1-64-ferrari-458-italia-gt3-in-red?variant=46478485913856": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Ferrari 458 Italia GT3 in Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46478485913856",
+    "variant_sku": "T64R-073-RE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-china-gt-momo-uno-racing-98-mercedes-amg-gt3-pop-race-pr640563?variant=67926899425363": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 China GT \"Momo\" -- Uno Racing - #98 Mercedes-AMG GT3 -- Pop Race PR640563 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67926899425363",
+    "variant_sku": "PR640563",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-r89c-in-blue?variant=46574543405312": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan R89C in Blue Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46574543405312",
+    "variant_sku": "IN64-R89C-BL",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-911-gt3-r-nurburgring-24h-2023?variant=46478420148480": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Porsche 911 GT3 R N\u00fcrburgring 24h 2023 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46478420148480",
+    "variant_sku": "T64-084-23NUR54",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-china-gt-mumu-uno-racing-71-mercedes-amg-gt3-pop-race?variant=67926785622099": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 China GT \"Mumu\" -- Uno Racing - #71 Mercedes-AMG GT3 -- Pop Race PR640562 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67926785622099",
+    "variant_sku": "PR640562",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-martini-racing?variant=46394482065664": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-3 Savanna LBWK \"MARTINI RACING\" Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46394482065664",
+    "variant_sku": "IN64-RX3-MTN",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-benz-190-e-2-5-16-evo-1-in-black?variant=46411579719936": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-Benz 190 E 2.5-16 EVO 1 in Black Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46411579719936",
+    "variant_sku": "T64G-057-BK",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r33-11-prince-chiba-falken-n1-super-endurance-series-tokachi-24h-1996?variant=46394474397952": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R (R33) #11 \"PRINCE CHIBA FALKEN\" N1 Super Endurance Series - Tokachi 24H 1996 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46394474397952",
+    "variant_sku": "IN64-R33R-N1S96",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-amg-f1-w12-e-performance-las-vegas-grand-prix-launch-party?variant=46411511234816": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-AMG F1 W12 E Performance Las Vegas Grand Prix Launch Party Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46411511234816",
+    "variant_sku": "T64G-F037-LV",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r33-11-razo-trampio-n1-super-endurance-series-sendan-highland-1995-winner?variant=46394467483904": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R (R33) #11 \"RAZO TRAMPIO\" N1 Super Endurance Series - Sendan Highland 1995 Winner Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46394467483904",
+    "variant_sku": "IN64-R33R-RAZO",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mazda-rx-7-veilside-fortune7-in-yellow?variant=46411492163840": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mazda RX-7 VeilSide Fortune7 in Yellow Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46411492163840",
+    "variant_sku": "T64G-075-YE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-station-wagon-mad-mike-d1gp-series-2024?variant=46394386448640": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Mazda RX-3 Station Wagon MAD MIKE D1GP Series 2024 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46394386448640",
+    "variant_sku": "IN64-RX3P-D1GP24",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-armac-works-1-64-nissan-veilside-ffz400-fairlady-z-in-orange?variant=46411478106368": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Nissan VeilSide FFZ400 Fairlady Z in Orange Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46411478106368",
+    "variant_sku": "T64G-074-OR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/inno64-1-64-nissan-gt-r-r35-nismo-in-white?variant=46394365444352": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R (R35) NISMO in White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46394365444352",
+    "variant_sku": "IN64-R35N-WHI",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-rwb-997-lomianki?variant=46359306895616": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 RWB 997 Lomianki Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46359306895616",
+    "variant_sku": "T64-057-LO",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-supra-a80-top-secret-gt300-by-smokey-nagata-in-gold?variant=46302164680960": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Toyota Supra (A80) TOP SECRET GT300 by \"Smokey\" Nagata in Gold Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46302164680960",
+    "variant_sku": "IN64-A80TS-GOLD",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-amg-gt3-4-nurburgring-24h-2023?variant=46359285956864": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-AMG GT3 #4 Nurburgring 24H 2023 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46359285956864",
+    "variant_sku": "T64-062-23NUR04",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/inno64-1-64-nissan-gt-r-r35-top-secret-tokyo-auto-salon-2024-special-edition?variant=46253884965120": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan GT-R (R35) \"TOP SECRET\" Tokyo Auto Salon 2024 Special Edition Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46253884965120",
+    "variant_sku": "IN64-R35TS-TAS22",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-911-gt3-r-in-yellow?variant=46359276355840": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Porsche 911 GT3 R in Yellow Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46359276355840",
+    "variant_sku": "T64-084-23DTM91",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/inno64-1-64-nissan-skyline-gt-r-r32-singapore-diecast-expo-2024-special-edition?variant=46223301902592": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "INNO64 1:64 Nissan Skyline GT-R (R32) Singapore Diecast Expo 2024 Special Edition (ONE CAR PER PERSON) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46223301902592",
+    "variant_sku": "IN64-R32-SGDE24",
+    "vendor": "Inno Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-911-carrera-rs-2-7-lightweight-in-white-red?variant=46322001903872": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Porsche 911 Carrera RS 2.7 Lightweight in White / Red Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46322001903872",
+    "variant_sku": "T64S-023-WR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/tarmac-works-1-64-mercedes-amg-f1-w14-e-performance-hungarian-grand-prix-2023-pole-position-lewis-hamilton-44?variant=46321998168320": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mercedes-AMG F1 W14 E Performance \u2013 Hungarian Grand Prix 2023 Pole Position Lewis Hamilton #44 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46321998168320",
+    "variant_sku": "T64G-F064-LH1",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mitsubishi-fuso-super-great-lb-trucks-liberty-walk?variant=46321996398848": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "Tarmac Works 1:64 Mitsubishi Fuso Super Great LB-Trucks Liberty Walk Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "46321996398848",
+    "variant_sku": "T64T-TL001-LBB",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-veilside-ffz400-fairlady-z-student-driver-tarmac-works?variant=68101084184659": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan VeilSide FFZ400 Fairlady Z -- STUDENT DRIVER -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101084184659",
+    "variant_sku": "T64G-074-SD",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-s-cargo-mooneyes-tarmac-works?variant=68101073961043": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan S-Cargo -- MOONEYES -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101073961043",
+    "variant_sku": "T64G-073-MOON",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-gr-corolla-advan-white-tarmac-works?variant=68101063475283": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Toyota GR Corolla -- ADVAN White -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101063475283",
+    "variant_sku": "T64G-066-ADV",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2001-rallye-ditalia-tommi-makinen-mitsubishi-lancer-evolution-wrc-tarmac-works?variant=68101054660691": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2001 Rallye d'Italia -- Tommi M\u00e4kinen -- Mitsubishi Lancer Evolution WRC -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101054660691",
+    "variant_sku": "T64G-077-01RS07",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mitsubishi-lancer-evolution-vii-gsr-yellow-tarmac-works?variant=68101037195347": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Mitsubishi Lancer Evolution VII GSR -- Yellow -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "68101037195347",
+    "variant_sku": "T64G-077-YL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-458-italia-gt3-3-red-tarmac-works-x-ixo?variant=67996353462355": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari 458 Italia GT3 -- #3 Red -- Tarmac Works x IXO Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996353462355",
+    "variant_sku": "T64R-073-RE2",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2015-nurburgring-24h-8-mercedes-benz-sls-amg-gt3-tarmac-works-x-ixo?variant=67996350283859": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2015 Nurburgring 24h -- #8 Mercedes-Benz SLS AMG GT3 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996350283859",
+    "variant_sku": "T64-087-15NUR08",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2025-nurburgring-24h-44-falken-porsche-911-gt3-r-tarmac-works-x-ixo?variant=67996347629651": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2025 Nurburgring 24h -- #44 FALKEN Porsche 911 GT3 R -- Tarmac Works x IXO Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996347629651",
+    "variant_sku": "T64-084-25NUR44",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2018-nurburgring-24h-winner-912-porsche-911-gt3-r-tarmac-works-x-ixo?variant=67996343042131": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2018 Nurburgring 24h Winner -- #912 Porsche 911 GT3 R -- Tarmac Works x IXO Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996343042131",
+    "variant_sku": "T64-032-18NUR912",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2022-rally-monte-carlo-1-toyota-gr-yaris-rally1-tarmac-works-x-ixo?variant=67996339961939": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2022 Rally Monte-Carlo -- #1 Toyota GR Yaris Rally1 -- Tarmac Works x IXO Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996339961939",
+    "variant_sku": "T64-085-22MCR01",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1983-rally-argentina-winner-2-audi-quattro-a2-gr-b-rally-tarmac-works?variant=67996333867091": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 1983 Rally Argentina  Winner -- #2 Audi Quattro A2 Gr.B Rally -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67996333867091",
+    "variant_sku": "T64-065-83RA02",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-disney-monsters-inc-nissan-skyline-r32-widebody-tarmac-works?variant=67944616722515": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Disney - Monsters Inc. -- Nissan Skyline (R32) Widebody -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "67944616722515",
+    "variant_sku": "T64G-061-SUL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.tarmacworks.com/products/lulu-the-piggy-plush-tarmac-works-x-lulu-the-piggy?variant=51555009921281": {
+    "checked": "2026-12-12T23:27:35.373629+07:00",
+    "method": "product-json-v43",
+    "product_title": "LuLu the Piggy Racing Suit - Plush - Tarmac Works x LuLu the Piggy Default Title",
+    "product_scales": [],
+    "variant_id": "51555009921281",
+    "variant_sku": "Lulu Plush",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
   }
 }
