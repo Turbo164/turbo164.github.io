@@ -1453,6 +1453,66 @@
       "photo": null
     },
     {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-400R-HKTS23",
+      "name": "1:64 Nissan Skyline GT-R (R33) NISMO 400R -- Midnight Purple II -- INNO64 Expo 2023",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-nismo-400r-midnight-purple-ii-inno64-expo-2023?variant=41450880630867",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "JC64-008-RD",
+      "name": "1:64 Nissan Skyline (R32) GT-R -- Red -- Tarmac Works x J Collection",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r32-gt-r-red-tarmac-works-x-j-collection?variant=43300433461331",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-400R-SCR",
+      "name": "1:64 Nissan Skyline GT-R (R33) NISMO 400R -- Super Clear Red II -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-nismo-400r-super-clear-red-ii-inno64?variant=40563098550355",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRFER64022",
+      "name": "1:64 2023 Charles LeClerc -- Monaco GP -- #16 Ferrari SF-23 -- BBR F1",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-2023-charles-leclerc-monaco-gp-16-ferrari-sf-23-bbr-f1?variant=45915088322643",
+      "vendor": "BBR",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG4273",
+      "name": "*PREORDER* Ignition Model 1:64 Nissan Skyline GT-R (BCNR33) NISMO 400R in Blue",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bcnr33-nismo-400r-in-blue?variant=50544599138560",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -4288,6 +4348,26 @@
       "variant": "Default Title",
       "vendor": "Ignition Model",
       "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-skyline-r34-gt-r-nismo-blue-metallic-ignition-model-ig4174?variant=44255229018195"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-AE86N2-TECART",
+      "variant_id": 42241742143571,
+      "title": "1:64 Toyota Sprinter Trueno AE86 Corolla -- N2 Project by TECART -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-sprinter-trueno-ae86-corolla-n2-project-by-tecart-inno64?variant=42241742143571"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWK-RX7-05",
+      "variant_id": 42323873824851,
+      "title": "1:64 Mazda RX7 (FD3S) LB-Super Silhouette -- ADVAN -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-fd3s-lb-super-silhouette-advan-inno64?variant=42323873824851"
     }
   ]
 }
