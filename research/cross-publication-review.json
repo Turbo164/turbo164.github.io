@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "manufacturer": "Tarmac Works",
+    "productCode": "T64G-012-BL",
+    "name": "Tarmac Works 1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec Innocent Blue Mica",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica?variant=43013827592448",
+    "corroboratingSource": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827",
+    "proofs": [
+      {
+        "manufacturer": "tarmacworks",
+        "sku": "T64G-012-BL",
+        "model": "mazdarx7fd3smazdaspeedaspecinnocentbluemica",
+        "variant": "",
+        "host": "modelcarshouston.com",
+        "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica?variant=43013827592448",
+        "title": "Tarmac Works 1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec Innocent Blue Mica",
+        "variant_title": "Default Title",
+        "brand": "Tarmac Works"
+      },
+      {
+        "manufacturer": "tarmacworks",
+        "sku": "T64G-012-BL",
+        "model": "mazdarx7fd3smazdaspeedaspecinnocentbluemica",
+        "variant": "",
+        "host": "anthonysdiecasts.com.au",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827",
+        "title": "1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec -- Innocent Blue Mica -- Tarmac Works",
+        "variant_title": "Default Title",
+        "brand": "Tarmac Works"
+      }
+    ],
+    "verification": "Independent exact product evidence: matching manufacturer, SKU, scale and variant",
+    "method": "cross-source-exact-v61"
+  }
+]

@@ -1874,6 +1874,78 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-022-YL",
+      "name": "1:64 Mazda RX-7 FD3S VERTEX -- Yellow Metallic -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-vertex-yellow-tarmac-works?variant=40775405273171",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PRDC004",
+      "name": "1:64 Shelby Mustang GT500 -- Dark Chrome Series -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-shelby-mustang-gt500-dark-chrome-series-pop-race?variant=46003061915731",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-012-BL",
+      "name": "1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec -- Innocent Blue Mica -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PRDC002",
+      "name": "1:64 Nissan R32 Skyline GTR -- Dark Chrome Series -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r32-skyline-gtr-dark-chrome-series-pop-race?variant=46003061489747",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-007-BW",
+      "name": "1:64 Toyota Chaser JZX100 -- VERTEX Police Car -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-chaser-jzx100-vertex-police-car-tarmac-works?variant=40775402979411",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PRDC001",
+      "name": "1:64 Singer Targa \"Porsche 911 964\" -- Dark Chrome Series -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-singer-targa-porsche-911-964-dark-chrome-series-pop-race?variant=46003059425363",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -4892,6 +4964,86 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-2026-gtwc-australia-268-castrol-audi-r8-lms-gt3-para64?variant=68372149141587"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R32-RAZO",
+      "variant_id": 40384077791315,
+      "title": "1:64 Nissan Skyline GT-R (R32) #11 \"Razo Tampio\" - 1994 Japan Super N1 -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-11-razo-tampio-1994-japan-super-n1-inno64?variant=40384077791315"
+    },
+    {
+      "manufacturer": "Spark",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "64S022",
+      "variant_id": 45911675633747,
+      "title": "1:64 1975 Le Mans 24h -- #16 Porsche 911 Carrera RSR -- Spark 64S022",
+      "variant": "Default Title",
+      "vendor": "Spark Models",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-le-mans-24h-16-porsche-911-carrera-rsr-spark-64s022?variant=45911675633747"
+    },
+    {
+      "manufacturer": "Spark",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "64S021",
+      "variant_id": 45911657414739,
+      "title": "1:64 1974 Le Mans 24h -- #70 Porsche 911 Carrera RSR -- Spark 64S021",
+      "variant": "Default Title",
+      "vendor": "Spark Models",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1974-le-mans-24h-70-porsche-911-carrera-rsr-spark-64s021?variant=45911657414739"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-240Z-BLU",
+      "variant_id": 40256644776019,
+      "title": "1:64 Nissan Fairlady 240Z (S30) -- Blue w/Carbon Hood -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-240z-s30-blue-w-carbon-hood-inno64?variant=40256644776019"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG3843",
+      "variant_id": 43355351089235,
+      "title": "1:64 Toyota Supra (JZA80) RZ -- #9 WedSports Blue -- Ignition Model IG3843",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-jza80-rz-9-wedsports-blue-ignition-model-ig3843?variant=43355351089235"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKRX7-10",
+      "variant_id": 48988994797824,
+      "title": "*PREORDER* INNO64 1:64 Mazda RX-7 (FD3S) LB-Super Silhouette \"MEIJI\" Edition",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fd3s-lb-super-silhouette-meiji-edition?variant=48988994797824"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-240Z-DBM",
+      "variant_id": 40384052133971,
+      "title": "1:64 Nissan Fairlady 240Z (S30) -- Dark Blue Metallic -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-240z-s30-dark-blue-metallic-inno64?variant=40384052133971"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RX7MM-02",
+      "variant_id": 48988994306304,
+      "title": "*PREORDER* INNO64 1:64 Mazda RX-7 (FD3S) MAD MIKE \"MADBUL GEN6\" Edition",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fd3s-mad-mike-madbul-gen6-edition?variant=48988994306304"
     }
   ]
 }
