@@ -1,7 +1,7 @@
 {
   "eligible_verified": 0,
   "quarantined": 817,
-  "review_candidates": 2381,
+  "review_candidates": 2540,
   "additions": [],
   "manufacturer_matched_review": [
     {
@@ -1841,6 +1841,42 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG3871",
+      "name": "Ignition Model 1:64 RWB 993  in Matte Purple",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-rwb-993-in-matte-purple?variant=46999511073024",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRFER64032",
+      "name": "1:64 Ferrari 812 Competizione -- Yellow - Tailor Made -- BBR BBRFER64032",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ferrari-812-competizione-yellow-tailor-made-bbr-bbrfer64032?variant=44326914130003",
+      "vendor": "BBR",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-EG6-002",
+      "name": "(Pre-Order) 1:64 Honda Civic EG6 -- #53 Orange ZERO FIGHTER -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-civic-eg6-53-orange-zero-fighter-model-model?variant=45693689069651",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -2588,299 +2624,73 @@
       "name": "1/64 Kimera EVO37 Red - Tarmac Works GLOBAL64",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-tarmac-works-global64?variant=51622206177537"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-049-93ACR03",
-      "name": "1/64 Lancia Delta HF Integrale Acropolis Rally 1993 #3 Carlos Sainz /  Luis Moya - Tarmac Works HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-lancia-delta-hf-integrale-acropolis-rally-1993-3-carlos-sainz-luis-moya-tarmac-works-hobby64?variant=51621206786305"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-027-GR",
-      "name": "1/64 Mercedes-Benz SLS AMG Coup\u00e9 Black Series Green Special Edition - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-coupe-black-series-green-special-edition-tarmac-works-global64?variant=51622212075777"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-035-25BJ500",
-      "name": "1/64 Nissan GT-R NISMO GT3 - GT World Challenge Asia 2025 Beijing Street Circuit - #500 Winner - TEAM 5ZIGEN - Tarmac Works HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-gt-r-nismo-gt3-gt-world-challenge-asia-2025-beijing-street-circuit-500-winner-team-5zigen-tarmac-works-hobby64?variant=51621212651777"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-073-RE-B",
-      "name": "1/64 Nissan S-Cargo Red (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-blister-tarmac-works-global64?variant=51621371642113"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-073-RE",
-      "name": "1/64 Nissan S-Cargo Red - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-tarmac-works-global64?variant=51621373313281"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-074-GY",
-      "name": "1/64 Nissan VeilSide FFZ400 Fairlady Z Grey - TOC Members Only Model - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-veilside-ffz400-fairlady-z-grey-toc-members-only-model-tarmac-works-global64?variant=51622213878017"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-084-25MGP11",
-      "name": "1/64 Porsche 911 GT3 R Macau GT Cup - FIA GT World Cup 2025 #11 Special Edition - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-macau-gt-cup-fia-gt-world-cup-2025-11-special-edition-tarmac-works-x-ixo-models-hobby64?variant=51621233459457"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-084-24NUR44",
-      "name": "1/64 Porsche 911 GT3 R N\u00fcrburgring 24h 2024 #44 - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2024-44-tarmac-works-x-ixo-models-hobby64?variant=51621207245057"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-084-RB-B",
-      "name": "1/64 Porsche 928 GTS Rubystone Red (Blister) - Tarmac Works x iXO Models GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-blister-tarmac-works-x-ixo-models-global64?variant=51622159286529"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-084-RB",
-      "name": "1/64 Porsche 928 GTS Rubystone Red - Tarmac Works x iXO Models GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-tarmac-works-x-ixo-models-global64?variant=51622195593473"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-067-GR-B",
-      "name": "1/64 Saab 900 Turbo Convertible Green (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-blister-tarmac-works-global64?variant=51621431804161"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-067-GR",
-      "name": "1/64 Saab 900 Turbo Convertible Green - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-tarmac-works-global64?variant=51621554225409"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-066-BL-B",
-      "name": "1/64 Toyota GR Corolla Blue (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-blister-tarmac-works-global64?variant=51621393924353"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-066-BL",
-      "name": "1/64 Toyota GR Corolla Blue - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-tarmac-works-global64?variant=51621429412097"
     }
   ],
   "official_final_review": [
     {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSS002",
-      "name": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-088-BL",
+      "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208",
+      "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-16e3816128b0fd72c1f51fab7ae3fb03",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSS003",
-      "name": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-87fd1685325f275be192e3de81db2cd6",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP333",
-      "name": "Johnny Lightning The Monkees Monkeemobile w/Tin display 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-f851361265247c4adb1c5e8590b2773f",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP265",
-      "name": "Johnny Lightning Modern Clue 2000 Corvette Z06 Mr Green, Billiard Room w/Revolver & Poker Chip 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-9a74b8962a4b95acdf87539bffaadd87",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP303",
-      "name": "Johnny Lightning Monster Truck Tiki Terror 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-756080c53d06331996a287e4f165204b",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP302",
-      "name": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-8c56a7b3ffe2c7437bad6d8f25ac9388",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP310",
-      "name": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit (Black Tire Edition) 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-949788c74b956cf8f8bd34871f3606b8",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLSP308",
-      "name": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! (Black Tire Edition) 1:64 Scale Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-282bc4de36292b69396cd412ac1107b4",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Johnny Lightning",
-      "productCode": "JLBT024barris",
-      "name": "Johnny Lightning Barris Kopper Kart w/Enclosed Car Trailer 1:64 Diecast",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "v7Observation": "v7-17fd84fcde5f719d87d2e80c5cdb16cf",
+      "v7Observation": "v7-6c1e8a05dc2e78588593a0487b8114ba",
       "official_description_evidence": [
-        "Tow & Go 2026 Release 2",
-        "FEATURES:  \u2022  Authentic Factory & Custom Colors \u2022 Die-Cast Metal Chassis      \u2022 Very Limited Quantities"
+        "Limited production run and will never be produced again"
       ],
       "limited_production_hint": true,
       "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-088-BL-B",
+      "name": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-0a06f976d560c25e65519f8001843660",
+      "official_description_evidence": [
+        "Limited production run and will never be produced again"
+      ],
+      "limited_production_hint": true,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-023-EVA02-B",
+      "name": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-0984b4ce4967903a9784f45b3fe1daf8",
+      "official_description_evidence": [
+        "Limited production run and will never be produced again",
+        "No chase car"
+      ],
+      "limited_production_hint": true,
+      "chase_mentioned_in_description": true,
       "edition_hint": "unconfirmed",
       "release_hint": "unconfirmed",
       "publication_status": "NEEDS VERIFICATION",
@@ -2897,9 +2707,9 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-rwb-993-furusato-with-tarmac-cards-tarmac-works-hobby64?variant=50662897516801",
+      "v7Observation": "v7-4a3c9b7cca5def522b8319ad0b6e8d2c",
       "official_description_evidence": [
         "Limited production run and will never be produced again",
         "\u2060Chase the very rare Lavender [#'d/99] car owner Sidney Hoffmann's autograph card and Nu-Disco [#'d/199] parallel card"
@@ -2916,13 +2726,123 @@
       ]
     },
     {
+      "manufacturer": "Tarmac Works",
+      "productCode": "IG2331",
+      "name": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-32ef35916611b133b600a74601fac137",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "IG2336",
+      "name": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-dc28882c61d81bacd1e3f0f6e5474d26",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "IG2334",
+      "name": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-3674951f55bbe911ff4e6d6e4f01e562",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "IG2338",
+      "name": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-ab243cdeec342a10a0a4490544abdb16",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "IG2339",
+      "name": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "v7Observation": "v7-176eec4d94968880968aa7f22cbb48ee",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
       "manufacturer": "Johnny Lightning",
       "productCode": "JLMC035B",
       "name": "Johnny Lightning Muscle Cars USA 2025 Release 3 Set B (6-Car Sealed Case) 1:64 Diecast",
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220457566398",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220457566398",
       "official_description_evidence": [
@@ -2947,7 +2867,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220368076990",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-late-august-2026?variant=48220368076990",
       "official_description_evidence": [
@@ -2972,7 +2892,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-pop-culture-2022-release-4-6-car-sealed-case-1-64-diecast?variant=42250577346750",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-pop-culture-2022-release-4-6-car-sealed-case-1-64-diecast?variant=42250577346750",
       "official_description_evidence": [
@@ -2997,7 +2917,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-b-6-car-set-1-64-diecast-due-october-2025?variant=45385302606014",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-b-6-car-set-1-64-diecast-due-october-2025?variant=45385302606014",
       "official_description_evidence": [
@@ -3022,7 +2942,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-a-6-car-set-1-64-diecast-due-october-2025?variant=45385246408894",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-a-6-car-set-1-64-diecast-due-october-2025?variant=45385246408894",
       "official_description_evidence": [
@@ -3047,7 +2967,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/auto-world-display-case-6-pack-for-1-64-scale?variant=35005660823704",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/auto-world-display-case-6-pack-for-1-64-scale?variant=35005660823704",
       "official_description_evidence": [],
@@ -3069,7 +2989,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/auto-world-six-car-interlocking-display-case-1-64-scale?variant=35005655318680",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/auto-world-six-car-interlocking-display-case-1-64-scale?variant=35005655318680",
       "official_description_evidence": [],
@@ -3091,7 +3011,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457115054270",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457115054270",
       "official_description_evidence": [
@@ -3116,7 +3036,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-big-country-collectibles-2025-release-1-6-car-sealed-case-1-64-diecast-due-late-january-2026?variant=45704685781182",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-big-country-collectibles-2025-release-1-6-car-sealed-case-1-64-diecast-due-late-january-2026?variant=45704685781182",
       "official_description_evidence": [
@@ -3142,7 +3062,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-b-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420966314174",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-b-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420966314174",
       "official_description_evidence": [
@@ -3167,7 +3087,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-rwb-993-tarmac-works-10th-anniversary-hobby64?variant=46968110612737",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-rwb-993-tarmac-works-10th-anniversary-limited-edition?variant=46794833133824",
       "official_description_evidence": [
@@ -3185,19 +3105,17 @@
       ]
     },
     {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-088-BL",
-      "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSS003",
+      "name": "Johnny Lightning Barris Drag-U-La 1:64 Scale Diecast",
       "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-barris-drag-u-la-1-64-scale-diecast?variant=35007202951320",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
       "chase_mentioned_in_description": false,
       "edition_hint": "unconfirmed",
       "release_hint": "unconfirmed",
@@ -3209,19 +3127,17 @@
       ]
     },
     {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-088-BL-B",
-      "name": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSS002",
+      "name": "Johnny Lightning Barris Koach 1:64 Scale Diecast",
       "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-barris-koach-1-64-scale-diecast?variant=35007201837208",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
       "chase_mentioned_in_description": false,
       "edition_hint": "unconfirmed",
       "release_hint": "unconfirmed",
@@ -3239,7 +3155,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-skyline-r32-widebody-designed-by-jon-sibal-sean-wotherspoon-with-tarmac-works-x-leen-customs-pin-badge?variant=51279767011585",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/1-64-nissan-skyline-r32-widebody-designed-by-jon-sibal-sean-wotherspoon-with-tarmac-works-x-leen-customs-pin-badge?variant=51279767011585",
       "official_description_evidence": [
@@ -3264,7 +3180,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-lb-kaido-works-r32-skyline-buzz-lightyear-set-with-display-base-and-keychain?variant=51279497429249",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/1-64-lb-kaido-works-r32-skyline-buzz-lightyear-set-with-display-base-and-keychain?variant=51279497429249",
       "official_description_evidence": [
@@ -3283,37 +3199,12 @@
     },
     {
       "manufacturer": "Tarmac Works",
-      "productCode": "T64G-023-EVA02-B",
-      "name": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again",
-        "No chase car"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
       "productCode": "TW-Carpsule-blue",
       "name": "Carpsule 1/64 Model Car Bag Charm (Blue) - Tarmac Works",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-capsule-bag-charm?variant=48186677821697",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-capsule-bag-charm?variant=48186677821697",
       "official_description_evidence": [],
@@ -3335,7 +3226,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-eva-racing-garage-tools-set-parts64?variant=46581943828737",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-eva-racing-garage-tools-set-parts64?variant=46581943828737",
       "official_description_evidence": [],
@@ -3357,7 +3248,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-fuso-canter-hello-kitty-truck64?variant=45936162111745",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-fuso-canter-hello-kitty-truck64?variant=45936162111745",
       "official_description_evidence": [
@@ -3381,7 +3272,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64?variant=45785327173889",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-toyota-hilux-axcr-2017-with-truck-hobby64?variant=45785327173889",
       "official_description_evidence": [
@@ -3405,7 +3296,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-ferrari-f355-challenge-macau-super-car-race-1994-winner-01-charles-kwan-special-edition-hobby64?variant=45716515029249",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-ferrari-f355-challenge-macau-super-car-race-1994-winner-01-charles-kwan-special-edition-hobby64?variant=45716515029249",
       "official_description_evidence": [
@@ -3429,7 +3320,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-accessories-1-64-garage-tools-set-student-driver-parts64?variant=45316623761665",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-accessories-1-64-garage-tools-set-student-driver-parts64?variant=45316623761665",
       "official_description_evidence": [],
@@ -3451,7 +3342,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-alfa-romeo-giulia-gtam-red-yellow-global64-copy-1?variant=45140663009537",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-alfa-romeo-giulia-gtam-red-yellow-global64-copy-1?variant=45140663009537",
       "official_description_evidence": [
@@ -3475,7 +3366,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-nissan-silvia-s13-blue-grey-global64?variant=44982826303745",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-nissan-silvia-s13-blue-grey-global64?variant=44982826303745",
       "official_description_evidence": [
@@ -3501,119 +3392,9 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-6-car-display-case?variant=43814346293505",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-6-car-display-case?variant=43814346293505",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "IG2331",
-      "name": "1/64 PANDEM Supra (A90) Blue Metallic - Ignition Model",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-blue-metallic?variant=39951983214752",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "IG2336",
-      "name": "1/64 PANDEM Supra (A90) Green Metallic - Ignition Model",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-green-metallic?variant=39951980757152",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "IG2334",
-      "name": "1/64 PANDEM Supra (A90) Matte Blue Gray Metallic - Ignition Model",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?variant=39951947399328",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "IG2338",
-      "name": "1/64 PANDEM Supra (A90) Silver with Mr. Miura - Ignition Model",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-silver-with-mr-miura?variant=39719572242592",
-      "official_description_evidence": [],
-      "limited_production_hint": false,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "IG2339",
-      "name": "1/64 PANDEM Supra (A90) Pink - Ignition Model",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pink?variant=39719568113824",
       "official_description_evidence": [],
       "limited_production_hint": false,
       "chase_mentioned_in_description": false,
@@ -3633,7 +3414,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-yellow-green?variant=39558089703584",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-yellow-green?variant=39558089703584",
       "official_description_evidence": [],
@@ -3655,7 +3436,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-red-metallic?variant=39558077448352",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-red-metallic?variant=39558077448352",
       "official_description_evidence": [],
@@ -3677,7 +3458,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pearl-white?variant=38081850048672",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pearl-white?variant=38081850048672",
       "official_description_evidence": [],
@@ -3699,7 +3480,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?variant=38081843298464",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?variant=38081843298464",
       "official_description_evidence": [],
@@ -3721,11 +3502,168 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-mystery-matinee-1985-toyota-sr5-pickup-1-64-scale-diecast-due-late-july-2024?variant=44339349684414",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-mystery-matinee-1985-toyota-sr5-pickup-1-64-scale-diecast-due-late-july-2024?variant=44339349684414",
       "official_description_evidence": [],
       "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP333",
+      "name": "Johnny Lightning The Monkees Monkeemobile w/Tin display 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-the-monkees-mobile-w-tin-1-64-scale-diecast?variant=42789047140542",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP265",
+      "name": "Johnny Lightning Modern Clue 2000 Corvette Z06 Mr Green, Billiard Room w/Revolver & Poker Chip 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-modern-clue-2000-corvette-z06-mr-green-billiard-room-w-revolver-poker-chip-1-64-scale-diecast?variant=42250605199550",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP302",
+      "name": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast-1?variant=41931900649662",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP303",
+      "name": "Johnny Lightning Monster Truck Tiki Terror 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-tiki-terror-1-64-scale-diecast?variant=41931914313918",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP310",
+      "name": "Johnny Lightning Monster Truck Creep Sweeper Zombie Response Unit (Black Tire Edition) 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-creep-sweeper-zombie-response-unit-black-tire-edition-1-64-scale-diecast?variant=42328397512894",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLSP308",
+      "name": "Johnny Lightning Monster Truck Frost Bite I Scream You Scream! (Black Tire Edition) 1:64 Scale Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/johnny-lightning-monster-truck-frost-bite-i-scream-you-scream-1-64-scale-diecast?variant=42328388403390",
+      "official_description_evidence": [],
+      "limited_production_hint": false,
+      "chase_mentioned_in_description": false,
+      "edition_hint": "unconfirmed",
+      "release_hint": "unconfirmed",
+      "publication_status": "NEEDS VERIFICATION",
+      "required_review": [
+        "car make and exact model identity",
+        "edition and release evidence",
+        "fresh main catalog duplicate check"
+      ]
+    },
+    {
+      "manufacturer": "Johnny Lightning",
+      "productCode": "JLBT024barris",
+      "name": "Johnny Lightning Barris Kopper Kart w/Enclosed Car Trailer 1:64 Diecast",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302",
+      "method": "official-exact-v63",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
+      "verification": "Official SKU and scale matched; edition, release and identity review pending",
+      "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026?variant=48699831386302",
+      "official_description_evidence": [
+        "Tow & Go 2026 Release 2",
+        "FEATURES:  \u2022  Authentic Factory & Custom Colors \u2022 Die-Cast Metal Chassis      \u2022 Very Limited Quantities"
+      ],
+      "limited_production_hint": true,
       "chase_mentioned_in_description": false,
       "edition_hint": "unconfirmed",
       "release_hint": "unconfirmed",
@@ -3743,7 +3681,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-a-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457109319870",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-a-6-car-sealed-case-1-64-diecast-due-november-2025?variant=45457109319870",
       "official_description_evidence": [
@@ -3768,7 +3706,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-a-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420948816062",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-2025-release-1-set-a-6-car-sealed-case-1-64-scale-diecast-due-late-october-2025?variant=45420948816062",
       "official_description_evidence": [
@@ -3793,7 +3731,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828400156862",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828400156862",
       "official_description_evidence": [
@@ -3817,7 +3755,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828373352638",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2024-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2025?variant=44828373352638",
       "official_description_evidence": [
@@ -3841,7 +3779,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-a-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342689460414",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-a-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342689460414",
       "official_description_evidence": [
@@ -3865,7 +3803,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-may-2025?variant=44973940998334",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-may-2025?variant=44973940998334",
       "official_description_evidence": [
@@ -3889,7 +3827,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999983395006",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-a-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999983395006",
       "official_description_evidence": [
@@ -3913,7 +3851,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-b-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342723801278",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-2-set-b-6-car-sealed-case-1-64-diecast-due-october-2025?variant=45342723801278",
       "official_description_evidence": [
@@ -3937,7 +3875,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999990702270",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2025-release-3-set-b-6-car-sealed-case-1-64-diecast-due-march-2026?variant=45999990702270",
       "official_description_evidence": [
@@ -3961,7 +3899,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-a-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412091556030",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-a-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412091556030",
       "official_description_evidence": [
@@ -3985,7 +3923,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-b-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412145918142",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-1-set-b-6-car-sealed-case-1-64-diecast-due-april-2026?variant=46412145918142",
       "official_description_evidence": [
@@ -4009,7 +3947,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2025-13-cinnamoroll-uno-racing-adderly-fong-with-tarmac-cards-tarmac-works-hobby64?variant=51279487041793",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2025-13-cinnamoroll-uno-racing-adderly-fong-with-tarmac-cards-tarmac-works-hobby64?variant=51279487041793",
       "official_description_evidence": [
@@ -4034,7 +3972,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/ig-1-64-toyota-supra-jza80-rz-red-tarmac-special-edition?variant=46968071913729",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/ig-1-64-toyota-supra-jza80-rz-red-tarmac-special-edition?variant=46968071913729",
       "official_description_evidence": [
@@ -4058,7 +3996,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-silvia-s-14-hello-kitty-pink-chrome-china-special-edition-global64?variant=46968238047489",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-silvia-s-14-hello-kitty-pink-chrome-china-special-edition-global64?variant=46968238047489",
       "official_description_evidence": [
@@ -4082,7 +4020,7 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-blister-tarmac-works-global64?variant=51622197461249",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-blister-tarmac-works-global64?variant=51622197461249",
       "official_description_evidence": [
@@ -4107,360 +4045,12 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-tarmac-works-global64?variant=51622206177537",
       "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
+      "checked": "2026-12-16T22:46:37.359533+07:00",
       "verification": "Official SKU and scale matched; edition, release and identity review pending",
       "retailerSource": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-tarmac-works-global64?variant=51622206177537",
       "official_description_evidence": [
         "Limited production run and will never be produced again",
         "No chase car"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-049-93ACR03",
-      "name": "1/64 Lancia Delta HF Integrale Acropolis Rally 1993 #3 Carlos Sainz /  Luis Moya - Tarmac Works HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-lancia-delta-hf-integrale-acropolis-rally-1993-3-carlos-sainz-luis-moya-tarmac-works-hobby64?variant=51621206786305",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-lancia-delta-hf-integrale-acropolis-rally-1993-3-carlos-sainz-luis-moya-tarmac-works-hobby64?variant=51621206786305",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-027-GR",
-      "name": "1/64 Mercedes-Benz SLS AMG Coup\u00e9 Black Series Green Special Edition - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-coupe-black-series-green-special-edition-tarmac-works-global64?variant=51622212075777",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-coupe-black-series-green-special-edition-tarmac-works-global64?variant=51622212075777",
-      "official_description_evidence": [
-        "Limited to 2808 pieces made",
-        "Chrome   Chase Version will replace normal version in random order    1/64 scale die-cast",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-035-25BJ500",
-      "name": "1/64 Nissan GT-R NISMO GT3 - GT World Challenge Asia 2025 Beijing Street Circuit - #500 Winner - TEAM 5ZIGEN - Tarmac Works HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-gt-r-nismo-gt3-gt-world-challenge-asia-2025-beijing-street-circuit-500-winner-team-5zigen-tarmac-works-hobby64?variant=51621212651777",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-nissan-gt-r-nismo-gt3-gt-world-challenge-asia-2025-beijing-street-circuit-500-winner-team-5zigen-tarmac-works-hobby64?variant=51621212651777",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-073-RE-B",
-      "name": "1/64 Nissan S-Cargo Red (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-blister-tarmac-works-global64?variant=51621371642113",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-blister-tarmac-works-global64?variant=51621371642113",
-      "official_description_evidence": [
-        "Chase Version will replace normal version in random order    1/64 scale die-cast",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-073-RE",
-      "name": "1/64 Nissan S-Cargo Red - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-tarmac-works-global64?variant=51621373313281",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-tarmac-works-global64?variant=51621373313281",
-      "official_description_evidence": [
-        "Chase Version will replace normal version in random order    1/64 scale die-cast",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-074-GY",
-      "name": "1/64 Nissan VeilSide FFZ400 Fairlady Z Grey - TOC Members Only Model - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-veilside-ffz400-fairlady-z-grey-toc-members-only-model-tarmac-works-global64?variant=51622213878017",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-nissan-veilside-ffz400-fairlady-z-grey-toc-members-only-model-tarmac-works-global64?variant=51622213878017",
-      "official_description_evidence": [
-        "Limited to 768 pieces made",
-        "Chrome Chase Version will replace normal version in random order",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-084-25MGP11",
-      "name": "1/64 Porsche 911 GT3 R Macau GT Cup - FIA GT World Cup 2025 #11 Special Edition - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-macau-gt-cup-fia-gt-world-cup-2025-11-special-edition-tarmac-works-x-ixo-models-hobby64?variant=51621233459457",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-macau-gt-cup-fia-gt-world-cup-2025-11-special-edition-tarmac-works-x-ixo-models-hobby64?variant=51621233459457",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64-084-24NUR44",
-      "name": "1/64 Porsche 911 GT3 R N\u00fcrburgring 24h 2024 #44 - Tarmac Works x iXO Models HOBBY64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2024-44-tarmac-works-x-ixo-models-hobby64?variant=51621207245057",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2024-44-tarmac-works-x-ixo-models-hobby64?variant=51621207245057",
-      "official_description_evidence": [
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": false,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-084-RB-B",
-      "name": "1/64 Porsche 928 GTS Rubystone Red (Blister) - Tarmac Works x iXO Models GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-blister-tarmac-works-x-ixo-models-global64?variant=51622159286529",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-blister-tarmac-works-x-ixo-models-global64?variant=51622159286529",
-      "official_description_evidence": [
-        "Chase Version (headlights up) will replace normal version (headlights\u00a0   down  ) in random order",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-084-RB",
-      "name": "1/64 Porsche 928 GTS Rubystone Red - Tarmac Works x iXO Models GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-tarmac-works-x-ixo-models-global64?variant=51622195593473",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-porsche-928-gts-rubystone-red-tarmac-works-x-ixo-models-global64?variant=51622195593473",
-      "official_description_evidence": [
-        "Chase Version (headlights up) will replace normal version (headlights\u00a0   down  ) in random order",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-067-GR-B",
-      "name": "1/64 Saab 900 Turbo Convertible Green (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-blister-tarmac-works-global64?variant=51621431804161",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-blister-tarmac-works-global64?variant=51621431804161",
-      "official_description_evidence": [
-        "Chase Version will replace normal version in random order",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-067-GR",
-      "name": "1/64 Saab 900 Turbo Convertible Green - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-tarmac-works-global64?variant=51621554225409",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-saab-900-turbo-convertible-green-tarmac-works-global64?variant=51621554225409",
-      "official_description_evidence": [
-        "Raw metal chase Version will replace normal version in random order",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-066-BL-B",
-      "name": "1/64 Toyota GR Corolla Blue (Blister) - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-blister-tarmac-works-global64?variant=51621393924353",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-blister-tarmac-works-global64?variant=51621393924353",
-      "official_description_evidence": [
-        "Chase Version will replace normal version in random order    1/64 scale die-cast",
-        "Limited production run and will never be produced again"
-      ],
-      "limited_production_hint": true,
-      "chase_mentioned_in_description": true,
-      "edition_hint": "unconfirmed",
-      "release_hint": "unconfirmed",
-      "publication_status": "NEEDS VERIFICATION",
-      "required_review": [
-        "car make and exact model identity",
-        "edition and release evidence",
-        "fresh main catalog duplicate check"
-      ]
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-066-BL",
-      "name": "1/64 Toyota GR Corolla Blue - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-tarmac-works-global64?variant=51621429412097",
-      "method": "official-exact-v63",
-      "checked": "2026-12-16T11:05:04.909844+07:00",
-      "verification": "Official SKU and scale matched; edition, release and identity review pending",
-      "retailerSource": "https://www.tarmacworks.com/products/1-64-toyota-gr-corolla-blue-tarmac-works-global64?variant=51621429412097",
-      "official_description_evidence": [
-        "Chase Version will replace normal version in random order    1/64 scale die-cast",
-        "Limited production run and will never be produced again"
       ],
       "limited_production_hint": true,
       "chase_mentioned_in_description": true,
