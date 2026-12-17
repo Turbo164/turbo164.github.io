@@ -3266,27 +3266,6 @@
     ]
   },
   {
-    "manufacturer": "Tarmac Works",
-    "productCode": "T64G-012-BL",
-    "name": "1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec -- Innocent Blue Mica -- Tarmac Works",
-    "variant": "Default Title",
-    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827",
-    "vendor": "Tarmac Works",
-    "releaseStatus": "unconfirmed",
-    "editionType": "unconfirmed",
-    "verification": "NEEDS VERIFICATION",
-    "photo": null,
-    "official_source_host": false,
-    "release_hint": "unconfirmed",
-    "edition_hint": "unconfirmed",
-    "review_flags": [
-      "official manufacturer product evidence missing",
-      "release status requires evidence",
-      "edition requires evidence",
-      "exact catalog variant and car make require final review"
-    ]
-  },
-  {
     "manufacturer": "Pop Race",
     "productCode": "PRDC002",
     "name": "1:64 Nissan R32 Skyline GTR -- Dark Chrome Series -- Pop Race",
@@ -3335,6 +3314,69 @@
     "variant": "Default Title",
     "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-singer-targa-porsche-911-964-dark-chrome-series-pop-race?variant=46003059425363",
     "vendor": "Pop Race",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
+    "productCode": "T64G-TL014-RE",
+    "name": "1:64 Pagani Huayra BC -- Rosso Dubai Red -- Tarmac Works",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-huayra-bc-rosso-dubai-red-tarmac-works?variant=40059483521107",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "BBR",
+    "productCode": "BBRFER64004",
+    "name": "1:64 Ferrari 296 GTB -- Blu Corsa (Blue) -- BBR",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ferrari-296-gtb-blu-corsa-blue-bbr?variant=42842421395539",
+    "vendor": "BBR",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "BBR",
+    "productCode": "BBRDIE6431",
+    "name": "1:64 Pagani Utopia -- Dubai Red -- BBR",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-dubai-red-bbr?variant=42842419298387",
+    "vendor": "BBR",
     "releaseStatus": "unconfirmed",
     "editionType": "unconfirmed",
     "verification": "NEEDS VERIFICATION",

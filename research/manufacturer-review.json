@@ -1897,18 +1897,6 @@
       "photo": null
     },
     {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-012-BL",
-      "name": "1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec -- Innocent Blue Mica -- Tarmac Works",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827",
-      "vendor": "Tarmac Works",
-      "releaseStatus": "unconfirmed",
-      "editionType": "unconfirmed",
-      "verification": "NEEDS VERIFICATION",
-      "photo": null
-    },
-    {
       "manufacturer": "Pop Race",
       "productCode": "PRDC002",
       "name": "1:64 Nissan R32 Skyline GTR -- Dark Chrome Series -- Pop Race",
@@ -1939,6 +1927,42 @@
       "variant": "Default Title",
       "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-singer-targa-porsche-911-964-dark-chrome-series-pop-race?variant=46003059425363",
       "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-TL014-RE",
+      "name": "1:64 Pagani Huayra BC -- Rosso Dubai Red -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-huayra-bc-rosso-dubai-red-tarmac-works?variant=40059483521107",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRFER64004",
+      "name": "1:64 Ferrari 296 GTB -- Blu Corsa (Blue) -- BBR",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ferrari-296-gtb-blu-corsa-blue-bbr?variant=42842421395539",
+      "vendor": "BBR",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRDIE6431",
+      "name": "1:64 Pagani Utopia -- Dubai Red -- BBR",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-dubai-red-bbr?variant=42842419298387",
+      "vendor": "BBR",
       "releaseStatus": "unconfirmed",
       "editionType": "unconfirmed",
       "verification": "NEEDS VERIFICATION",
@@ -4996,6 +5020,16 @@
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1974-le-mans-24h-70-porsche-911-carrera-rsr-spark-64s021?variant=45911657414739"
     },
     {
+      "manufacturer": "Tarmac Works",
+      "reason": "possible existing SKU",
+      "sku": "T64G-012-BL",
+      "variant_id": 40775404191827,
+      "title": "1:64 Mazda RX-7 (FD3S) Mazdaspeed A-Spec -- Innocent Blue Mica -- Tarmac Works",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fd3s-mazdaspeed-a-spec-innocent-blue-mica-tarmac-works?variant=40775404191827"
+    },
+    {
       "manufacturer": "INNO Models",
       "reason": "manufacturer mismatch or missing vendor",
       "sku": "IN64-240Z-BLU",
@@ -5044,6 +5078,16 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fd3s-mad-mike-madbul-gen6-edition?variant=48988994306304"
+    },
+    {
+      "manufacturer": "Paragon Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "PA-56361",
+      "variant_id": 42921848471635,
+      "title": "1:64 2025 Bathurst 12 Hour -- #888 Mercedes-AMG GT3 EVO -- PARA64",
+      "variant": "Default Title",
+      "vendor": "PARA64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-2025-bathurst-12-hr-888-mercedes-amg-gt3-evo-para64?variant=42921848471635"
     }
   ]
 }
