@@ -1957,12 +1957,96 @@
       "photo": null
     },
     {
-      "manufacturer": "BBR",
-      "productCode": "BBRDIE6431",
-      "name": "1:64 Pagani Utopia -- Dubai Red -- BBR",
+      "manufacturer": "Pop Race",
+      "productCode": "PR640492",
+      "name": "(Pre-Order) 1:64 Toyota Supra A90 Darwin Pro 66G WBK -- Silver Chrome -- Pop Race",
       "variant": "Default Title",
-      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-dubai-red-bbr?variant=42842419298387",
-      "vendor": "BBR",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-supra-a90-darwin-pro-66g-wbk-silver-chrome-pop-race?variant=43432916189267",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Diecast Masters",
+      "productCode": "85639",
+      "name": "1:64 CAT 745 Articulated Truck -- Diecast Masters Caterpillar",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-cat-745-articulated-truck-diecast-masters-caterpillar?variant=42279202390099",
+      "vendor": "Diecast Masters",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-TL021-GR",
+      "name": "1:64 Pagani Zonda Cinque -- Verde Firenze (Lime Green) -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-zonda-cinque-verde-firenze-lime-green-tarmac-works?variant=39822495613011",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640302",
+      "name": "(Pre-Order) 1:64 Nissan Fairlady 280ZX PANDEM -- Red -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-fairlady-280zx-pandem-red-pop-race?variant=42827035705427",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BM Creations",
+      "productCode": "64B0182",
+      "name": "1:64 Land Rover 1992 Range Rover Classic LSE -- Green -- BM Creations",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1992-range-rover-classic-lse-green-bm-creations?variant=40298161307731",
+      "vendor": "BM Creations",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR033",
+      "name": "1:64 1978 Ford LTL-9000 -- Purple / Cream -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-1978-ford-ltl-9000-purple-cream-ixo-models-truck?variant=68420921753683",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Diecast Masters",
+      "productCode": "85636",
+      "name": "1:64 CAT 320F L Tracked Excavator w/Work Tools -- Diecast Masters Caterpillar",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-cat-320f-l-hydraulic-tracked-excavator-w-work-tools-diecast-masters-caterpillar?variant=42279210123347",
+      "vendor": "Diecast Masters",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Motorhelix",
+      "productCode": "M65343",
+      "name": "MotorHelix 1:64 Honda Civic Type-R (FL5) in Sonic Grey Pearl",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-honda-civic-type-r-fl5-in-sonic-grey-pearl?variant=48180596375808",
+      "vendor": "MotorHelix",
       "releaseStatus": "unconfirmed",
       "editionType": "unconfirmed",
       "verification": "NEEDS VERIFICATION",
@@ -5088,6 +5172,56 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-2025-bathurst-12-hr-888-mercedes-amg-gt3-evo-para64?variant=42921848471635"
+    },
+    {
+      "manufacturer": "BBR",
+      "reason": "possible existing SKU",
+      "sku": "BBRDIE6431",
+      "variant_id": 42842419298387,
+      "title": "1:64 Pagani Utopia -- Dubai Red -- BBR",
+      "variant": "Default Title",
+      "vendor": "BBR",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-dubai-red-bbr?variant=42842419298387"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.009-E",
+      "variant_id": 48277078114561,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI F40 1987 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-f40-1987-english-version?variant=48277078114561"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.010-E",
+      "variant_id": 48277077328129,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI TESTAROSSA 1984 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-testarossa-1984-english-version?variant=48277077328129"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.006-E",
+      "variant_id": 48062052696321,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI 250 GTO 1962 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-250-gto-1962-english-version?variant=48062052696321"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-MR2-YL",
+      "variant_id": 46003454574675,
+      "title": "1:64 Toyota MR2 (SW20) -- Yellow -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-mr2-sw20-yellow-inno64?variant=46003454574675"
     }
   ]
 }
