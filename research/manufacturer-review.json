@@ -2197,6 +2197,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG3873",
+      "name": "Ignition Model 1:64 Porsche RWB 993 in Matte Green",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-porsche-993-rwb-in-matte-green?variant=46888751235328",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Motorhelix",
+      "productCode": "M63475",
+      "name": "*PREORDER* MotorHelix 1:64 Nissan Skyline GT-R (R34) Customized Version in Lightning Yellow",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-skyline-gt-r-r34-customized-version-in-lightning-yellow?variant=48644459200768",
+      "vendor": "MotorHelix",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Motorhelix",
+      "productCode": "M63476",
+      "name": "*PREORDER* MotorHelix 1:64 Nissan Skyline GT-R (R34) Customized Version in Bayside Blue",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-skyline-gt-r-r34-customized-version-in-bayside-blue?variant=48644458774784",
+      "vendor": "MotorHelix",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "MGT01120-BL",
+      "name": "(Pre-Order) 1:64 1991 Ayrton Senna -- Japan GP -- #1 McLaren MP4/6 -- Mini GT MGT01120",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1991-ayrton-senna-japan-gp-1-mclaren-mp4-6-mini-gt-mgt01120?variant=42989868646483",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "KHMG285",
+      "name": "(Pre-Order) 1:64 Chevrolet Silverado Dually - Kaido Splash V1 -- Kaido House KHMG285",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-chevrolet-silverado-dually-kaido-splash-v1-kaido-house-khmg285?variant=44636965306451",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "BBR",
+      "productCode": "BBRDIE6430",
+      "name": "1:64 Pagani Utopia -- Presentation Grigio Rinascimento -- BBR BBRDIE6430",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-presentation-grigio-rinascimento-bbr-bbrdie6430?variant=42910710890579",
+      "vendor": "BBR",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -5416,6 +5488,56 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-honda-civic-type-r-fl5-js-racing-in-white?variant=48771931701504"
+    },
+    {
+      "manufacturer": "MINI GT",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "MGT01120-BL",
+      "variant_id": 46960601661696,
+      "title": "*PREORDER*MINIGT 1:64 McLaren MP4/6 #1 Ayrton Senna 1991 Japanese Grand Prix 2nd Place",
+      "variant": "Default Title",
+      "vendor": "MINI GT",
+      "url": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-mclaren-mp4-6-1-ayrton-senna-1991-japanese-grand-prix-2nd-place?variant=46960601661696"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-190E-SIL",
+      "variant_id": 46003093471315,
+      "title": "1:64 Mercedes-Benz W201 190E -- Silver -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-w201-190e-silver-inno64?variant=46003093471315"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBMIURA-01",
+      "variant_id": 68413544988755,
+      "title": "1:64 Lamborghini Miura GT LB-Silhouette WORKS  -- #58 White -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-miura-gt-lb-silhouette-works-58-white-inno64?variant=68413544988755"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RX7MM-01",
+      "variant_id": 44761204064339,
+      "title": "(Pre-Order) 1:64 Mad Mike -- MADBUL Gen8 - Mazda RX7 (FD3S) -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mad-mike-madbul-gen8-mazda-rx7-fd3s-inno64?variant=44761204064339"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RX7FDP-TIFBLU",
+      "variant_id": 45269148958803,
+      "title": "1:64 Mazda RX7 (FD3S) PANDEM -- Tiffany Blue -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-fd3s-pandem-tiffany-blue-inno64?variant=45269148958803"
     }
   ]
 }
