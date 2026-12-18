@@ -2473,6 +2473,30 @@
       "photo": null
     },
     {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-A90DP-GBLACK",
+      "name": "1:64 Toyota Supra A90 DarwinPRO -- Gloss Black -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-darwinpro-gloss-black-inno64?variant=68413540073555",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-RX7FDR-HKTCS2026",
+      "name": "1:64 Mazda RX7 FD Rocket Bunny -- Gold / Black -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-fd-rocket-bunny-gold-black-model-model?variant=68024406147155",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -5832,6 +5856,26 @@
       "variant": "Default Title",
       "vendor": "INNO64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-ae86-levin-pandem-rocket-bunny-86-gold-inno64?variant=46003488817235"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "JC64-011-OR",
+      "variant_id": 51621111955713,
+      "title": "1/64 Toyota Celica 1600GT TA22 Orange - J Collection COLLAB64",
+      "variant": "Default Title",
+      "vendor": "J Collection",
+      "url": "https://www.tarmacworks.com/products/1-64-toyota-celica-1600gt-ta22-orange-j-collection-collab64?variant=51621111955713"
+    },
+    {
+      "manufacturer": "Spark",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "64S152",
+      "variant_id": 45946643415123,
+      "title": "(Pre-Order) 1:64 1981 Le Mans 24h -- #67 Lancia Beta Montecarlo Turbo -- Spark",
+      "variant": "Default Title",
+      "vendor": "Spark Models",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1981-le-mans-24h-67-lancia-beta-montecarlo-turbo-spark?variant=45946643415123"
     }
   ]
 }
