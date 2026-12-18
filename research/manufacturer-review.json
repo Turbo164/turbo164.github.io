@@ -2498,6 +2498,78 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-066-HKS",
+      "name": "Tarmac Works 1:64 HKS Toyota GR Corolla HKS Edition",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-hks-toyota-gr-corolla-in-blue?variant=47484630008064",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG3882",
+      "name": "Ignition Model 1:64 Toyota Supra (JZA80) RZ Max Orido Edition in Red",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-toyota-supra-jza80-rz-max-orido-edition-in-red?variant=46734199521536",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "CM Model",
+      "productCode": "CM64-ZondaF-01",
+      "name": "1:64 Pagani Zonda F -- Pearl White -- CM-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-pagani-zonda-f-pearl-white-cm-model?variant=46003551174739",
+      "vendor": "CM-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "KHMG260",
+      "name": "1:64 Honda Civic (EF) Kaido Manga V1 -- Kaido House x Mini GT KHMG260",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ef-kaido-manga-v1-kaido-house-x-mini-gt-khmg260?variant=46051880730707",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-YWU8-BLACK",
+      "name": "1:64 Yangwang U8 -- Black -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-yangwang-u8-black-inno64?variant=45755455078483",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "KHMG217",
+      "name": "1:64 BMW M3 (E30) Kaido Works V1 - 7-Eleven Larry Chen -- Kaido House KHMG217",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m3-e30-kaido-works-v1-7-eleven-larry-chen-kaido-house-khmg217?variant=45915088257107",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -5876,6 +5948,46 @@
       "variant": "Default Title",
       "vendor": "Spark Models",
       "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1981-le-mans-24h-67-lancia-beta-montecarlo-turbo-spark?variant=45946643415123"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.004-E",
+      "variant_id": 46779297267969,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI 296 GTB 2021 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-296-gtb-2021-english-version?variant=46779297267969"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.005-E",
+      "variant_id": 46779118420225,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI F12 TDF 2015 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-f12-tdf-2015-english-version?variant=46779118420225"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R34TS-WHI",
+      "variant_id": 44514603237459,
+      "title": "1:64 Nissan Skyline GT-R (R34) TOP SECRET -- White -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r34-top-secret-white-inno64?variant=44514603237459"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-350ZTST-TSTOS",
+      "variant_id": 46003471941715,
+      "title": "1:64 Nissan 350Z TOP SECRET Thailand -- Gold -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-350z-top-secret-thailand-gold-inno64?variant=46003471941715"
     }
   ]
 }

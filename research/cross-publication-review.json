@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "manufacturer": "Pop Race",
+    "productCode": "PR640230",
+    "name": "1:64 McLaren F1 -- Jet Black -- Pop Race",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-black-pop-race?variant=43365349785683",
+    "corroboratingSource": "https://www.diecastmodelswholesale.com/mclaren-f1-jet-black-1-64-diecast-model-car-by-pop-race/",
+    "proofs": [
+      {
+        "manufacturer": "poprace",
+        "sku": "PR640230",
+        "model": "mclarenf1jetblack",
+        "variant": "",
+        "host": "anthonysdiecasts.com.au",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-black-pop-race?variant=43365349785683",
+        "title": "1:64 McLaren F1 -- Jet Black -- Pop Race",
+        "variant_title": "Default Title",
+        "brand": "Pop Race"
+      },
+      {
+        "manufacturer": "poprace",
+        "sku": "PR640230",
+        "model": "mclarenf1jetblack",
+        "variant": "",
+        "host": "diecastmodelswholesale.com",
+        "url": "https://www.diecastmodelswholesale.com/mclaren-f1-jet-black-1-64-diecast-model-car-by-pop-race/",
+        "title": "McLaren F1 Jet Black 1/64 Diecast Model Car by Pop Race",
+        "variant_title": "Default Title",
+        "brand": "Pop Race"
+      }
+    ],
+    "verification": "Independent exact product evidence: matching manufacturer, SKU, scale and variant",
+    "method": "cross-source-exact-v61"
+  }
+]
