@@ -2401,6 +2401,66 @@
       "photo": null
     },
     {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR013",
+      "name": "1:64 1980 GMC General -- Orange / Yellow -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-1980-gmc-general-orange-yellow-ixo-models-truck?variant=50539623284819",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-RWB930-APPLE",
+      "name": "1:64 RWB 930 (Porsche 911) -- #89 Apple Livery -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-porsche-911-89-apple-livery-inno64?variant=46397464870995",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR012",
+      "name": "1:64 1963 Peterbilt 281 -- Yellow / Red -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-1963-peterbilt-281-yellow-red-ixo-models-truck?variant=50539617648723",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-MCS-001",
+      "name": "1:64 1968 Marathon De La Route -- #19 Mazda Cosmo Sport -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-1968-marathon-de-la-route-19-mazda-cosmo-sport-model-model?variant=68024162254931",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-MX5P-ND-01",
+      "name": "1:64 Mazda MX-5 (ND) Miata PANDEM V1.0 -- White/Blue -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-mx-5-nd-miata-pandem-v1-0-white-blue-inno64?variant=46397457727571",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -5720,6 +5780,46 @@
       "variant": "Default Title",
       "vendor": "INNO64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-rz34-top-secret-gold-inno64?variant=44514604712019"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWK-RX7-08",
+      "variant_id": 48180579631360,
+      "title": "*PREORDER* INNO64 1:64 Mazda RX-7 (FD3S) LB-Super Silhouette \"Drift Games 2025\"",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-7-fd3s-lb-super-silhouette-drift-games-2025?variant=48180579631360"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-787B-18LM91",
+      "variant_id": 48180574847232,
+      "title": "*PREORDER* INNO64 1:64 Mazda 787B #18 59th 24 HR Le Mans 1991",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-787b-18-59th-24-hr-le-mans-1991-copy?variant=48180574847232"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-A80TSV12-01",
+      "variant_id": 44760971771987,
+      "title": "(Pre-Order) 1:64 Toyota Supra (A80) TOP SECRET V12 -- Gold -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-toyota-supra-a80-top-secret-v12-gold-inno64?variant=44760971771987"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-AE86P-GLD",
+      "variant_id": 46003488817235,
+      "title": "1:64 Toyota AE86 Levin Pandem Rocket Bunny -- #86 Gold -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-ae86-levin-pandem-rocket-bunny-86-gold-inno64?variant=46003488817235"
     }
   ]
 }
