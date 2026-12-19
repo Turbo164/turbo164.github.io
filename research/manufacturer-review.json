@@ -2569,6 +2569,54 @@
       "photo": null
     },
     {
+      "manufacturer": "Mini GT",
+      "productCode": "MGT01156-BL",
+      "name": "*PREORDER* MINIGT 1:64 Senna Kart #2 Ayrton Senna da Silva 1993 Masters of Paris-Bercy in Red",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-mini-gt-1-64-senna-kart-2-ayrton-senna-da-silva-1993-masters-of-paris-in-bercy?variant=47477379662080",
+      "vendor": "MINI GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Mini GT",
+      "productCode": "MGT01155-BL",
+      "name": "*PREORDER* MINIGT 1:64 Senna Kart Formula K #9 Ayrton Senna da Silva 1981 Karting World Championship in Red",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-senna-kart-formula-k-9-ayrton-senna-da-silva-1981-karting-world-championship-in-red?variant=47477425864960",
+      "vendor": "MINI GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-RX7FCP-PB",
+      "name": "1:64 Mazda RX7 (FC3S) \"Pandem Aero\" Widebody Kit -- Purple -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-fc3s-pandem-aero-widebody-kit-purple-inno64?variant=43080625389651",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-062-BL",
+      "name": "Tarmac Works 1:64 Nissan Fairlady Z S30 Widebody By Jon Sibal in Blue",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-fairlady-z-s30-widebody-by-jon-sibal-in-blue?variant=46693412307200",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -5988,6 +6036,36 @@
       "variant": "Default Title",
       "vendor": "INNO64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-350z-top-secret-thailand-gold-inno64?variant=46003471941715"
+    },
+    {
+      "manufacturer": "AUTOart",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "20636",
+      "variant_id": 46723015377152,
+      "title": "AUTOart 1:64 Porsche 911 (930) Turbo Wangan Midnight \u201cBlackbird\u201d Comic Version 1",
+      "variant": "Default Title",
+      "vendor": "AUTOart",
+      "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-64-porsche-911-930-turbo-wangan-midnight-blackbird?variant=46723015377152"
+    },
+    {
+      "manufacturer": "AUTOart",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "20685",
+      "variant_id": 46723019735296,
+      "title": "AUTOart 1:64 Nissan Fairlady Z Wangan Midnight Akuma no Z, Comic #1 Verison",
+      "variant": "Default Title",
+      "vendor": "AUTOart",
+      "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-64-nissan-fairlady-z-wangan-midnight-akuma-no-z-comic-1-verison?variant=46723019735296"
+    },
+    {
+      "manufacturer": "AUTOart",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "20686",
+      "variant_id": 46723021177088,
+      "title": "AUTOart 1:64 Nissan Fairlady Z Wangan Midnight Akuma no Z, Comic #4 Verison",
+      "variant": "Default Title",
+      "vendor": "AUTOart",
+      "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-64-nissan-fairlady-z-wangan-midnight-akuma-no-z-comic-4-verison?variant=46723021177088"
     }
   ]
 }
