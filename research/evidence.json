@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-19T14:24:36.124935+07:00",
+    "checked": "2026-12-20T04:52:15.266390+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 39
+    "v43_attempts": 40
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-19T14:24:36.124935+07:00",
+    "checked": "2026-12-20T04:52:15.266390+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 39
+    "v43_attempts": 40
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-19T14:24:36.124935+07:00",
+    "checked": "2026-12-20T04:52:15.266390+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 39
+    "v43_attempts": 40
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-19T14:24:36.124935+07:00",
+    "checked": "2026-12-20T04:52:15.266390+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 39
+    "v43_attempts": 40
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -88369,6 +88369,708 @@
     ],
     "variant_id": "43102329274451",
     "variant_sku": "MGT01008-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1984-ayrton-senna-race-of-champions-mercedes-benz-190-e-tarmac-works?variant=43053998768211": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1984 Ayrton Senna - Race of Champions - Mercedes-Benz 190 E -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053998768211",
+    "variant_sku": "T64G-047-84ROC11",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-mr2-sw20-red-inno64?variant=42994756255827": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota MR2 (SW20) -- Red -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994756255827",
+    "variant_sku": "IN64-MR2SW20-RED",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-isuzu-d-max-low-rider-metallic-green-black-bm-creations-expo?variant=42994754322515": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Isuzu D-Max Low Rider -- Metallic Green/Black -- BM Creations Expo Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994754322515",
+    "variant_sku": "64B0466",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-civic-ef-kaido-loop-spec-v1-kaidohouse-x-mini-gt-khmg198?variant=42998926901331": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Honda Civic (EF) Kaido Loop Spec V1 -- Kaido House x Mini GT KHMG198 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42998926901331",
+    "variant_sku": "KHMG198",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fl5-racing-blue-pearl-motorhelix-m65321?variant=43034790199379": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FL5) Type R Customised - Racing Blue Pearl - Motorhelix M65321 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034790199379",
+    "variant_sku": "M65321",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-holden-fj-225-special-sedan-grotto-blue-over-breton-blue-biante?variant=43019832557651": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Holden FJ-225 Special Sedan -- Grotto Blue over Breton Blue -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43019832557651",
+    "variant_sku": "B641602C",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-hiace-widebody-toyo-tires-blue-tarmac-works?variant=43053653590099": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Hiace Widebody -- Toyo Tires - Blue -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053653590099",
+    "variant_sku": "T64-038-TOYO",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-top-secret-stealth-grey-inno64?variant=42994755305555": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) TOP SECRET -- Stealth Grey -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994755305555",
+    "variant_sku": "IN64-R32TS-STGR",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-isuzu-d-max-low-rider-pink-black-bm-creations-expo?variant=42994748915795": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Isuzu D-Max Low Rider -- Pink/Black -- BM Creations Expo Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994748915795",
+    "variant_sku": "64B0422",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1991-ayrton-senna-japan-gp-1-mclaren-mp4-6-mini-gt-mgt01120?variant=42989868646483": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 1991 Ayrton Senna -- Japan GP -- #1 McLaren MP4/6 -- Mini GT MGT01120 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42989868646483",
+    "variant_sku": "MGT01120-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fl5-743-r-d-challenge-pearl-white-motorhelix-m65314?variant=43034789576787": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FL5) Type R -- R&D Challenge Pearl White -- Motorhelix M65314 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034789576787",
+    "variant_sku": "M65314",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-nurburgring-24h-54-porsche-911-gt3-r-tarmac-works?variant=43053609222227": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 N\u00fcrburgring 24h -- #54 Porsche 911 GT3 R -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053609222227",
+    "variant_sku": "T64-084-23NUR54",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1994-jtcc-fet-7-toyota-corolla-ae100-super-tourer-bm-creations-expo?variant=42994746523731": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1994 JTCC 'FET' #7 Toyota Corolla AE100 Super Tourer -- BM Creations Expo Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994746523731",
+    "variant_sku": "64B0454",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-silverado-dually-sumatran-rhino-kaido-x-mizu-x-mini-gt-khmg153?variant=42985050275923": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Silverado Dually -- Sumatran Rhino -- KAIDO MIZU Mini GT KHMG153 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42985050275923",
+    "variant_sku": "KHMG153",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fl5-271-hrc-version-pearl-white-motorhelix-m65313?variant=43034788790355": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FL5) Type R - #271 HRC Version Pearl White - Motorhelix M65313 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034788790355",
+    "variant_sku": "M65313",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-s13-silvia-vertex-blue-grey-tarmac-works?variant=43053485031507": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan S13 Silvia VERTEX -- Blue/Grey -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053485031507",
+    "variant_sku": "T64G-025-PU",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-daihatsu-charade-1991-2-door-gtti-grey-bm-creations?variant=42994745344083": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Daihatsu Charade 1991 (2 Door) Gtti -- Grey -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994745344083",
+    "variant_sku": "64B0449",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-kaido-gt-advan-kaidohouse-x-mini-gt-khmg172?variant=42985049686099": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady Z Kaido GT ADVAN -- Kaido House x Mini GT KHMG172 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42985049686099",
+    "variant_sku": "KHMG172",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fd2-super-platinum-metallic-silver-motorhelix-m65403?variant=43034787283027": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FD2) Type R -- Platinum Metallic Silver -- Motorhelix M65403 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034787283027",
+    "variant_sku": "M65403",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-s-cargo-white-tarmac-works?variant=43053483229267": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan S-Cargo -- White -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053483229267",
+    "variant_sku": "T64G-073-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-daihatsu-charade-1991-4-door-16-valve-red-bm-creations?variant=42994741248083": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Daihatsu Charade 1991 (4 Door) 16 Valve -- Red -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994741248083",
+    "variant_sku": "64B0450",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m3-e30-kaido-works-v1-orange-kaidohouse-x-mini-gt-khmg177?variant=42985049096275": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M3 (E30) Kaido Works V1 -- Orange -- Kaido House x Mini GT KHMG177 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42985049096275",
+    "variant_sku": "KHMG177",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fd2-vivid-blue-pearl-motorhelix-m65402?variant=43034786136147": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FD2) Type R -- Vivid Blue Pearl -- Motorhelix M65402 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034786136147",
+    "variant_sku": "M65402",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-pagani-utopia-rinascimento-tarmac-works?variant=43053408649299": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Pagani Utopia -- Rinascimento -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053408649299",
+    "variant_sku": "T64G-TL055-BI",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1989-rally-malaysia-57-daihatsu-charade-bm-creations-malaysia-model-show?variant=42994736365651": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1989 Rally Monte Carlo Winner  -- #57 Daihatsu Charade -- BM Creations Expo Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42994736365651",
+    "variant_sku": "64B0448",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-countach-lb-works-white-tokyo-auto-salon-mini-gt-mgt00966?variant=42985044279379": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Countach LB-WORKS White -- Tokyo Auto Salon -- Mini GT MGT00966 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42985044279379",
+    "variant_sku": "MGT00966-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fd2-championship-white-motorhelix-m65401?variant=43034784366675": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FD2) Type R -- Championship White -- Motorhelix M65401 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034784366675",
+    "variant_sku": "M65401",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1986-rallye-catalunya-4-ford-rs200-tarmac-works?variant=43053306150995": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1986 Rallye Catalunya -- #4 Ford RS200 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43053306150995",
+    "variant_sku": "T64P-001-86RC04",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a80-top-secret-gt-300-top-secret-gold-mini-gt-mgt00961?variant=42985004990547": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra (A80) Top Secret GT-300 -- Top Secret Gold -- Mini GT MGT00961 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42985004990547",
+    "variant_sku": "MGT00961-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ek9-type-r-customised-spoon-yellow-motorhelix-m65013?variant=43034826637395": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EK9) Type R Customised -- SPOON Yellow -- Motorhelix M65013 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034826637395",
+    "variant_sku": "M65013",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-nurburgring-24h-4-mercedes-amg-gt3-tarmac-works?variant=42984836923475": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 N\u00fcrburgring 24h -- #4 Mercedes-AMG GT3 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984836923475",
+    "variant_sku": "T64-062-23NUR04",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s15-top-secret-d1gp-mini-gt-mgt00714?variant=42984989622355": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia (S15) -- Top Secret D1GP -- Mini GT MGT00714 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984989622355",
+    "variant_sku": "MGT00714-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ek9-type-r-customised-spoon-white-motorhelix-m65014?variant=43034824507475": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EK9) Type R Customised -- SPOON White -- Motorhelix M65014 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034824507475",
+    "variant_sku": "M65014",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-ayhancan-guven-24-dtm-porsche-911-gt3-r-tarmac-works?variant=42984834465875": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 Ayhancan G\u00fcven -- #24 DTM Porsche 911 GT3 R -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984834465875",
+    "variant_sku": "T64-084-23DTM24",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-992-gt3-rs-white-w-green-accent-package-mini-gt-mgt00827?variant=42984926576723": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 (992) GT3 RS -- White w/Green Accent Package -- Mini GT MGT0082 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984926576723",
+    "variant_sku": "MGT00827",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ek9-type-r-mugen-championship-white-motorhelix-m65011?variant=43034821558355": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EK9) Type R Mugen -- Championship White -- Motorhelix M65011 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034821558355",
+    "variant_sku": "M65011",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-hilux-toyo-tires-tarmac-works?variant=42984830664787": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Hilux -- Toyo Tires -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984830664787",
+    "variant_sku": "T64-041-TOYO",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s15-46-d-max-racing-2023-d1-gp-mini-gt-mgt00857?variant=42984924086355": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia (S15) -- #46 D-MAX Racing 2023 D1 GP -- Mini GT MGT00857 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984924086355",
+    "variant_sku": "MGT00857-BL",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ek9-type-r-mugen-milano-red-motorhelix-m65012?variant=43034818609235": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EK9) Type R Mugen -- Milano Red -- Motorhelix M65012 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034818609235",
+    "variant_sku": "M65012",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-997-lomianki-blue-tarmac-works-porsche-911?variant=42984827191379": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 997 -- Lomianki Blue -- Tarmac Works Porsche 911 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984827191379",
+    "variant_sku": "T64-057-LO",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-virginia-raceway-80-roxy-porsche-911-gt3-r-mini-gt-mgt00872?variant=42984916615251": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 Virginia Raceway -- #80 \u201cROXY\u201d Porsche 911 GT3 R -- Mini GT MGT00872 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984916615251",
+    "variant_sku": "MGT00872-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-fl5-type-r-js-racing-motorhelix-m65316?variant=43034806616147": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (FL5) Type R -- J's Racing -- Motorhelix M65316 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034806616147",
+    "variant_sku": "M65316",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-garage-tools-set-eva-racing-purple-green-tarmac-works?variant=42984824471635": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Garage Tools Set -- EVA Racing - Purple/Green -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984824471635",
+    "variant_sku": "T64A-TL001-EVA",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr86-hks-type-r-advan-2022-tokyo-auto-salon-mini-gt-mgt00956?variant=42984911142995": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR86 HKS Type R -- ADVAN 2022 Tokyo Auto Salon -- Mini GT MGT00956 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984911142995",
+    "variant_sku": "MGT00956-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evolution-iv-4-scotia-white-motorhelix-m64003?variant=43034796195923": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IV (4) -- Scotia White -- Motorhelix M64003 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034796195923",
+    "variant_sku": "M64003",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-veilside-ffz400-orange-tarmac-works?variant=42984818933843": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady Z VeilSide FFZ400 -- Orange -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984818933843",
+    "variant_sku": "T64G-074-OR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-fiat-abarth-595-lb-works-x-abas-works-red-mini-gt-mgt00963?variant=42984885551187": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Fiat Abarth 595 LB-WORKS x Abas Works -- Red -- Mini GT MGT00963 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984885551187",
+    "variant_sku": "MGT00963-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evolution-iv-4-steel-silver-metallic-motorhelix-m64002?variant=43034792132691": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IV (4) -- Icelle Blue -- Motorhelix M64002 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034792132691",
+    "variant_sku": "M64002",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-veilside-fortune7-yellow-black-tarmac-works?variant=42984811921491": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda RX-7 VeilSide Fortune7 -- Yellow / Black -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984811921491",
+    "variant_sku": "T64G-075-YE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-veilside-combat-c-i-grey-mini-gt-mgt00971?variant=42984881389651": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) Veilside Combat C-I -- Grey -- Mini GT MGT00971 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984881389651",
+    "variant_sku": "MGT00971-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evolution-iv-4-steel-silver-metallic-motorhelix-m64001?variant=43034791215187": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IV (4) -- Silver Metallic -- Motorhelix M64001 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43034791215187",
+    "variant_sku": "M64001",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ford-rs200-white-tarmac-works?variant=42984801402963": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ford RS200 -- White -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984801402963",
+    "variant_sku": "T64P-001-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-veilside-combat-v-ii-combat-grey-mini-gt-mgt00978?variant=42984873492563": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra VeilSide Combat V-II -- Combat Grey -- Mini GT MGT00978 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984873492563",
+    "variant_sku": "MGT00978-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1999-rally-australia-winner-5-subaru-impreza-wrc99-mini-gt-mgt00986?variant=42984865300563": {
+    "checked": "2026-12-20T04:52:15.266390+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1999 Rally Australia Winner -- #5 Subaru Impreza WRC99 -- Mini GT MGT00986 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42984865300563",
+    "variant_sku": "MGT00986-L",
     "vendor": "Mini GT",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
