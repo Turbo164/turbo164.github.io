@@ -2726,6 +2726,18 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64-062-22BH91",
+      "name": "Tarmac Works 1:64 Mercedes-AMG GT3, Bathurst 12 Hour 2022, Craft-Bamboo Racing, M. Engel / D. Juncadella / K. Tse",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-amg-gt3-bathurst-12-hour-2022-craft-bamboo-racing-m-engel-d-juncadella-k-tse?variant=43539856982272",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -6177,6 +6189,26 @@
       "variant": "Default Title",
       "vendor": "Inno Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-rx34-top-secret-in-stealth-gray?variant=46762341466368"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641041BL",
+      "variant_id": 42063498051840,
+      "title": "Hobby Japan 1:64 Subaru Impreza 22B STi Version (GC8\u6539) with EJ Engine Display in Sonic Blue Mica",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-impreza-22b-sti-version-gc8%E6%94%B9-with-ej20-engine-display-in-sonic-blue-mica?variant=42063498051840"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-GR86P-YELLOW",
+      "variant_id": 46693407981824,
+      "title": "INNO64 1:64 Toyota GR86 \"PANDEM\" in Yellow",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-gr86-pandem-in-yellow?variant=46693407981824"
     }
   ]
 }
