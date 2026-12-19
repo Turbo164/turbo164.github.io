@@ -2617,6 +2617,30 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG3881",
+      "name": "Ignition Model 1:64 Nissan Skyline (R34) NISMO Omori Factory CRS",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r34-nismo-omori-factory-crs?variant=46660266852608",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG3840",
+      "name": "Ignition Model 1:64 Nissan Skyline (R34) GT-R Z-Tune in Silver",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r34-gt-r-z-tune-in-silver?variant=46660264591616",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -6066,6 +6090,16 @@
       "variant": "Default Title",
       "vendor": "AUTOart",
       "url": "https://www.modelcarshouston.com/products/preorder-autoart-1-64-nissan-fairlady-z-wangan-midnight-akuma-no-z-comic-4-verison?variant=46723021177088"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-Z34TS-SG",
+      "variant_id": 46762341466368,
+      "title": "INNO64 1:64 Nissan FAIRLADY Z (RX34) TOP SECRET in Stealth Gray",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-rx34-top-secret-in-stealth-gray?variant=46762341466368"
     }
   ]
 }
