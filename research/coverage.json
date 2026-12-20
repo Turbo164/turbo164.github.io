@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-20T04:52:15.266390+07:00",
+  "time": "2026-12-20T07:26:08.861107+07:00",
   "pilot_only": false,
   "version": "8.0",
   "catalog_master_commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "catalog_master_count": 715,
   "official_exact_candidates": 59,
   "independent_exact_candidates": 0,
-  "new_leads": 54,
+  "new_leads": 51,
   "historical_master_present": false,
-  "cumulative_count": 10151,
-  "review_candidates": 3847,
-  "elapsed_research_seconds": 1487,
+  "cumulative_count": 10202,
+  "review_candidates": 3897,
+  "elapsed_research_seconds": 1461,
   "catalog_count": 715,
-  "lead_count": 10151,
+  "lead_count": 10202,
   "sources": [
     [
       "https://www.modelcarshouston.com",
@@ -24,9 +24,9 @@
     [
       "https://www.anthonysdiecasts.com.au",
       "new manufacturer/SKU pairs",
-      31,
+      46,
       "new source listings",
-      54
+      50
     ],
     [
       "V7 research replay",
@@ -34,9 +34,10 @@
         "live exact match for publication review": 9,
         "existing catalog SKU": 291,
         "multi_or_random": 21,
-        "source unavailable": 3,
-        "pending live recheck": 16,
-        "accessory": 2
+        "source unavailable": 2,
+        "accessory": 2,
+        "exact SKU missing or ambiguous at source": 1,
+        "pending live recheck": 16
       }
     ],
     [
@@ -44,16 +45,6 @@
       "page collected",
       1,
       250
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "adaptive skip: blocked source"
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "adaptive skip: blocked source"
     ],
     [
       "Hobby Japan",
@@ -104,6 +95,16 @@
       248
     ],
     [
+      "Kaido House",
+      "collection cooling down",
+      "https://www.kaidohouse.com/collections/diecast"
+    ],
+    [
+      "Kaido House",
+      "collection cooling down",
+      "https://www.kaidohouse.com/collections/all"
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "adaptive skip: blocked source"
@@ -126,47 +127,7 @@
     [
       "wholesale",
       "new listing leads",
-      21,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      22,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      23,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      24,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      25,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      26,
+      31,
       0,
       "product links",
       46
@@ -174,34 +135,74 @@
     [
       "wholesale",
       "new listing leads",
-      27,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      28,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      29,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      30,
+      32,
       0,
       "product links",
       46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      33,
+      0,
+      "product links",
+      39
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      34,
+      0,
+      "product links",
+      42
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      35,
+      0,
+      "product links",
+      42
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      36,
+      1,
+      "product links",
+      40
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      37,
+      0,
+      "product links",
+      37
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      38,
+      0,
+      "product links",
+      40
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      39,
+      0,
+      "product links",
+      45
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      40,
+      0,
+      "product links",
+      44
     ],
     [
       "hobbysearch",
@@ -216,77 +217,57 @@
     [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      1,
       "exact listing details",
-      1999
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
+      2000
     ],
     [
       "V4.1",
       "new page inspections",
-      58,
+      51,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      56256,
+      56661,
       "exact scale/SKU matches",
-      501
+      510
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      3357
+      3380
     ],
     [
       "V4.5",
       "independent storefront searches",
-      753,
+      536,
       "wholesale SKU backlog",
-      1912,
+      1913,
       "new search records inspected",
-      753
+      536
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      235,
+      240,
       "excluded or duplicate",
-      275
+      281
     ],
     [
       "V5.0",
       "official exact variant matches",
       126,
       "errors",
-      96
+      95
     ],
     [
       "V4.8",
       "official-host candidates",
-      122,
+      121,
       "publication approved",
       0
     ],
@@ -319,7 +300,7 @@
       "historical master available",
       false,
       "combined records",
-      10151,
+      10202,
       "cross-source candidates",
       0
     ]
@@ -328,17 +309,18 @@
     "live exact match for publication review": 9,
     "existing catalog SKU": 291,
     "multi_or_random": 21,
-    "source unavailable": 3,
-    "pending live recheck": 16,
-    "accessory": 2
+    "source unavailable": 2,
+    "accessory": 2,
+    "exact SKU missing or ambiguous at source": 1,
+    "pending live recheck": 16
   },
   "publication": "no eligible additions",
-  "run_id": "50544247350",
+  "run_id": "50559167182",
   "run_attempt": "1",
   "commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-19T22:17:02.464081+00:00"
+  "report_completed_at": "2026-12-20T00:50:30.901527+00:00"
 }

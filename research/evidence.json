@@ -89074,5 +89074,660 @@
     "vendor": "Mini GT",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-porsche-911-2-8-rsr-3-psychodelic-tarmac-works?variant=42952951038035": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Porsche 911 2.8 RSR -- #3 Psychodelic -- Tarmac Works x Schuco Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42952951038035",
+    "variant_sku": "T64S-023-PSY",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r89c-blue-inno64?variant=42930846826579": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R89C World Sports Car Championship Prototype 1989 -- Blue -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930846826579",
+    "variant_sku": "IN64-R89C-BL",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-stagea-w-r34-gtr-skyline-front-magic-purple-pop-race?variant=42966142976083": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Stagea w/R34 GTR Skyline Front -- Magic Purple -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42966142976083",
+    "variant_sku": "PR640382",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-ferrari-12-cilindri-rosso-imola-red-bbr?variant=42962058870867": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Ferrari 12 Cilindri -- Rosso Imola (Red) -- BBR Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42962058870867",
+    "variant_sku": "BBRFER64033",
+    "vendor": "BBR",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/2018-ford-f-150-pickup-truck-gray-with-1992-ford-bronco-montana-livestock-association-black-and-flatbed-car-trailer-yellowstone-2018-current-tv-series-hollywood-hitch-tow-series-11-1-64-diecast-model-cars-by-greenlight/": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-kia-stinger-nsw-police-force-majorette-rescue-world?variant=42966052896851": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Kia Stinger -- NSW Police Force -- Majorette: Rescue World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42966052896851",
+    "variant_sku": "MJ78631",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-neil-mansell-transport-flatdeck-additional-trailer-dolly-highway-replicas-truck?variant=42981394251859": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Neil Mansell Flatdeck -- Extra Trailer & Dolly -- Highway Replicas Truck Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42981394251859",
+    "variant_sku": "12969",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-initial-d-legend-toyota-sprinter-trueno-ae86-autoart?variant=42930677973075": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Initial D - Legend -- Toyota Sprinter Trueno (AE86) -- AUTOart 20031 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930677973075",
+    "variant_sku": "20031",
+    "vendor": "AUTOart",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1991-le-mans-24h-winner-55-mazda-787b-motorhelix?variant=43080514732115": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1991 Le Mans 24h Winner -- #55 Mazda 787B -- Motorhelix Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43080514732115",
+    "variant_sku": "M60101",
+    "vendor": "Motorhelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2024-liam-lawson-las-vegas-gp-30-visa-cash-app-racing-bulls-spark-f1?variant=42963756286035": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2024 Liam Lawson -- Las Vegas GP -- #30 Visa Cash App Racing Bulls -- Spark Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42963756286035",
+    "variant_sku": "Y408",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-macauley-jones-spongebob-squarepants-96-camaro-authentic?variant=42980683317331": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 Macauley Jones -- Spongebob Squarepants -- #96 Camaro -- Authentic Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42980683317331",
+    "variant_sku": "ACD64C24L",
+    "vendor": "Authentic Collectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r34-top-secret-gold-inno64?variant=42930843746387": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R34) TOP SECRET -- Gold -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930843746387",
+    "variant_sku": "IN64-R34TS-GOLD",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-singer-964-porsche-911-tiffany-blue-pop-race?variant=42966141534291": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Singer 964 (Porsche 911) -- Tiffany Blue -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42966141534291",
+    "variant_sku": "PR640205",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-chevrolet-corvette-c6-r-69-yellow-black-majorette-collection-deluxe?variant=42953072672851": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Chevrolet Corvette C6 R -- #69 Yellow/Black -- Majorette: Collection Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953072672851",
+    "variant_sku": "MJ76934-C6",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-neil-mansell-transport-road-train-mack-prime-mover-highway-replicas-truck?variant=42981378326611": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Neil Mansell Transport Road Train -- Mack Prime Mover -- Highway Replicas Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42981378326611",
+    "variant_sku": "12031",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-initial-d-final-version-toyota-sprinter-trueno-ae86-autoart?variant=42930677448787": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Initial D - Final Version -- Toyota Sprinter Trueno (AE86) -- AUTOart 20036 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930677448787",
+    "variant_sku": "20036",
+    "vendor": "AUTOart",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2024-daniel-ricciardo-last-race-singapore-gp-3-vcarb-spark-f1?variant=42962072141907": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2024 Daniel Ricciardo (Last Race) -- Singapore GP -- #3 VCARB -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42962072141907",
+    "variant_sku": "Y410",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-r50-by-italdesign-xmas-christmas-special-edition-2024-inno64?variant=42930837848147": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-R50 By ITALDESIGN - Xmas Christmas Special Edition 2024 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930837848147",
+    "variant_sku": "IN64-R50-XMAS24",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-kpgc10-hakosuka-v8-coca-cola-japan-pop-race?variant=42930867241043": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (KPGC10) Hakosuka V8 -- Coca-Cola - Japan -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930867241043",
+    "variant_sku": "PR640135",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1995-honda-nsx-r-gt-red-majorette-collection-deluxe?variant=42953072509011": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1995 Honda NSX-R GT -- Red -- Majorette: Collection Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953072509011",
+    "variant_sku": "MJ78723",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-eastoes-transport-freight-semi-trailer-highway-replicas-truck?variant=42981362761811": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Eastoe's Transport -- Freight Semi Trailer -- Highway Replicas Truck Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42981362761811",
+    "variant_sku": "12032",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2024-max-verstappen-brazilian-gp-winner-1-red-bull-rb20-spark-f1?variant=42962070011987": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2024 Max Verstappen -- Brazilian GP Winner -- #1 Red Bull RB20 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42962070011987",
+    "variant_sku": "Y411",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-group-a-test-car-1989-inno64?variant=42930833522771": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) -- Group A Test Car 1989 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930833522771",
+    "variant_sku": "IN64-R32-89TC",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-aston-martin-dbx-707-cosmos-orange-pop-race?variant=42930861801555": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Aston Martin DBX 707 -- Cosmos Orange -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930861801555",
+    "variant_sku": "PR640148",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-930-turbo-silver-majorette-collection-deluxe?variant=43172719951955": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Porsche 911 (930) Turbo -- Silver -- Majorette: Collection Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43172719951955",
+    "variant_sku": "MJ78709",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-lm-limited-blue-inno64?variant=42930832474195": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) LM Limited -- Light Blue -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930832474195",
+    "variant_sku": "IN64-R33-LMLTD",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-yaris-pandem-rocket-bunny-red-eva-rt-type-08-pop-race?variant=42930860392531": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Yaris Pandem Rocket Bunny -- Red EVA RT Type-08 -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930860392531",
+    "variant_sku": "PR640126",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1965-shelby-mustang-gt350-white-w-blue-stripes-majorette-collection-deluxe?variant=43172719919187": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1965 Shelby Mustang GT350 -- White w/Blue Stripes -- Majorette: Collection Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43172719919187",
+    "variant_sku": "MJ78693",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-singer-964-porsche-911-silver-w-blue-orange-stripes-pop-race?variant=42930858754131": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Singer 964 \"Porsche 911\" -- Silver w/Blue/Orange Stripes -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930858754131",
+    "variant_sku": "PR640188",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1955-chevrolet-bel-air-blue-white-majorette-collection-deluxe?variant=43172719820883": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1955 Chevrolet Bel Air -- Blue/White -- Majorette: Collection Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43172719820883",
+    "variant_sku": "MJ78679",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-kanjozoku-grey-black-pop-race?variant=42930857214035": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic EG6 Pandem -- Kanjozoku Grey/Black -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930857214035",
+    "variant_sku": "PR640163",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-gmc-hummer-ev-green-majorette-showroom-deluxe?variant=42953065529427": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 GMC Hummer EV -- Green -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953065529427",
+    "variant_sku": "MJ77443-GMC",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-darwin-pro-66g-wbk-1087x-lion-dance-pop-race?variant=42930849579091": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra GR A90 DarwinPRO 66G WBK -- 1087X Lion Dance -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930849579091",
+    "variant_sku": "PR640285",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bugatti-chiron-pur-sport-39-white-majorette-showroom-deluxe?variant=42953065201747": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bugatti Chiron Pur Sport -- #39 White -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953065201747",
+    "variant_sku": "MJ77443-BUG",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-corvette-c7-green-majorette-showroom-deluxe?variant=42953064874067": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Corvette C7 -- Green -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953064874067",
+    "variant_sku": "MJ77443-C7",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-sian-fkp-37-purple-majorette-showroom-deluxe?variant=42953064742995": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Si\u00e1n FKP 37 -- Purple -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953064742995",
+    "variant_sku": "MJ77443-SIAN",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-tacoma-trd-pro-grey-majorette-showroom-deluxe?variant=42953064415315": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Tacoma TRD Pro -- Grey -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953064415315",
+    "variant_sku": "MJ77443-TRD",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ford-mustang-dark-horse-blue-majorette-showroom-deluxe?variant=42953062547539": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ford Mustang Dark Horse -- Blue -- Majorette: Showroom Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953062547539",
+    "variant_sku": "MJ77443-FORD",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-z-light-blue-majorette-jdm-legends-tune-ups?variant=42953060745299": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Z -- Light Blue -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953060745299",
+    "variant_sku": "MJ77351-Z",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-castrol-dark-green-majorette-jdm-legends-tune-ups?variant=42953060384851": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 -- Castrol Dark Green -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953060384851",
+    "variant_sku": "MJ77351-S2000",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-ek9-yellow-majorette-jdm-legends-tune-ups?variant=42953060253779": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic Type R EK9 -- Yellow -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953060253779",
+    "variant_sku": "MJ77351-EK9",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s15-spec-r-aero-gold-majorette-jdm-legends-tune-ups?variant=42953057697875": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia S15 Spec R Aero -- Gold -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953057697875",
+    "variant_sku": "MJ77351-S15",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r34-skyline-gt-r-purple-majorette-jdm-legends-tune-ups?variant=42953055764563": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R34 Skyline GT-R -- Purple -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953055764563",
+    "variant_sku": "MJ77351-R34",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-jza80-blue-green-majorette-jdm-legends-tune-ups?variant=42953026633811": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra JZA80 -- Blue/Green -- Majorette: JDM Legends Tune Ups Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953026633811",
+    "variant_sku": "MJ77351-JZA80",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r34-skyline-gt-r-yellow-majorette-jdm-legends?variant=42953023848531": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R34 Skyline GT-R -- Yellow -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953023848531",
+    "variant_sku": "MJ77252-R34",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-jza80-dark-blue-majorette-jdm-legends?variant=42953020801107": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra JZA80 -- Dark Blue -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953020801107",
+    "variant_sku": "MJ77252-JZA80",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-century-metallic-grey-majorette-jdm-legends?variant=42953018769491": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Century -- Metallic Grey -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953018769491",
+    "variant_sku": "MJ77252-CEN",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-orange-majorette-jdm-legends?variant=42953018114131": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 -- Orange -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953018114131",
+    "variant_sku": "MJ77252-S2000",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evolution-9-red-majorette-jdm-legends?variant=42953016049747": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution 9 -- Red -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953016049747",
+    "variant_sku": "MJ77252-EVO",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s15-spec-r-aero-black-majorette-jdm-legends?variant=42953012019283": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia S15 Spec R Aero -- Black -- Majorette: JDM Legends Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953012019283",
+    "variant_sku": "MJ77252-S15",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1985-chevrolet-camaro-dark-blue-majorette-collection-deluxe?variant=42953071362131": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1985 Chevrolet Camaro -- Dark Blue -- Majorette: Collection Deluxe Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42953071362131",
+    "variant_sku": "MJ76934-CAM",
+    "vendor": "Majorette",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
   }
 }

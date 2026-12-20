@@ -20301,5 +20301,40 @@
     "checked": "2026-12-20T04:52:15.266390+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|JC64-010-BL": {
+    "checked": "2026-12-20T07:26:08.861107+07:00",
+    "hits": [
+      {
+        "available": true,
+        "body": "<p><span style=\"color: #ff8000;\"><strong>Chase Version will replace normal version in random order</strong></span></p>\n<p>1/64 scale die-cast</p>\n<p>Limited production run and will never be produced again</p>\n<p>Detailed rims &amp; rubber wheels</p>\n<p>Free rolling wheels</p>\n<p>Paper box <span> packaging</span></p>\n<p>Fully licensed product</p>",
+        "compare_at_price_max": "0.00",
+        "compare_at_price_min": "0.00",
+        "handle": "j-collection-1-64-nissan-skyline-2000gt-r-kpgc110-blue-metallic-collab64",
+        "id": 9117838016769,
+        "image": "https://cdn.shopify.com/s/files/1/0762/0201/files/JC64-010-BL_M01.jpg?v=1776071670",
+        "price": "9.90",
+        "price_max": "9.90",
+        "price_min": "9.90",
+        "tags": [
+          "1/64",
+          "COLLAB64",
+          "New Release"
+        ],
+        "title": "J Collection 1/64 Nissan Skyline 2000GT-R KPGC110 Blue Metallic - COLLAB64",
+        "type": "1/64 Diecast",
+        "url": "/products/j-collection-1-64-nissan-skyline-2000gt-r-kpgc110-blue-metallic-collab64?_pos=1&_psq=JC64-010-BL&_psid=82fbb46a0&_ss=e",
+        "variants": [],
+        "vendor": "J Collection",
+        "featured_image": {
+          "alt": "J Collection 1/64 Nissan Skyline 2000GT-R KPGC110 Blue Metallic - COLLAB64",
+          "aspect_ratio": 1.5,
+          "height": 2908,
+          "url": "https://cdn.shopify.com/s/files/1/0762/0201/files/JC64-010-BL_M01.jpg?v=1776071670",
+          "width": 4362
+        }
+      }
+    ],
+    "status": "official discovery only; exact variant verification pending"
   }
 }

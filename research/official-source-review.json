@@ -4871,6 +4871,110 @@
   },
   {
     "manufacturer": "Tarmac Works",
+    "productCode": "T64G-061-HKS",
+    "name": "1:64 Nissan Skyline (R32) Widebody -- HKS -- Tarmac Works x Tarmac Cards",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r32-widebody-hks-tarmac-works-x-tarmac-cards?variant=44565012086867",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "CM Model",
+    "productCode": "CM64-GTD-PD02",
+    "name": "1:64 Ford Mustang GTD -- Police Car -- CM-Model",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ford-mustang-gtd-police-car-cm-model?variant=46003528990803",
+    "vendor": "CM-Model",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Model Model",
+    "productCode": "MM64-RWB930-003",
+    "name": "1:64 RWB 930 (Porsche 911) -- Purple w/White Stripe -- Model-Model",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-purple-w-white-stripe-model-model?variant=46003591184467",
+    "vendor": "Model-Model",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
+    "productCode": "JC64-010-BL",
+    "name": "1:64 Nissan Skyline 2000GT-R (KPGC110) -- Blue -- Tarmac Works x J Collection",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-2000gt-r-kpgc110-blue-metallic-tarmac-works-x-j-collection?variant=44565009563731",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Kyosho",
+    "productCode": "07133LA",
+    "name": "(Pre-Order) 1:64 Initial D - Toyota Sprinter Trueno (AE86) -- Kyosho 07133LA",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-initial-d-toyota-sprinter-trueno-ae86-kyosho-07133la?variant=46307034398803",
+    "vendor": "Kyosho",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "preorder",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
     "productCode": "T64G-088-BL",
     "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
     "variant": "Default Title",
@@ -6205,22 +6309,6 @@
     "release_hint": "unconfirmed",
     "edition_hint": "unconfirmed",
     "review_flags": [
-      "release status requires evidence",
-      "edition requires evidence",
-      "exact catalog variant and car make require final review"
-    ]
-  },
-  {
-    "manufacturer": "Tarmac Works",
-    "productCode": "T64G-061-HKS",
-    "name": "1/64 Nissan Skyline (R32) Widebody HKS with Tarmac Cards Combo Set - Designed by Jon Sibal - Tarmac Works GLOBAL64",
-    "variant": "Default Title",
-    "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-skyline-r32-widebody-hks-with-tarmac-cards-combo-set-tarmac-works-global64?variant=48503777558785",
-    "official_source_host": true,
-    "release_hint": "unconfirmed",
-    "edition_hint": "unconfirmed",
-    "review_flags": [
-      "possible combination product",
       "release status requires evidence",
       "edition requires evidence",
       "exact catalog variant and car make require final review"

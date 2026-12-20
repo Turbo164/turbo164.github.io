@@ -2822,6 +2822,66 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-061-HKS",
+      "name": "1:64 Nissan Skyline (R32) Widebody -- HKS -- Tarmac Works x Tarmac Cards",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r32-widebody-hks-tarmac-works-x-tarmac-cards?variant=44565012086867",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "CM Model",
+      "productCode": "CM64-GTD-PD02",
+      "name": "1:64 Ford Mustang GTD -- Police Car -- CM-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-ford-mustang-gtd-police-car-cm-model?variant=46003528990803",
+      "vendor": "CM-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Model Model",
+      "productCode": "MM64-RWB930-003",
+      "name": "1:64 RWB 930 (Porsche 911) -- Purple w/White Stripe -- Model-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-930-purple-w-white-stripe-model-model?variant=46003591184467",
+      "vendor": "Model-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "JC64-010-BL",
+      "name": "1:64 Nissan Skyline 2000GT-R (KPGC110) -- Blue -- Tarmac Works x J Collection",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-2000gt-r-kpgc110-blue-metallic-tarmac-works-x-j-collection?variant=44565009563731",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Kyosho",
+      "productCode": "07133LA",
+      "name": "(Pre-Order) 1:64 Initial D - Toyota Sprinter Trueno (AE86) -- Kyosho 07133LA",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-initial-d-toyota-sprinter-trueno-ae86-kyosho-07133la?variant=46307034398803",
+      "vendor": "Kyosho",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -3442,13 +3502,6 @@
       "name": "1/64 Mitsubishi Lancer RS Evolution White - Tarmac Works GLOBAL64",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/tarmac-works-1-64-mitsubishi-lancer-rs-evolution-white-global64?variant=45716427079937"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-061-HKS",
-      "name": "1/64 Nissan Skyline (R32) Widebody HKS with Tarmac Cards Combo Set - Designed by Jon Sibal - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-nissan-skyline-r32-widebody-hks-with-tarmac-cards-combo-set-tarmac-works-global64?variant=48503777558785"
     },
     {
       "manufacturer": "Tarmac Works",
@@ -6313,6 +6366,66 @@
       "variant": "Default Title",
       "vendor": "Ignition Model",
       "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-skyline-r34-gtr-mines-millennium-jade-ignition-model-ig4093?variant=68032302547027"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64G-080-TE3005",
+      "variant_id": 45689447252051,
+      "title": "1:64 Toyota Soarer Vertex Ridge TE3005 -- Metallic Red -- Tarmac Works x Cards",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-soarer-vertex-ridge-te3005-metallic-red-tarmac-works-x-cards?variant=45689447252051"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4274",
+      "variant_id": 68032305070163,
+      "title": "(Pre-Order) 1:64 NISMO 400R (Nissan Skyline R33 GTR) -- Purple Metallic -- Ignition Model IG4274",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nismo-400r-nissan-skyline-r33-gtr-purple-metallic-ignition-model-ig4274?variant=68032305070163"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R32-89TC",
+      "variant_id": 43786825400576,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R32) (R32) Gr.A Test Car 1989",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r32-r32-gr-a-test-car-1989?variant=43786825400576"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4271",
+      "variant_id": 68032303759443,
+      "title": "(Pre-Order) 1:64 NISMO 400R (Nissan Skyline R33 GTR) -- Red -- Ignition Model IG4271",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nismo-400r-nissan-skyline-r33-gtr-red-ignition-model-ig4271?variant=68032303759443"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWK-AZ1-01",
+      "variant_id": 45755607679059,
+      "title": "1:64 Mazda AZ-1 Liberty Walk LB40 -- #56 PILOT Blue -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-az-1-liberty-walk-lb40-56-pilot-blue-inno64?variant=45755607679059"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-S2000JS-MAOU",
+      "variant_id": 44514711601235,
+      "title": "1:64 Honda S2000 J's Racing (AP1) -- MAOU -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-js-racing-ap1-maou-inno64?variant=44514711601235"
     }
   ]
 }
