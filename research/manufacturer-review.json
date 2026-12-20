@@ -3146,6 +3146,42 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64T-TL001-MU",
+      "name": "Tarmac Works 1:64 Mitsubishi Fuso Super Great Honda Racing Team Mugen",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mitsubishi-fuso-super-great-honda-racing-team-mugen?variant=45946603700480",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "MGT00756",
+      "name": "1:64 Nissan Z GT500 -- #23 \"MOTUL Z\" NISMO 2023 Super GT Series -- Mini GT",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-z-gt500-23-motul-z-nismo-2023-super-gt-series-mini-gt?variant=42377339666515",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640199",
+      "name": "1:64 Nissan Skyline GT-R (KPGC110) Kenmeri -- V8 Drift Car ADVAN -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-kpgc110-kenmeri-v8-drift-car-advan-pop-race?variant=42472343634003",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -6736,6 +6772,46 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-carrera-rsr-3-0-911-martini-para64?variant=44041321611347"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R34-STS02W",
+      "variant_id": 46117881118976,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R34) #3 \"ENDLESS ADVAN\"  Super Taikyu Series 2002 Winner",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r34-3-endless-advan-super-taikyu-series-2002-winner?variant=46117881118976"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.002-E",
+      "variant_id": 46089144271105,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI MONZA SP2 2018 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-monza-sp2-2018-english-version?variant=46089144271105"
+    },
+    {
+      "manufacturer": "Centauria / IXO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IXC.FSD.FE.001-E",
+      "variant_id": 45998933016833,
+      "title": "CENTAURIA x IXO COLLECTIONS FERRARI GT 1:64 Magazine ASIA EDITION - FERRARI DAYTONA SP3 2021 (English Version)",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.tarmacworks.com/products/centauria-x-ixo-collections-ferrari-gt-1-64-magazine-asia-edition-ferrari-daytona-sp3-2021-english-version?variant=45998933016833"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RX3-MTN",
+      "variant_id": 46394482065664,
+      "title": "INNO64 1:64 Mazda RX-3 Savanna LBWK \"MARTINI RACING\"",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-martini-racing?variant=46394482065664"
     }
   ]
 }
