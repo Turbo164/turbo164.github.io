@@ -5142,16 +5142,21 @@
     ]
   },
   {
-    "manufacturer": "Tarmac Works",
-    "productCode": "T64G-088-BL",
-    "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+    "manufacturer": "INNO64",
+    "productCode": "IN64-RX7MM-01",
+    "name": "(Pre-Order) 1:64 Mad Mike -- MADBUL Gen8 - Mazda RX7 (FD3S) -- INNO64",
     "variant": "Default Title",
-    "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
-    "official_source_host": true,
-    "release_hint": "unconfirmed",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-mad-mike-madbul-gen8-mazda-rx7-fd3s-inno64?variant=44761204064339",
+    "vendor": "INNO64",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "preorder",
     "edition_hint": "unconfirmed",
     "review_flags": [
-      "release status requires evidence",
+      "official manufacturer product evidence missing",
       "edition requires evidence",
       "exact catalog variant and car make require final review"
     ]
@@ -5162,6 +5167,107 @@
     "name": "1/64 URAS Skyline ER34 Blue (Blister) - Tarmac Works GLOBAL64",
     "variant": "Default Title",
     "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-blister-tarmac-works-global64?variant=51279823012097",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": true,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "INNO64",
+    "productCode": "IN64-FL5JS-WHI",
+    "name": "(Pre-Order) 1:64 Honda Civic (FL5) J'S Racing -- White -- INNO64",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-honda-civic-fl5-js-racing-white-inno64?variant=44760756256851",
+    "vendor": "INNO64",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "preorder",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
+    "productCode": "T64G-023-EVA02-B",
+    "name": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": true,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "INNO64",
+    "productCode": "IN64-787B-18LM91",
+    "name": "(Pre-Order) 1:64 1991 Le Mans 24h -- #18 Mazda 787B -- INNO64",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1991-le-mans-24h-18-mazda-787b-inno64?variant=44255015534675",
+    "vendor": "INNO64",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "preorder",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Mini GT",
+    "productCode": "MGT00874-BL",
+    "name": "MINI GT x Mizu Diecast 1:64 Lincoln Capri Hot Rod 1954 \u201cShadow Puppet\u201d Limited Edition",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.modelcarshouston.com/products/preorder-mini-gt-x-mizu-diecast-1-64-lincoln-capri-hot-rod-1954-shadow-puppet-limited-edition?variant=46049887420672",
+    "vendor": "MINI GT",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
+    "productCode": "T64G-088-BL",
+    "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?variant=51279834185985",
     "official_source_host": true,
     "release_hint": "unconfirmed",
     "edition_hint": "unconfirmed",
@@ -5192,21 +5298,6 @@
     "name": "1/64 LB-KAIDO WORKS R32 Skyline Buzz Lightyear Set with Display Base and Keychain",
     "variant": "Default Title",
     "sourceUrl": "https://www.tarmacworks.com/products/1-64-lb-kaido-works-r32-skyline-buzz-lightyear-set-with-display-base-and-keychain?variant=51279497429249",
-    "official_source_host": true,
-    "release_hint": "unconfirmed",
-    "edition_hint": "unconfirmed",
-    "review_flags": [
-      "release status requires evidence",
-      "edition requires evidence",
-      "exact catalog variant and car make require final review"
-    ]
-  },
-  {
-    "manufacturer": "Tarmac Works",
-    "productCode": "T64G-023-EVA02-B",
-    "name": "1/64 EVA RT PRODUCTION MODEL-02 S15 - Tarmac Works GLOBAL64 (Blister)",
-    "variant": "Default Title",
-    "sourceUrl": "https://www.tarmacworks.com/products/1-64-eva-rt-production-model-02-s15-tarmac-works-global64-blister-tarmac-works-global64-blister?variant=51012908777729",
     "official_source_host": true,
     "release_hint": "unconfirmed",
     "edition_hint": "unconfirmed",
