@@ -3206,6 +3206,18 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-TL089-RE",
+      "name": "1/64 Kimera EVO37 Red - Tarmac Works GLOBAL64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-tarmac-works-global64?variant=51622206177537",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -3917,13 +3929,6 @@
       "name": "1/64 Kimera EVO37 Red (Blister) - Tarmac Works GLOBAL64",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-blister-tarmac-works-global64?variant=51622197461249"
-    },
-    {
-      "manufacturer": "Tarmac Works",
-      "productCode": "T64G-TL089-RE",
-      "name": "1/64 Kimera EVO37 Red - Tarmac Works GLOBAL64",
-      "variant": "Default Title",
-      "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-tarmac-works-global64?variant=51622206177537"
     }
   ],
   "excluded": [
@@ -6836,6 +6841,66 @@
       "variant": "Default Title",
       "vendor": "Inno Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-martini-racing?variant=46394482065664"
+    },
+    {
+      "manufacturer": "Motorhelix",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "M63422B",
+      "variant_id": 46187115610368,
+      "title": "MotorHelix 1:64 Nissan Skyline GT-R R34 (NISMO) CRS Version in Gun Metallic",
+      "variant": "Default Title",
+      "vendor": "MotorHelix",
+      "url": "https://www.modelcarshouston.com/products/motorhelix-1-64-nissan-skyline-gt-r-r34-nismo-crs-version-in-gun-metallic?variant=46187115610368"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "JC64-012-MJ",
+      "variant_id": 51621099798785,
+      "title": "1/64 Nissan Skyline GT-R R34 Millenium Jade - J Collection COLLAB64",
+      "variant": "Default Title",
+      "vendor": "J Collection",
+      "url": "https://www.tarmacworks.com/products/1-64-nissan-skyline-gt-r-r34-millenium-jade-j-collection-collab64?variant=51621099798785"
+    },
+    {
+      "manufacturer": "Motorhelix",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "M63421",
+      "variant_id": 46187113808128,
+      "title": "MotorHelix 1:64 Nissan Skyline GT-R R34 (NISMO) Customized in Dark Green",
+      "variant": "Default Title",
+      "vendor": "MotorHelix",
+      "url": "https://www.modelcarshouston.com/products/motorhelix-1-64-nissan-skyline-gt-r-r34-nismo-customized-in-dark-green?variant=46187113808128"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "T64S-019-84LM47",
+      "variant_id": 51621092262145,
+      "title": "1/64 Porsche 956 Le Mans 1984 #47 - Schuco x Tarmac Works COLLAB64",
+      "variant": "Default Title",
+      "vendor": "Schuco",
+      "url": "https://www.tarmacworks.com/products/1-64-porsche-956-le-mans-1984-47-schuco-x-tarmac-works-collab64?variant=51621092262145"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64S-019-84LM47",
+      "variant_id": 46693416698112,
+      "title": "*PREORDER* Tarmac Works 1:64 Porsche 956 Le Mans 1984 #47",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-956-le-mans-1984-47?variant=46693416698112"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "T64S-022-MG",
+      "variant_id": 51621093146881,
+      "title": "1/64 Porsche 718 Cayman GT4 RS Mint Green - Schuco x Tarmac Works COLLAB64",
+      "variant": "Default Title",
+      "vendor": "Schuco",
+      "url": "https://www.tarmacworks.com/products/1-64-porsche-718-cayman-gt4-rs-mint-green-schuco-x-tarmac-works-collab64?variant=51621093146881"
     }
   ]
 }
