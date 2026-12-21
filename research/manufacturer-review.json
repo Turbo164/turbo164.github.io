@@ -3217,6 +3217,18 @@
       "photo": null
     },
     {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR026",
+      "name": "1:64 1976 Kenworth K100 Aerodyne -- Tan / Green -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-1976-kenworth-k100-aerodyne-tan-green-ixo-models-truck?variant=68421391122515",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -3929,6 +3941,20 @@
       "name": "1/64 Kimera EVO37 Red (Blister) - Tarmac Works GLOBAL64",
       "variant": "Default Title",
       "sourceUrl": "https://www.tarmacworks.com/products/1-64-kimera-evo37-red-blister-tarmac-works-global64?variant=51622197461249"
+    },
+    {
+      "manufacturer": "Auto World",
+      "productCode": "AW64542B",
+      "name": "\"PRE-ORDER Auto World Premium 2026 Release 2 Set B (6-Car Sealed Case) 1:64 Diecast (DUE JANUARY 2027)",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-2-set-b-6-car-sealed-case-1-64-diecast-due-january-2027?variant=50091791122622"
+    },
+    {
+      "manufacturer": "Auto World",
+      "productCode": "AW64542A",
+      "name": "\"PRE-ORDER Auto World Premium 2026 Release 2 Set A (6-Car Sealed Case) 1:64 Diecast (DUE JANUARY 2027)",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-2-set-a-6-car-sealed-case-1-64-diecast-due-january-2027?variant=50091733516478"
     }
   ],
   "excluded": [
@@ -6901,6 +6927,36 @@
       "variant": "Default Title",
       "vendor": "Schuco",
       "url": "https://www.tarmacworks.com/products/1-64-porsche-718-cayman-gt4-rs-mint-green-schuco-x-tarmac-works-collab64?variant=51621093146881"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R50-BLK",
+      "variant_id": 46117913002240,
+      "title": "INNO64 1:64 Nissan GT-R50 by ITALDESIGN in Black",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gtr50-by-italdesign-in-black?variant=46117913002240"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKF40-CHB",
+      "variant_id": 45804797231360,
+      "title": "INNO64 1:64 Ferrari F40 Liberty Walk in Chrome Black",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-f40-liberty-walk-in-chrome-black?variant=45804797231360"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64-106-WH",
+      "variant_id": 45987848650835,
+      "title": "1:64 McLaren 720S LB-WORKS -- White/Black -- Tarmac Works x CM-Model",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-720s-lb-works-white-black-tarmac-works-x-cm-model?variant=45987848650835"
     }
   ]
 }

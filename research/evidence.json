@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-21T23:34:51.942067+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 42
+    "v43_attempts": 43
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-21T23:34:51.942067+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 42
+    "v43_attempts": 43
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-21T23:34:51.942067+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 42
+    "v43_attempts": 43
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-21T23:34:51.942067+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 42
+    "v43_attempts": 43
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -93983,6 +93983,435 @@
     "variant_id": "42567550566483",
     "variant_sku": "T64R-TL054-RE",
     "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-2-set-b-6-car-sealed-case-1-64-diecast-due-january-2027?variant=50091791122622": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "\"PRE-ORDER Auto World Premium 2026 Release 2 Set B (6-Car Sealed Case) 1:64 Diecast (DUE JANUARY 2027) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "50091791122622",
+    "variant_sku": "AW64542B",
+    "vendor": "AutoWorld",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-r-r35-top-secret-white-tokyo-auto-salon-2021-inno64?variant=42472359198803": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-R (R35) TOP SECRET -- White Tokyo Auto Salon 2021 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472359198803",
+    "variant_sku": "IN64-R35TS-TAS2021",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-kpgc110-kenmeri-v8-drift-car-advan-pop-race?variant=42472343634003": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (KPGC110) Kenmeri -- V8 Drift Car ADVAN -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472343634003",
+    "variant_sku": "PR640199",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1908-chevrolet-camaro-iroc-z-maroon-red-maisto?variant=42510066090067": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1980 Chevrolet Camaro Iroc-Z -- Maroon Red -- Maisto Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42510066090067",
+    "variant_sku": "15044-23065",
+    "vendor": "Maisto",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-carrera-rs-2-7-grand-prix-white-w-blue-stripes-mini-gt-mgt00715?variant=42515970130003": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 Carrera RS 2.7 -- White w/Blue Stripes -- Mini GT MGT00715 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515970130003",
+    "variant_sku": "MGT00715-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-carrera-rsr-3-0-jagermeister-para64?variant=42539095195731": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Porsche 911 Carrera RSR 3.0 -- Jagermeister -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539095195731",
+    "variant_sku": "PA-55793",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hanful-purple-holden-hq-monaro-oz-wheels-fsd?variant=42531110027347": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 HANFUL - Purple -- Holden HQ Monaro -- Oz Wheels FSD Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42531110027347",
+    "variant_sku": "OZ64-2HanfulFSD",
+    "vendor": "Oz Wheels",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-holden-vy-ss-commodore-hothouse-green-biante?variant=42490357514323": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Holden VY SS Commodore -- Hothouse Green -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42490357514323",
+    "variant_sku": "B641101A",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1976-cadillac-eldorado-convertible-black-gold-california-lowriders?variant=42539122065491": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1976 Cadillac Eldorado Convertible -- Black / Gold -- California Lowriders Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539122065491",
+    "variant_sku": "GL63070-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mad-max-twin-set-big-bopper-march-hare-ford-xb-falcon-ace-models?variant=43237317115987": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mad Max Twin Set - Big Bopper/March Hare -- Ford XA/XB Falcon -- Ace Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "43237317115987",
+    "variant_sku": "ACE-MM4",
+    "vendor": "ACE Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.autoworldstore.com/products/pre-order-auto-world-premium-2026-release-2-set-a-6-car-sealed-case-1-64-diecast-due-january-2027?variant=50091733516478": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "\"PRE-ORDER Auto World Premium 2026 Release 2 Set A (6-Car Sealed Case) 1:64 Diecast (DUE JANUARY 2027) Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "50091733516478",
+    "variant_sku": "AW64542A",
+    "vendor": "AutoWorld",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-r50-by-italdesign-black-inno64?variant=42472356479059": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-R50 By ITALDESIGN -- Black -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472356479059",
+    "variant_sku": "IN64-R50-BLK",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r33-gt-r-nismo-400r-white-pop-race?variant=42472339374163": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R33 Skyline GTR NISMO 400R -- White -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472339374163",
+    "variant_sku": "PR640052",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-lb-super-silhouette-s15-silvia-lb-kuma-mini-gt-mgt00743?variant=42515974062163": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan LB-Super Silhouette S15 Silvia -- LB KUMA -- Mini GT MGT00743 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515974062163",
+    "variant_sku": "MGT00743-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hanful-castrol-holden-hq-monaro-oz-wheels-fsd?variant=42531107438675": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 HANFUL - Castrol -- Holden HQ Monaro -- Oz Wheels FSD Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42531107438675",
+    "variant_sku": "OZ64-2CstrlHanfulFSD",
+    "vendor": "Oz Wheels",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1973-ford-thunderbird-red-california-lowriders?variant=42539121606739": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 Ford Thunderbird -- Red -- California Lowriders Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539121606739",
+    "variant_sku": "GL63070-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ferrari-f40-lbwk-liberty-walk-chrome-black-inno64?variant=42472352383059": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ferrari F40 LBWK Liberty Walk -- Chrome Black -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472352383059",
+    "variant_sku": "IN64-LBWKF40-CHB",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-v1-5-14-jaccs-pop-race?variant=42472335999059": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic EG6 Pandem v1.5 -- #14 JACCS -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472335999059",
+    "variant_sku": "PR640128",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr86-lb-nation-white-black-mini-gt-mgt00769-1?variant=42515979305043": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR86 LB-Nation -- White/Black -- Mini GT MGT00769 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515979305043",
+    "variant_sku": "MGT00769-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hanful-oz-wheels-wrap-holden-hq-monaro-oz-wheels-fsd?variant=42531107176531": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 HANFUL - Oz Wheels Wrap -- Holden HQ Monaro -- Oz Wheels FSD Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42531107176531",
+    "variant_sku": "OZ64-2OzwHanfulFSD",
+    "vendor": "Oz Wheels",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1964-chevrolet-bel-air-dark-grey-metallic-silver-california-lowriders?variant=42539120853075": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1964 Chevrolet Bel Air -- Dark Grey Metallic / Silver -- California Lowriders Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539120853075",
+    "variant_sku": "GL63070-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-c210-bosozoku-style-purple-chrome-silver-pop-race?variant=42472327708755": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline C210 - Bosozoku Style -- Purple Chrome/Silver -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42472327708755",
+    "variant_sku": "PR640107",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2023-daytona-24hr-83-lamborghini-huracan-gt3-evo2-mini-gt-mgt00772?variant=42515985989715": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2023 Daytona 24Hr -- #83 Lamborghini Hurac\u00e1n GT3 EVO2 -- Mini GT MGT00772 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515985989715",
+    "variant_sku": "MGT00772-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1963-chevrolet-impala-ss-convertible-bronze-metallic-california-lowriders?variant=42539119607891": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1963 Chevrolet Impala SS Convertible -- Bronze Metallic -- California Lowriders Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539119607891",
+    "variant_sku": "GL63070-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m3-m-performance-touring-alpine-white-mini-gt-mgt00776?variant=42515997261907": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M3 M Performance Touring -- Alpine White -- Mini GT MGT00776 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515997261907",
+    "variant_sku": "MGT00776-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1946-ford-fordor-super-deluxe-purple-black-california-lowriders?variant=42539118657619": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1946 Ford Fordor Super Deluxe -- Purple / Black -- California Lowriders Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42539118657619",
+    "variant_sku": "GL63070-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-sterrato-verde-gea-matt-mini-gt-mgt00779?variant=42516028424275": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Hurac\u00e1n Sterrato -- Verde Gea Matt -- Mini GT MGT00779 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42516028424275",
+    "variant_sku": "MGT00779-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-svj-63-roadster-nero-aldebaran-mini-gt-mgt00803?variant=42516030160979": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador SVJ 63 Roadster -- Nero Aldebaran -- Mini GT MGT00803 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42516030160979",
+    "variant_sku": "MGT00803-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr86-larry-chens-hks-turbocharged-gr86-mini-gt-mgt00820?variant=42516031864915": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR86 -- Larry Chen's HKS Turbocharged GR86 -- Mini GT MGT00820 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42516031864915",
+    "variant_sku": "MGT00820",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-aston-martin-db5-goldfinger-james-bond-collection-mini-gt-mgt00900-007e?variant=42516032258131": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Aston Martin DB5 \u201cGoldfinger\u201d -- James Bond -- Mini GT MGT00900-007E Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42516032258131",
+    "variant_sku": "MGT00900-007E",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-510-pro-street-anniversary-edition-kaidohouse-x-mini-gt-khmg138?variant=42515966951507": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun 510 Pro Street - Anniversary Edition -- Kaido House x Mini GT KHMG138 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515966951507",
+    "variant_sku": "KHMG138",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-ef-kaido-v1-kanjo-yellow-white-kaidohouse-x-mini-gt-khmg139?variant=42515966558291": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EF) V1 - Kanjo Yellow/White -- Kaido House x Mini GT KHMG139 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515966558291",
+    "variant_sku": "KHMG139",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-510-wagon-hks-v1-kaidohouse-x-mini-gt-khmg144?variant=42515961184339": {
+    "checked": "2026-12-21T23:34:51.942067+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO 510 Wagon HKS V1 -- Kaido House x Mini GT KHMG144 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42515961184339",
+    "variant_sku": "KHMG144",
+    "vendor": "Mini GT",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }
