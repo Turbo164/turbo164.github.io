@@ -3230,6 +3230,30 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64T-TL002-EVA",
+      "name": "1:64 Mitsubishi Fuso Canter Truck -- EVA Racing -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-fuso-canter-truck-eva-racing-tarmac-works-1?variant=44157030334547",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-080-WH",
+      "name": "1:64 Toyota Soarer JZZ30 VERTEX -- White -- Tarmac Works",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-soarer-jzz30-vertex-white-tarmac-works?variant=44198409568339",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -6957,6 +6981,56 @@
       "variant": "Default Title",
       "vendor": "Tarmac Works",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-720s-lb-works-white-black-tarmac-works-x-cm-model?variant=45987848650835"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-AE86T-BDKS24",
+      "variant_id": 45991774421248,
+      "title": "INNO64 1:64 Toyota Sprinter Trueno (AE86) Brunei Diecast Kustom Show 2024",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-sprinter-trueno-ae86-brunei-diecast-kustom-show-2024?variant=45991774421248"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R34VS-MINES-BL",
+      "variant_id": 45804803653888,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R34) V-Spec Tuned by \"MINE'S\" in Blue",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r34-v-spec-tuned-by-mines-in-blue?variant=45804803653888"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-S14B-PRP",
+      "variant_id": 45804807192832,
+      "title": "INNO64 1:64 Nissan Silvia (S14) BOSS \"Rocket Bunny\" in Purple",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-silvia-s14-boss-rocket-bunny-in-purple?variant=45804807192832"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64G-080-TE3006",
+      "variant_id": 44167109836883,
+      "title": "1:64 Toyota Soarer Vertex Ridge TE3005 -- Chrome Red -- Tarmac Works",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-soarer-vertex-ridge-te3005-chrome-red-tarmac-works?variant=44167109836883"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4104",
+      "variant_id": 46174146429011,
+      "title": "(Pre-Order) 1:64 RWB 997 (Porsche 911) -- Black/Gold -- Ignition Model IG4104",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-997-gt3-porsche-911-black-gold-ignition-model-ig4104?variant=46174146429011"
     }
   ]
 }
