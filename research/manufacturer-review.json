@@ -3253,6 +3253,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640436",
+      "name": "(Pre-Order) 1:64 Lamborghini Centenario -- Carbon/Red -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-lamborghini-centenario-carbon-red-pop-race?variant=43224103911507",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640390",
+      "name": "(Pre-Order) 1:64 Datsun 280ZX PANDEM -- Gun Metal Grey -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-280zx-pandem-gun-metal-grey-pop-race?variant=43153590583379",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Diecast Masters",
+      "productCode": "85697",
+      "name": "1:64 CAT 988H Wheel Loader -- Diecast Masters Caterpillar",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-cat-988h-wheel-loader-diecast-masters-caterpillar?variant=42279197704275",
+      "vendor": "Diecast Masters",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR025",
+      "name": "1:64 2003 Freightliner Century Class 112 Sleeper -- Blue -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-2003-freightliner-century-class-112-sleeper-blue-ixo-models-truck?variant=68421455446099",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "CM Model",
+      "productCode": "CM64-Supra-01",
+      "name": "1:64 Toyota GR Supra (A90) -- Pearl White -- CM-Model",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-supra-a90-pearl-white-cm-model?variant=68024498290771",
+      "vendor": "CM-Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640362",
+      "name": "(Pre-Order) 1:64 Lamborghini Huracan STO -- Viola Pasifae (Purple) -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-lamborghini-huracan-sto-blu-laufey-blue-orange-pop-race?variant=42827026071635",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -7031,6 +7103,76 @@
       "variant": "Default Title",
       "vendor": "Ignition Model",
       "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-997-gt3-porsche-911-black-gold-ignition-model-ig4104?variant=46174146429011"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKRX3-02",
+      "variant_id": 45464455119104,
+      "title": "INNO64 1:64 Mazda RX-3 Savanna LBWK in \"Advan Livery\"",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-in-advan-livery?variant=45464455119104"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWK308-WHI",
+      "variant_id": 45804798902528,
+      "title": "INNO64 1:64 Ferrari 308 GTB Liberty Walk in White",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-308-gtb-liberty-walk-in-white?variant=45804798902528"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R34VS-MINES",
+      "variant_id": 45464222368000,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R34) V-Spec Tuned by \"MINE'S\"",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r34-v-spec-tuned-by-mines?variant=45464222368000"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64-TL017-LBWK2",
+      "variant_id": 44495994617939,
+      "title": "1:64 RWB 993 (Porsche 911) Liberty Walk -- Blue/White -- Tarmac Works",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-993-porsche-911-liberty-walk-blue-white-tarmac-works?variant=44495994617939"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-787B-18LM91",
+      "variant_id": 44255015534675,
+      "title": "(Pre-Order) 1:64 1991 Le Mans 24h -- #18 Mazda 787B -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-1991-le-mans-24h-18-mazda-787b-inno64?variant=44255015534675"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R32TS-650R",
+      "variant_id": 43345065803859,
+      "title": "1:64 Nissan Skyline GT-R (R32) TOP SECRET 650R -- Gold -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-top-secret-650r-gold-inno64?variant=43345065803859"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKR35-FC",
+      "variant_id": 45464343183616,
+      "title": "INNO64 1:64 Nissan GT-R (R35) LBWK Super Silhouette 35GT-RR in Full Carbon",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r35-lbwk-super-silhouette-35gt-rr-in-full-carbon?variant=45464343183616"
     }
   ]
 }
