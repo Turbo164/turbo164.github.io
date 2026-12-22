@@ -3422,6 +3422,30 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-TL046-RE",
+      "name": "Tarmac Works 1:64 Pagani Imola in Rosso Dubai",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-pagani-imola-in-rosso-dubai?variant=43654830457088",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Diecast Masters",
+      "productCode": "85693",
+      "name": "1:64 CAT 272D2 Skid Steer Loader & 297D2 Compact Track Loader -- Diecast Masters",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-cat-272d2-skid-steer-loader-cat-297d2-compact-track-loader-diecast-masters?variant=41109411692627",
+      "vendor": "Diecast Masters",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -7269,6 +7293,46 @@
       "variant": "Default Title",
       "vendor": "Inno Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r35-lbwk-super-silhouette-35gt-rr-in-full-carbon?variant=45464343183616"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-AE86N2-TECART",
+      "variant_id": 45464770642176,
+      "title": "INNO64 1:64 Toyota Sprinter Trueno (AE86) N2 Project by Tec-Art",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-toyota-sprinter-trueno-ae86-n2-project-by-tec-art?variant=45464770642176"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R35NSE-STGR",
+      "variant_id": 45047639671040,
+      "title": "INNO64 1:64 Nissan GT-R (R35) NISMO 2022 Special Edition in Stealth Gray",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r35-t-spec-in-stealth-gray?variant=45047639671040"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKRX3-01",
+      "variant_id": 45047551590656,
+      "title": "INNO64 1:64 Mazda RX-3 Savanna LBWK in Yellow",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mazda-rx-3-savanna-lbwk-in-yellow?variant=45047551590656"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKF40-TAS24",
+      "variant_id": 45047518626048,
+      "title": "INNO64 1:64 Ferrari F40 Liberty Walk Tokyo Auto Salon 2024 Edition",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-f40-liberty-walk-tas-2024-edition?variant=45047518626048"
     }
   ]
 }
