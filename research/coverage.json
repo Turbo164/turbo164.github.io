@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-23T22:28:36.310599+07:00",
+  "time": "2026-12-24T04:02:02.669171+07:00",
   "pilot_only": false,
   "version": "8.0",
   "catalog_master_commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "catalog_master_count": 715,
-  "official_exact_candidates": 61,
+  "official_exact_candidates": 59,
   "independent_exact_candidates": 0,
-  "new_leads": 82,
+  "new_leads": 78,
   "historical_master_present": false,
-  "cumulative_count": 11023,
-  "review_candidates": 4681,
-  "elapsed_research_seconds": 1530,
+  "cumulative_count": 11101,
+  "review_candidates": 4759,
+  "elapsed_research_seconds": 1495,
   "catalog_count": 715,
-  "lead_count": 11023,
+  "lead_count": 11101,
   "sources": [
     [
       "https://www.modelcarshouston.com",
@@ -24,20 +24,19 @@
     [
       "https://www.anthonysdiecasts.com.au",
       "new manufacturer/SKU pairs",
-      73,
+      66,
       "new source listings",
-      82
+      78
     ],
     [
       "V7 research replay",
       {
-        "live exact match for publication review": 9,
+        "live exact match for publication review": 10,
         "existing catalog SKU": 291,
         "multi_or_random": 21,
         "source unavailable": 2,
-        "accessory": 2,
-        "exact SKU missing or ambiguous at source": 1,
-        "pending live recheck": 16
+        "pending live recheck": 16,
+        "accessory": 2
       }
     ],
     [
@@ -45,16 +44,6 @@
       "page collected",
       1,
       250
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "adaptive skip: blocked source"
-    ],
-    [
-      "Kaido House",
-      "blocked",
-      "adaptive skip: blocked source"
     ],
     [
       "Hobby Japan",
@@ -72,25 +61,25 @@
       "Auto World",
       "page collected",
       1,
-      99
+      77
     ],
     [
       "Auto World",
       "page collected",
       1,
-      95
+      86
     ],
     [
       "Johnny Lightning",
       "page collected",
       1,
-      108
+      123
     ],
     [
       "Johnny Lightning",
       "page collected",
       1,
-      134
+      103
     ],
     [
       "Tarmac Works",
@@ -103,6 +92,16 @@
       "page collected",
       1,
       245
+    ],
+    [
+      "Kaido House",
+      "collection cooling down",
+      "https://www.kaidohouse.com/collections/diecast"
+    ],
+    [
+      "Kaido House",
+      "collection cooling down",
+      "https://www.kaidohouse.com/collections/all"
     ],
     [
       "Hot Wheels",
@@ -127,47 +126,7 @@
     [
       "wholesale",
       "new listing leads",
-      21,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      22,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      23,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      24,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      25,
-      0,
-      "product links",
-      48
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      26,
+      31,
       0,
       "product links",
       46
@@ -175,34 +134,74 @@
     [
       "wholesale",
       "new listing leads",
-      27,
+      32,
       0,
       "product links",
-      48
+      47
     ],
     [
       "wholesale",
       "new listing leads",
-      28,
+      33,
       0,
       "product links",
-      48
+      43
     ],
     [
       "wholesale",
       "new listing leads",
-      29,
+      34,
       0,
       "product links",
-      48
+      40
     ],
     [
       "wholesale",
       "new listing leads",
-      30,
+      35,
       0,
       "product links",
-      46
+      42
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      36,
+      0,
+      "product links",
+      37
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      37,
+      0,
+      "product links",
+      37
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      38,
+      0,
+      "product links",
+      42
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      39,
+      0,
+      "product links",
+      43
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      40,
+      0,
+      "product links",
+      45
     ],
     [
       "hobbysearch",
@@ -212,49 +211,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/r_guide.html",
+      "https://southtexasdiecast.com/hwguide/v_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/s_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/w_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/s_guide.html",
+      "https://southtexasdiecast.com/hwguide/w_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/wheelguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/t_guide.html",
+      "https://southtexasdiecast.com/hwguide/x_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/treasurehuntset.html",
+      "https://southtexasdiecast.com/hwguide/y_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/u_guide.html",
+      "https://southtexasdiecast.com/hwguide/z_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/v_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/1900_1939_guide.html",
       0
     ],
     [
@@ -270,67 +269,47 @@
       2036
     ],
     [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
-      "Tarmac Works",
-      "verification blocked",
-      "HTTP Error 404: Not Found"
-    ],
-    [
       "V4.1",
       "new page inspections",
-      86,
+      78,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      62205,
+      62468,
       "exact scale/SKU matches",
-      620
+      632
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      3697
+      3712
     ],
     [
       "V4.5",
       "independent storefront searches",
-      985,
+      830,
       "wholesale SKU backlog",
       1940,
       "new search records inspected",
-      985
+      830
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      303,
+      307,
       "excluded or duplicate",
-      329
+      335
     ],
     [
       "V5.0",
       "official exact variant matches",
-      130,
+      127,
       "errors",
-      95
+      99
     ],
     [
       "V4.8",
@@ -359,7 +338,7 @@
     [
       "V5.1",
       "unique official candidates for final review",
-      61,
+      59,
       "approved for publication",
       0
     ],
@@ -368,27 +347,26 @@
       "historical master available",
       false,
       "combined records",
-      11023,
+      11101,
       "cross-source candidates",
       0
     ]
   ],
   "v7_research_replay": {
-    "live exact match for publication review": 9,
+    "live exact match for publication review": 10,
     "existing catalog SKU": 291,
     "multi_or_random": 21,
     "source unavailable": 2,
-    "accessory": 2,
-    "exact SKU missing or ambiguous at source": 1,
-    "pending live recheck": 16
+    "pending live recheck": 16,
+    "accessory": 2
   },
   "publication": "no eligible additions",
-  "run_id": "51368932985",
+  "run_id": "51437199128",
   "run_attempt": "1",
   "commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-23T15:54:07.681445+00:00"
+  "report_completed_at": "2026-12-23T21:26:58.161921+00:00"
 }

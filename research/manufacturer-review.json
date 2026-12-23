@@ -3638,6 +3638,54 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64-073-12BGT46M",
+      "name": "Tarmac Works 1:64 Ferrari 458 Italia GT3, Blancpain Endurance Series 2012 \u2013 MONZA, V. Rossi / A. Salucci / A.Ceccato",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ferrari-458-italia-gt3-blancpain-endurance-series-2012-monza-v-rossi-a-salucci-a-ceccato?variant=43892090470656",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640127",
+      "name": "1:64 Honda Civic EG6 Pandem -- Blue -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-blue-pop-race?variant=42620551331923",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640094",
+      "name": "1:64 Toyota GR Vios -- White -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-vios-white-pop-race?variant=42241661894739",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640073",
+      "name": "1:64 Nissan Skyline C210 - Bosozoku Style -- Matte Black/Silver -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-c210-bosozoku-style-matte-black-silver-pop-race?variant=42241429504083",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -7655,6 +7703,66 @@
       "variant": "Default Title",
       "vendor": "Spark Models",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-le-mans-24h-59-porsche-911-carrera-rsr-spark-64s028?variant=44641431650387"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R35-MJADE",
+      "variant_id": 44216887345408,
+      "title": "INNO64 1:64 Nissan GT-R (R35) in Millennium Jade",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-gt-r-r35-in-millennium-jade?variant=44216887345408"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64-080-MON",
+      "variant_id": 43685710594304,
+      "title": "Tarmac Works 1:64 Toyota GR Yaris Pandem Drift Version",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-gr-yaris-pandem-drift-version?variant=43685710594304"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWKF40-FC",
+      "variant_id": 44216807096576,
+      "title": "INNO64 1:64 Ferrari F40 Liberty Walk in Full Carbon",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-f40-liberty-walk-in-full-carbon?variant=44216807096576"
+    },
+    {
+      "manufacturer": "Paragon Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "PA-55792",
+      "variant_id": 42296388223059,
+      "title": "1:64 1975 Porsche 911 Carrera RSR 3.0 -- Team Vaillant -- PARA64",
+      "variant": "Default Title",
+      "vendor": "PARA64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-carrera-rsr-3-0-team-vaillant-para64?variant=42296388223059"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-EVO9W-BLU",
+      "variant_id": 44216887968000,
+      "title": "INNO64 1/64 Mitsubishi Lancer EVO IX Wagon in Blue",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-mitsubishi-lancer-evo-ix-wagon-in-blue?variant=44216887968000"
+    },
+    {
+      "manufacturer": "Paragon Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "PA-55791",
+      "variant_id": 42296381276243,
+      "title": "1:64 1974 Porsche 911 Carrera RSR 3.0 -- Wally's Jeans -- PARA64",
+      "variant": "Default Title",
+      "vendor": "PARA64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1974-porsche-911-carrera-rsr-3-0-wallys-jeans-para64?variant=42296381276243"
     }
   ]
 }
