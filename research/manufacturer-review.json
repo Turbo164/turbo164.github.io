@@ -3470,6 +3470,42 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64R-075-YL",
+      "name": "Tarmac Works 1/64 Ferrari F40 LM in Yellow",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-ferrari-f40-lm-in-yellow?variant=44102283264256",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-024-WH",
+      "name": "Tarmac Works 1/64 Toyota JZX100 Mark II VERTEX Lamely Special in White Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-jzx100-mark-ii-vertex-in-white-tan?variant=44102272909568",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-025-GR",
+      "name": "Tarmac Works 1/64 Nissan Silvia (S13) VERTEX Edition in Green",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-silvia-s13-vertex-edition-in-green?variant=43949151813888",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -7437,6 +7473,46 @@
       "variant": "Default Title",
       "vendor": "Hobby Japan Minicar Project",
       "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-cool-silver-metallic?variant=44805755502848"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-240ZG-JPC",
+      "variant_id": 44216888590592,
+      "title": "INNO64 1/64 Nissan Fairlady 240ZG (HS30) Japanese Police Car",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/copy-of-preorder-inno64-1-64-nissan-fairlady-240zg-hs30-japanese-police-car?variant=44216888590592"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ643043D",
+      "variant_id": 43930722304256,
+      "title": "Hobby Japan 1:64 Mazda RX-7 (FC3S) Initial D VS Kyoichi Sudo with Ryosuke Takahashi Figure",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mazda-rx-7-fc3s-initial-d-vs-kyoichi-sudo-with-ryosuke-takahashi-figure?variant=43930722304256"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-LBWK308-GREY",
+      "variant_id": 44216806932736,
+      "title": "INNO64 1/64 Ferrari 308 GTB Liberty Walk in Grey",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-308-gtb-liberty-walk-in-grey?variant=44216806932736"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R34VS-BLA",
+      "variant_id": 44216850514176,
+      "title": "INNO64 1/64 Nissan Skyline GT-R (R34) V-Spec II in Black",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r34-v-spec-ii-in-black?variant=44216850514176"
     }
   ]
 }
