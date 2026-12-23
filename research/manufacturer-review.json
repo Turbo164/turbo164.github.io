@@ -3446,6 +3446,30 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-076-SL",
+      "name": "1:64 Mitsubishi Lancer GSR Evolution IV -- Silver -- Tarmac Works x Tarmac Cards",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-gsr-evolution-iv-silver-tarmac-works-x-tarmac-cards?variant=43446165930067",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "MGT00918-007E",
+      "name": "(Pre-Order) 1:64 Land Rover Defender 110 Crew Cab \u201cSkyfall\u201d -- James Bond Collection -- Mini GT",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-land-rover-defender-110-crew-cab-skyfall-james-bond-collection-mini-gt?variant=44573520986195",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -7333,6 +7357,86 @@
       "variant": "Default Title",
       "vendor": "Inno Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-ferrari-f40-liberty-walk-tas-2024-edition?variant=45047518626048"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ645054Y",
+      "variant_id": 44807734558976,
+      "title": "Hobby Japan 1:64 Mitsubishi Lancer EVO 9 GSR with Engine Display Model in Solid Yellow",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-solid-yellow?variant=44807734558976"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ645054R",
+      "variant_id": 44807730725120,
+      "title": "Hobby Japan 1:64 Mitsubishi Lancer EVO 9 GSR with Engine Display Model in Solid Red",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-solid-red?variant=44807730725120"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ645054BK",
+      "variant_id": 44807727710464,
+      "title": "Hobby Japan 1:64 Mitsubishi Lancer EVO 9 GSR with Engine Display Model in Black Mica",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-black-mica?variant=44807727710464"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ645054W",
+      "variant_id": 44805776670976,
+      "title": "Hobby Japan 1:64 Mitsubishi Lancer EVO 9 GSR with Engine Display Model in Solid White",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-solid-white?variant=44805776670976"
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "IG4099",
+      "variant_id": 46174144692307,
+      "title": "(Pre-Order) 1:64 RWB 997 GT3 (Porsche 911) -- White/Red -- Ignition Model IG4099",
+      "variant": "Default Title",
+      "vendor": "Ignition Model",
+      "url": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-rwb-997-gt3-porsche-911-white-red-ignition-model-ig4099?variant=46174144692307"
+    },
+    {
+      "manufacturer": "Inno Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R33P-BLA",
+      "variant_id": 44514712256595,
+      "title": "1:64 Nissan Skyline GT-R (R33) Pandem Rocket Bunny -- Black -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-pandem-rocket-bunny-black-inno64?variant=44514712256595"
+    },
+    {
+      "manufacturer": "INNO Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-787B-LM91W",
+      "variant_id": 46003074367571,
+      "title": "1:64 1991 Le Mans 24h Winner -- #55 Mazda 787B -- INNO64",
+      "variant": "Default Title",
+      "vendor": "INNO64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1991-le-mans-24h-winner-55-mazda-787b-inno64?variant=46003074367571"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ645054S",
+      "variant_id": 44805755502848,
+      "title": "Hobby Japan 1:64 Mitsubishi Lancer EVO 9 GSR with Engine Display Model in Cool Silver Metallic",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evo-9-gsr-with-engine-display-model-in-cool-silver-metallic?variant=44805755502848"
     }
   ]
 }

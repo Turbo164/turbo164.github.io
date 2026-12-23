@@ -5952,6 +5952,47 @@
   },
   {
     "manufacturer": "Tarmac Works",
+    "productCode": "T64G-076-SL",
+    "name": "1:64 Mitsubishi Lancer GSR Evolution IV -- Silver -- Tarmac Works x Tarmac Cards",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-gsr-evolution-iv-silver-tarmac-works-x-tarmac-cards?variant=43446165930067",
+    "vendor": "Tarmac Works",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "unconfirmed",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "release status requires evidence",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "MINI GT",
+    "productCode": "MGT00918-007E",
+    "name": "(Pre-Order) 1:64 Land Rover Defender 110 Crew Cab \u201cSkyfall\u201d -- James Bond Collection -- Mini GT",
+    "variant": "Default Title",
+    "sourceUrl": "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-land-rover-defender-110-crew-cab-skyfall-james-bond-collection-mini-gt?variant=44573520986195",
+    "vendor": "Mini GT",
+    "releaseStatus": "unconfirmed",
+    "editionType": "unconfirmed",
+    "verification": "NEEDS VERIFICATION",
+    "photo": null,
+    "official_source_host": false,
+    "release_hint": "preorder",
+    "edition_hint": "unconfirmed",
+    "review_flags": [
+      "official manufacturer product evidence missing",
+      "edition requires evidence",
+      "exact catalog variant and car make require final review"
+    ]
+  },
+  {
+    "manufacturer": "Tarmac Works",
     "productCode": "T64G-088-BL",
     "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
     "variant": "Default Title",
