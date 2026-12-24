@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-23T22:28:36.310599+07:00",
+    "checked": "2026-12-24T16:48:05.017965+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 46
+    "v43_attempts": 47
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-23T22:28:36.310599+07:00",
+    "checked": "2026-12-24T16:48:05.017965+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 46
+    "v43_attempts": 47
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-23T22:28:36.310599+07:00",
+    "checked": "2026-12-24T16:48:05.017965+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 46
+    "v43_attempts": 47
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-23T22:28:36.310599+07:00",
+    "checked": "2026-12-24T16:48:05.017965+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 46
+    "v43_attempts": 47
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -102132,6 +102132,1115 @@
     "variant_id": "41725297819731",
     "variant_sku": "GL49040-F",
     "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-mark-ii-jzx100-vertex-dark-green-metallic-tarmac-works?variant=41656985518163": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Mark II JZX100 Vertex -- Dark Green Metallic -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656985518163",
+    "variant_sku": "T64G-024-GR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-levorg-sti-sport-eyesight-wr-blue-pearl-hobby-japan?variant=41664417202259": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru Levorg STI Sport EyeSight -- WR Blue Pearl -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664417202259",
+    "variant_sku": "HJ641034CWBL",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/rx7-fc3s-re-amemiya-rhd-right-hand-drive-dark-chrome-the-dark-chrome-series-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-renntransporter-1954-w196-blue-silver-norev?variant=41664130154579": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes Benz Renntransporter + 1954 W196 -- Blue/Silver -- Norev Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664130154579",
+    "variant_sku": "311000",
+    "vendor": "Norev",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-red-lcd-models?variant=41664096960595": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Red -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664096960595",
+    "variant_sku": "LCD64025-RE",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-r-nismo-gt500-3-nddp-racing-2021-super-gt-series-mini-gt?variant=41594625294419": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-R NISMO GT500 -- #3 NDDP Racing 2021 Super GT Series -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594625294419",
+    "variant_sku": "MGT00635",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-civic-type-r-ek9-silver-focal-horizon?variant=41664376635475": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Civic Type-R EK9 -- Silver -- Focal Horizon Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664376635475",
+    "variant_sku": "FH-EK9-SIL",
+    "vendor": "Focal Horizon",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-chameleon-purple-jec-models?variant=41664632389715": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Chameleon Purple -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664632389715",
+    "variant_sku": "J64-003-P",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-vw-t1-kombi-pickup-widebody-pink-pig-tribute-lf-models?variant=41664498368595": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 VW T1 (Kombi) Pickup Widebody -- Pink Pig Tribute -- LF Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664498368595",
+    "variant_sku": "LF-T1-PP",
+    "vendor": "LF Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-lc79-single-cab-black-autobots-models?variant=41664432603219": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser LC79 Single Cab -- Black -- Autobots Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664432603219",
+    "variant_sku": "AB-LC79S-B",
+    "vendor": "Autobots Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-350z-rocket-bunny-japanese-police-high-restore?variant=41664407896147": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady Z (350Z) Rocket Bunny -- Japanese Police -- High Restore Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664407896147",
+    "variant_sku": "HR-350Z-JPC",
+    "vendor": "High Restore",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-s124-custom-white-mortal?variant=41664353566803": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz S124 Custom -- White -- Mortal Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664353566803",
+    "variant_sku": "M-S124WC",
+    "vendor": "Mortal",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-911-993-20-gulf-rwb-original-porsche?variant=41664300187731": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 911 993 -- #20 Gulf -- RWB Original Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664300187731",
+    "variant_sku": "RWB20GULF",
+    "vendor": "RWB Original",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-300sl-roadster-silver-zero-formula-club-x-toy-father?variant=41664230490195": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 300SL Roadster -- Silver -- Zero Formula Club x Toy Father Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664230490195",
+    "variant_sku": "ZFC-300SL-SI",
+    "vendor": "Zero Formula Club",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-george-russell-sao-paulo-gp-winner-mercedes-w13-tarmac-works-f1?variant=41656984109139": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 George Russell -- Sao Paulo GP Winner -- Mercedes W13 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656984109139",
+    "variant_sku": "T64G-F044-GR1",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-initial-d-kyoichi-sud-mitsubishi-lancer-rs-evolution-3-hobby-japan?variant=41590580936787": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Initial D - Kyoichi Sud -- Mitsubishi Lancer RS Evolution 3 -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590580936787",
+    "variant_sku": "HJ643010D",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/pandem-civic-eg6-rhd-right-hand-drive-dark-chrome-the-dark-chrome-series-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-pagani-huayra-r-carbon-blue-green-lcd-models?variant=41664102269011": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Pagani Huayra R -- Carbon Blue/Green -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664102269011",
+    "variant_sku": "LCD64028-CBU",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-corvette-racing-transporter-set-western-star-truck-mini-gt?variant=41594616348755": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Corvette Racing Transporter Set -- Western Star Truck -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594616348755",
+    "variant_sku": "MGTS0009",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r32-gtr-nismo-s-tune-silver-focal-horizon?variant=41664313196627": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline R32 GTR NISMO S-Tune -- Silver -- Focal Horizon Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664313196627",
+    "variant_sku": "FH-R32-SIL",
+    "vendor": "Focal Horizon",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-gulf-oil-jec-models?variant=41664625803347": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Gulf Oil -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664625803347",
+    "variant_sku": "J64-003-GO",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-vw-t1-kombi-pickup-widebody-red-bull-lf-models?variant=41664490930259": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 VW T1 (Kombi) Pickup Widebody -- Red Bull -- LF Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664490930259",
+    "variant_sku": "LF-T1-RB",
+    "vendor": "LF Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-350z-silver-high-restore?variant=41664396984403": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady Z (350Z) Rocket Bunny -- Silver -- High Restore Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664396984403",
+    "variant_sku": "HR-350Z-SIL",
+    "vendor": "High Restore",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-s124-white-mortal?variant=41664338821203": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz S124 -- White -- Mortal Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664338821203",
+    "variant_sku": "M-S124W",
+    "vendor": "Mortal",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-964-993-26-gulf-rwb-original?variant=41664286687315": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 911 964 -- #26 Gulf -- RWB Original Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664286687315",
+    "variant_sku": "RWB26GULF",
+    "vendor": "RWB Original",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-300sl-roadster-red-zero-formula-club-x-toy-father?variant=41664216891475": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 300SL Roadster -- Red -- Zero Formula Club x Toy Father Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664216891475",
+    "variant_sku": "ZFC-300SL-RED",
+    "vendor": "Zero Formula Club",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-chaser-jzx100-vertex-blue-metallic-tarmac-works?variant=41656983126099": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Chaser JZX100 Vertex -- Blue Metallic -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656983126099",
+    "variant_sku": "T64G-007-BL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-initial-d-seiji-iwaki-mitsubishi-lancer-rs-evolution-4-hobby-japan?variant=41590578511955": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Initial D - Seiji Iwaki -- Mitsubishi Lancer RS Evolution 4 -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590578511955",
+    "variant_sku": "HJ642011D",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/rwb-ae86-rhd-right-hand-drive-gold-metallic-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-black-lcd-models?variant=41664094437459": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Black -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664094437459",
+    "variant_sku": "LCD64025-BL",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-901-1963-ivory-white-mini-gt-mgt00642?variant=41594615988307": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 901 1963 -- Ivory White -- Mini GT MGT00642 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594615988307",
+    "variant_sku": "MGT00642",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-black-camo-jec-models?variant=41664621772883": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Black/Camo -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664621772883",
+    "variant_sku": "J64-003-BP",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-vw-t1-kombi-pickup-widebody-advan-lf-models?variant=41664485130323": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 VW T1 (Kombi) Pickup Widebody -- ADVAN -- LF Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664485130323",
+    "variant_sku": "LF-T1-ADVAN",
+    "vendor": "LF Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-300sl-roadster-pink-zero-formula-club-x-toy-father?variant=41664192413779": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 300SL Roadster -- Pink -- Zero Formula Club x Toy Father Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664192413779",
+    "variant_sku": "ZFC-300SL-PINK",
+    "vendor": "Zero Formula Club",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-renault-5-turbo-red-tarmac-works?variant=41656973525075": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Renault 5 Turbo -- Red -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656973525075",
+    "variant_sku": "T64R-TL060-RED",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-yaris-rz-high-performance-super-white-ii-w-stripe-hobby-japan?variant=41590577496147": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Yaris RZ High Performance - Super White II w/Stripe - Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590577496147",
+    "variant_sku": "HJ642024GW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/mazda-787b-201-johnny-herbert-maurizio-sandro-sala-mazdaspeed-all-japan-sports-prototype-car-endurance-championship-1991-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-white-lcd-models?variant=41664092962899": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- White -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664092962899",
+    "variant_sku": "LCD64025-WH",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-sto-nero-noctis-black-yellow-mini-gt-mgt00638?variant=41594615726163": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Hurac\u00e1n STO -- Nero Noctis (Black/Yellow) -- Mini GT MGT00638 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594615726163",
+    "variant_sku": "MGT00638",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-blue-cartoon-jec-models?variant=41664609878099": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Blue Cartoon -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664609878099",
+    "variant_sku": "J64-001-MT",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-vw-t1-kombi-pickup-widebody-purple-lf-models?variant=41664480804947": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 VW T1 (Kombi) Pickup Widebody -- Purple -- LF Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664480804947",
+    "variant_sku": "LF-T1-PURPLE",
+    "vendor": "LF Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2021-lewis-hamilton-russian-gp-winner-mercedes-w12-tarmac-works-f1?variant=41656972476499": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2021 Lewis Hamilton -- Russian GP Winner -- Mercedes W12 -- Tarmac Works F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656972476499",
+    "variant_sku": "T64G-F037-LH3",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-yaris-rz-high-performance-super-white-ii-hobby-japan?variant=41590572482643": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Yaris RZ High Performance -- Super White II -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590572482643",
+    "variant_sku": "HJ642024HW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/stagea-r34-rhd-right-hand-drive-magic-purple-metallic-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-yellow-lcd-models?variant=41664090177619": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Yellow -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664090177619",
+    "variant_sku": "LCD64025-YE",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-maybach-s680-champagne-metallic-mini-gt-mgt00604?variant=41594615595091": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Maybach S680 -- Champagne Metallic -- Mini GT MGT00604 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594615595091",
+    "variant_sku": "MGT00604",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-red-metallic-jec-models?variant=41664599359571": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Red Metallic -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664599359571",
+    "variant_sku": "J64-003-MR",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-vw-t1-kombi-pickup-widebody-white-lf-models?variant=41664472383571": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 VW T1 (Kombi) Pickup Widebody -- White -- LF Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664472383571",
+    "variant_sku": "LF-T1-WHITE",
+    "vendor": "LF Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1979-le-mans-winner-41-porsche-935-k3-mobydick-tarmac-works?variant=41656972378195": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1979 Le Mans Winner -- #41 Porsche 935 K3 Mobydick -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656972378195",
+    "variant_sku": "T64-079-79LM41",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fc-3s-winning-limited-braze-red-hobby-japan?variant=41590572417107": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda RX-7 (FC-3S) Winning Limited -- Braze Red -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590572417107",
+    "variant_sku": "HJ641043WR",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.diecastmodelswholesale.com/aston-martin-gt3-76-jake-dennis-r-motorsport-bathurst-12-hour-2020-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-light-purple-lcd-models?variant=41664087720019": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Light Purple -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664087720019",
+    "variant_sku": "LCD64025-PU",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-sergio-perez-monaco-gp-winner-red-bull-rb18-mini-gt-mgt00551?variant=41594615464019": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Sergio Perez -- Monaco GP Winner -- Red Bull RB18 -- Mini GT MGT00551 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594615464019",
+    "variant_sku": "MGT00551",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-liberty-walk-pearl-blue-jec-models?variant=41664581861459": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Huracan Liberty Walk -- Pearl Blue -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664581861459",
+    "variant_sku": "J64-003-PB",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2020-lewis-hamilton-world-champion-turkish-gp-tarmac-works-f1?variant=41656969068627": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2020 Lewis Hamilton -- World Champion (Turkish GP) -- Tarmac Works F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41656969068627",
+    "variant_sku": "T64G-F036-LH3",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fc-3s-infini-shade-green-hobby-japan?variant=41590572351571": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda RX-7 (FC-3S) INFINI -- Shade Green -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590572351571",
+    "variant_sku": "HJ641043FGR",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-glacier-blue-lcd-models?variant=41664085327955": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Glacier Blue -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664085327955",
+    "variant_sku": "LCD64025-BU",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-max-verstappen-monaco-gp-red-bull-rb18-mini-gt-mgt00550?variant=41594615365715": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Max Verstappen -- Monaco GP -- Red Bull RB18 -- Mini GT MGT00550 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594615365715",
+    "variant_sku": "MGT00550",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-liberty-walk-pearl-blue-jec-models?variant=41664568459347": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador Liberty Walk -- Pearl Blue -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664568459347",
+    "variant_sku": "J64-002-PB",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-silvia-s15-vertex-white-metallic-tarmac-works?variant=41626345963603": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia S15 VERTEX -- White Metallic -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41626345963603",
+    "variant_sku": "TW64G-023-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx-7-fc-3s-infini-crystal-white-hobby-japan?variant=41590572286035": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda RX-7 (FC-3S) INFINI -- Crystal White -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590572286035",
+    "variant_sku": "HJ641043FW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mclaren-f1-orange-lcd-models?variant=41664079822931": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 McLaren F1 -- Orange -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664079822931",
+    "variant_sku": "LCD64025-OR",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-silverado-kaido-works-v2-blue-kaidohouse-x-mini-gt-khmg099?variant=41594614054995": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Silverado KAIDO WORKS V2 - Blue -- Kaido House x Mini GT KHMG099 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594614054995",
+    "variant_sku": "KHMG099",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-liberty-walk-purple-chameleon-jec-models?variant=41664565411923": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador Liberty Walk -- Purple Chameleon -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664565411923",
+    "variant_sku": "J64-002-AMO",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-datsun-510-light-green-tarmac-works?variant=41625708363859": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun 510 -- Light Green -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41625708363859",
+    "variant_sku": "TW64R-052-GR",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-efini-rx-7-fd3s-type-rs-brilliant-black-hobby-japan?variant=41590568419411": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda Efini RX-7 (FD3S) Type RS -- Brilliant Black -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590568419411",
+    "variant_sku": "HJ644007ABK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-blue-lcd-models?variant=41664054493267": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EG6) -- Blue -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664054493267",
+    "variant_sku": "LCD64034-BU",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-dai33-v1-silver-kaidohouse-x-mini-gt-khmg097?variant=41594612252755": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) DAI33 V1 -- Silver -- Kaido House x Mini GT KHMG097 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41594612252755",
+    "variant_sku": "KHMG097",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-liberty-walk-yellow-pikachu-jec-models?variant=41664551452755": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador Liberty Walk -- Yellow Pikachu -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664551452755",
+    "variant_sku": "J64-002-PK",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-efini-rx-7-fd3s-type-rs-competition-yellow-mica-hobby-japan?variant=41590568288339": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda Efini RX-7 (FD3S) Type RS -- Competition Yellow Mica -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590568288339",
+    "variant_sku": "HJ644007AYM",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-red-lcd-models?variant=41664051609683": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EG6) -- Red -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664051609683",
+    "variant_sku": "LCD64034-RE",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-yellow-mettalic-jec-models?variant=41664543293523": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador Liberty Walk -- Yellow Metallic -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664543293523",
+    "variant_sku": "J64-002-MY",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-efini-rx-7-fd3s-type-rs-vintage-red-hobby-japan?variant=41590568190035": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda Efini RX-7 (FD3S) Type RS -- Vintage Red -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590568190035",
+    "variant_sku": "HJ644007AR",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-silver-lcd-models?variant=41664048857171": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic (EG6) -- Silver -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664048857171",
+    "variant_sku": "LCD64034-SI",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-koenigsegg-gemera-carbon-purple-jec-models?variant=41664163545171": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Koenigsegg Gemera -- Carbon Purple -- JEC Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664163545171",
+    "variant_sku": "JEC-GEM-PU",
+    "vendor": "JEC Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-efini-rx-7-fd3s-type-rs-pure-white-hobby-japan?variant=41590568157267": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda Efini RX-7 (FD3S) Type RS -- Pure White -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41590568157267",
+    "variant_sku": "HJ644007AW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-highlander-blue-lcd-models?variant=41664043909203": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Highlander -- Blue -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664043909203",
+    "variant_sku": "LCD64019-BU",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-highlander-silver-lcd-models?variant=41664039452755": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Highlander -- Silver -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664039452755",
+    "variant_sku": "LCD64019-SI",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-highlander-moondust-blue-lcd-models?variant=41664035848275": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Highlander -- Moondust Blue -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664035848275",
+    "variant_sku": "LCD64019-MB",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-black-lcd-models?variant=41664029786195": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- Black -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664029786195",
+    "variant_sku": "LCD64020-BL",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-metallic-red-lcd-models?variant=41664027131987": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- Metallic Red -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664027131987",
+    "variant_sku": "LCD64020-RE",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-grey-lcd-models?variant=41664023003219": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- Grey w/Light Grey Roof -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664023003219",
+    "variant_sku": "LCD64020-GR",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-blue-grey-lcd-models?variant=41664019333203": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- Blue/Grey -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664019333203",
+    "variant_sku": "LCD64020-BG",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-metallic-grey-lcd-models-copy?variant=41664015237203": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- Heavy Metallic Grey -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664015237203",
+    "variant_sku": "LCD64020-HGM",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-rav-4-hybrid-white-lcd-models?variant=41664008257619": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Rav 4 Hybrid -- White -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41664008257619",
+    "variant_sku": "LCD64020-WH",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-2000gt-black-lcd-models?variant=41663968510035": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 2000GT -- Black -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41663968510035",
+    "variant_sku": "LCD64029-BL",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-2000gt-red-lcd-models?variant=41663959695443": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 2000GT -- Red -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41663959695443",
+    "variant_sku": "LCD64029-RE",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-2000gt-white-lcd-models?variant=41663952879699": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 2000GT -- White -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41663952879699",
+    "variant_sku": "LCD64029-WH",
+    "vendor": "LCD Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-2000gt-silver-lcd-models?variant=41663938953299": {
+    "checked": "2026-12-24T16:48:05.017965+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 2000GT -- Silver -- LCD Models Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41663938953299",
+    "variant_sku": "LCD64029-SI",
+    "vendor": "LCD Models",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }
