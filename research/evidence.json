@@ -101120,5 +101120,1019 @@
     "vendor": "Muscle Machines",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r34-gtr-z-tune-silver-schuco?variant=41733096931411": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline R34 GTR Z-Tune -- Silver -- Schuco Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41733096931411",
+    "variant_sku": "452033800",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2020-chevrolet-corvette-rapid-blue-auto-world?variant=41728990740563": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2020 Chevrolet Corvette -- Rapid Blue -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728990740563",
+    "variant_sku": "64392-AWSP122D",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-stagea-w-r34-gtr-skyline-front-blue-silver-pop-race?variant=41833339715667": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Stagea w/R34 GTR Skyline Front -- Blue/Silver -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833339715667",
+    "variant_sku": "PR640060",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-1998-yaris-echo-vitz-white-bm-creations?variant=41833374875731": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 1998 Yaris/Echo/Vitz -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833374875731",
+    "variant_sku": "64B0378",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1974-bathurst-33-allan-moffat-ford-xb-gt-falcon-biante?variant=41821586227283": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1974 Bathurst -- #33 Allan Moffat -- Ford XB GT Falcon -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821586227283",
+    "variant_sku": "B642501C",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-volkswagen-classic-beetle-taxi-lima-peru-yellow-w-roof-rack-greenlight?variant=41728895615059": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Volkswagen Classic Beetle -- Taxi \"Lima Peru\" Yellow w/Roof Rack --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728895615059",
+    "variant_sku": "GL36070-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r33-gtr-400r-yellow-focal-horizon?variant=41821495328851": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline R33 GTR 400R -- Yellow -- Focal Horizon Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821495328851",
+    "variant_sku": "FH-400R-YEL",
+    "vendor": "Focal Horizon",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r34-gtr-z-tune-bayside-blue-schuco?variant=41733092606035": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline R34 GTR Z-Tune -- Bayside Blue -- Schuco Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41733092606035",
+    "variant_sku": "452033700",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1984-dodge-caravan-garnet-pearl-coat-auto-world?variant=41728989364307": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1984 Dodge Caravan -- Garnet Pearl Coat -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728989364307",
+    "variant_sku": "64392-AWSP122C",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-stagea-w-r34-gtr-skyline-front-bre-chrome-silver-pop-race?variant=41833337421907": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Stagea w/R34 GTR Skyline Front -- BRE Chrome Silver -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833337421907",
+    "variant_sku": "PR640056",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-1998-yaris-echo-vitz-black-bm-creations?variant=41833374023763": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota 1998 Yaris/Echo/Vitz -- Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833374023763",
+    "variant_sku": "64B0377",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1979-bathurst-25-allan-moffat-ford-falcon-xc-cobra-biante?variant=41821587144787": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1979 Bathurst -- #25 Allan Moffat -- Ford Falcon XC Cobra -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821587144787",
+    "variant_sku": "B642502F",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-volkswagen-classic-beetle-yellow-white-pennzoil-racing-greenlight?variant=41728894042195": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Volkswagen Classic Beetle -- Yellow / White \"Pennzoil Racing\" --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728894042195",
+    "variant_sku": "GL36070-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1983-chevrolet-silverado-stepside-dark-tangerine-metallic-auto-world?variant=41728986644563": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1983 Chevrolet Silverado Stepside -- Dark Tangerine Metallic -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728986644563",
+    "variant_sku": "64392-AWSP122A",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-yaris-pandem-rocket-bunny-satin-gold-pop-race?variant=41833335193683": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Yaris Pandem Rocket Bunny -- Satin Gold -- Pop Race Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833335193683",
+    "variant_sku": "PR640041",
+    "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-ae100-1996-white-w-black-bumpers-bm-creations?variant=41833371107411": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla AE100 1996 -- White w/Black Bumpers -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833371107411",
+    "variant_sku": "64B0363",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1978-bathurst-17-dick-johnson-ford-falcon-xc-cobra-biante?variant=41821587275859": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1978 Bathurst -- #17 Dick Johnson -- Ford Falcon XC Cobra -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821587275859",
+    "variant_sku": "B642502B",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1974-volkswagen-safari-type-181-yellow-black-greenlight-1?variant=41728892305491": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1979 Volkswagen Golf GTI -- Green --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728892305491",
+    "variant_sku": "GL36070-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1991-mitsubishi-3000gt-vr-4-glacier-white-johnny-lightning?variant=41728961609811": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1991 Mitsubishi 3000GT VR-4 -- Glacier White -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728961609811",
+    "variant_sku": "64392-AWSP122B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-prado-lc95-silver-bm-creations?variant=41833365078099": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser Prado LC95 -- Silver -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833365078099",
+    "variant_sku": "64B0350",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1979-dick-johnson-lakeside-ford-falcon-xc-cobra-biante?variant=41821588521043": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1979 Dick Johnson -- Lakeside -- Ford Falcon XC Cobra -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821588521043",
+    "variant_sku": "B642502C",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1974-volkswagen-safari-type-181-yellow-black-greenlight?variant=41728892108883": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1974 Volkswagen Safari (Type 181) -- Yellow/Black --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728892108883",
+    "variant_sku": "GL36070-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1978-lincoln-continental-mark-v-dark-red-metallic-johnny-lightning?variant=41728960200787": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1978 Lincoln Continental Mark V -- Dark Red Metallic -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728960200787",
+    "variant_sku": "64392-AWSP127B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-defender-110-pickup-6x6-matte-grey-bm-creations?variant=41833360261203": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover Defender 110 Pickup 6x6 -- Matte Grey -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833360261203",
+    "variant_sku": "64B0340",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1977-allan-moffat-atcc-winner-1-ford-xb-gt-falcon-biante?variant=41821591142483": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1977 Allan Moffat -- ATCC Winner -- #1 Ford XB GT Falcon -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821591142483",
+    "variant_sku": "B642501E",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1964-volkswagen-kombi-samba-bus-4-gulf-blue-orange-greenlight?variant=41728890667091": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1964 Volkswagen Kombi Samba Bus -- #4 Gulf Blue/Orange --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728890667091",
+    "variant_sku": "GL36070-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1973-ford-mustang-mach-1-ivy-bronze-green-metallic-johnny-lightning?variant=41728953188435": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 Ford Mustang Mach 1 --  Ivy Bronze Green Metallic -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728953188435",
+    "variant_sku": "64352-AWSP099B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-defender-110-pickup-black-bm-creations?variant=41833356230739": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover Defender 110 Pickup -- Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41833356230739",
+    "variant_sku": "64B0338",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-holden-lx-torana-ss-a9x-persian-sand-biante?variant=41821592846419": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Holden LX Torana SS A9X -- Persian Sand -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821592846419",
+    "variant_sku": "B642301H",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1963-volkswagen-type-3-panel-van-orange-greenlight?variant=41728890208339": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1963 Volkswagen Type 3 Panel Van -- Orange --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728890208339",
+    "variant_sku": "GL36070-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-cadillac-eldorado-firethorn-red-metallic-johnny-lightning?variant=41728950796371": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Cadillac Eldorado Firethorn -- Red Metallic -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728950796371",
+    "variant_sku": "64352-AWSP098B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-holden-lx-torana-ss-a9x-atlantis-blue-biante?variant=41821594714195": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Holden LX Torana SS A9X -- Atlantis Blue -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821594714195",
+    "variant_sku": "B642301J",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-ford-mustang-mach-e-gt-police-car-greenlight-hot-pursuit?variant=41728795312211": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Ford Mustang Mach-E GT -- Police Car -- Greenlight: Hot Pursuit Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728795312211",
+    "variant_sku": "GL43025-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1986-chevrolet-silverado-k10-stepside-pickup-truck-white-johnny-lightning?variant=41728948764755": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1986 Chevrolet Silverado K10 Stepside Pickup Truck -- White -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728948764755",
+    "variant_sku": "64352-AWSP095B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-holden-fj-special-birch-grey-biante?variant=41821595304019": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Holden FJ Special -- Birch Grey -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41821595304019",
+    "variant_sku": "B641601A",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2014-ford-police-interceptor-utility-police-car-greenlight-hot-pursuit?variant=41728793051219": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2014 Ford Police Interceptor Utility -- Police Car -- Greenlight: Hot Pursuit Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728793051219",
+    "variant_sku": "GL43025-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2019-chevrolet-camaro-nickey-zl1-1le-shock-yellow-johnny-lightning?variant=41728946536531": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2019 Chevrolet Camaro Nickey ZL1 1LE -- Shock Yellow -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728946536531",
+    "variant_sku": "64352-AWSP094B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-22013-ford-police-interceptor-police-car-greenlight-hot-pursuit?variant=41728792002643": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2013 Ford Police Interceptor -- Police Car -- Greenlight: Hot Pursuit Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728792002643",
+    "variant_sku": "GL43025-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1973-plymouth-road-runner-440-blue-w-white-stripes-johnny-lightning?variant=41728944308307": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 Plymouth Road Runner 440 -- Blue w/White Stripes -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728944308307",
+    "variant_sku": "64352-AWSP096B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2008-dodge-charger-pursuit-police-car-greenlight-hot-pursuit?variant=41728788627539": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2008 Dodge Charger Pursuit -- Police Car -- Greenlight: Hot Pursuit Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728788627539",
+    "variant_sku": "GL43025-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1978-lincoln-continental-mark-v-jubilee-gold-metallic-johnny-lightning?variant=41728942211155": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1978 Lincoln Continental Mark V -- Jubilee Gold Metallic -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728942211155",
+    "variant_sku": "64352-AWSP097B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1986-ford-bronco-xl-police-car-greenlight-hot-pursuit?variant=41728784793683": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1996 Ford Bronco XL -- Police Car -- Greenlight: Hot Pursuit Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728784793683",
+    "variant_sku": "GL43025-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-4-wheel-open-car-transport-trailer-black-auto-world?variant=41727024169043": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 4-Wheel Open Car Transport Trailer -- Black -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41727024169043",
+    "variant_sku": "AWSP071B",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2018-nissan-titan-xd-brown-silver-greenlight?variant=41728768933971": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2018 Nissan Titan XD -- Brown/Silver --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728768933971",
+    "variant_sku": "GL35130-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2017-chevrolet-silverado-rally-2-white-greenlight?variant=41728765198419": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2017 Chevrolet Silverado Rally 2 -- White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728765198419",
+    "variant_sku": "GL35130-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1979-ford-f-250-explorer-white-red-greenlight?variant=41728763920467": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1979 Ford F-250 Explorer -- White/Red --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728763920467",
+    "variant_sku": "GL35130-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1978-dodge-ramcharger-white-red-greenlight?variant=41728762478675": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1978 Dodge Ramcharger -- White/Red --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728762478675",
+    "variant_sku": "GL35130-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-jeep-cj-5-blue-yellow-greenlight?variant=41728760578131": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Jeep CJ-5 -- Blue/Yellow --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728760578131",
+    "variant_sku": "GL35130-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1967-ford-bronco-blue-greenlight?variant=41728758808659": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1967 Ford Bronco -- Blue --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728758808659",
+    "variant_sku": "GL35130-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1969-chevrolet-camaro-z-28-usps-green-greenlight?variant=41728756908115": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1969 Chevrolet Camaro Z/28 -- USPS Green --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728756908115",
+    "variant_sku": "GL30372",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-checker-marathon-a11-taxicab-ups-parcel-delivery-greenlight?variant=41728756678739": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Checker Marathon A11 Taxicab -- UPS Parcel Delivery --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728756678739",
+    "variant_sku": "GL30128",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-shell-oil-auto-body-shop-shop-tool-accessory-set-greenlight?variant=41728756088915": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Shell Oil Auto Body Shop -- Shop Tool Accessory Set --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41728756088915",
+    "variant_sku": "GL16060-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-the-rookie-2013-ford-police-2019-nissan-titan-car-hauler-greenlight?variant=41727005917267": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 The Rookie - 2013 Ford Police/2019 Nissan Titan/Car Hauler --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41727005917267",
+    "variant_sku": "GL31130-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-pawn-stars-1968-ford-mustang-gt-2015-ford-f-150-flatbed-trailer-greenlight?variant=41727004672083": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Pawn Stars - 1968 Ford Mustang GT/2015 Ford F-150/Flatbed Trailer --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41727004672083",
+    "variant_sku": "GL31130-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rocky-1973-cadillac-deville-1972-chevrolet-c-10-flatbed-trailer-greenlight?variant=41727003590739": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rocky - 1973 Cadillac Deville/1972 Chevrolet C-10/Flatbed Trailer --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41727003590739",
+    "variant_sku": "GL31130-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1982-gmc-k-2500-sierra-grande-w-tandem-car-trailer-red-brown-greenlight?variant=41726968332371": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1982 GMC K-2500 Sierra Grande w/Tandem Car Trailer -- Red/Brown --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726968332371",
+    "variant_sku": "GL32250-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2020-ram-2500-laramie-w-tandem-car-trailer-mopar-blue-greenlight?variant=41726910496851": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2020 Ram 2500 Laramie w/Tandem Car Trailer -- Mopar Blue --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726910496851",
+    "variant_sku": "GL32250-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2018-ford-f-150-xlt-w-customs-officer-white-greenlight?variant=41726336073811": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2018 Ford F-150 XLT w/Customs Officer -- White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726336073811",
+    "variant_sku": "GL97150-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2010-shelby-gt500-w-race-car-driver-68-black-greenlight?variant=41726258937939": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2010 Shelby GT500 w/Race Car Driver -- #68 Black --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726258937939",
+    "variant_sku": "GL97150-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1993-dodge-ram-power-ram-250-w-backpacker-blue-greenlight?variant=41726197596243": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1993 Dodge Ram Power Ram 250 w/Backpacker -- Blue --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726197596243",
+    "variant_sku": "GL97150-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1983-dodge-diplomat-w-woman-in-dress-red-greenlight?variant=41726106861651": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1983 Dodge Diplomat w/Woman in Dress -- Red --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726106861651",
+    "variant_sku": "GL97150-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1981-chevrolet-impala-capital-cab-w-man-in-suit-orange-white-greenlight?variant=41726002233427": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1981 Chevrolet Impala Capital Cab w/Man in Suit -- Orange/White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41726002233427",
+    "variant_sku": "GL97150-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1963-chevrolet-bel-air-w-vintage-gas-pump-white-greenlight?variant=41725866606675": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1963 Chevrolet Bel Air w/Vintage Gas Pump -- White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725866606675",
+    "variant_sku": "GL97150-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1973-chevrolet-chevelle-laguna-colonnade-hardtop-green-greenlight?variant=41725498884179": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 Chevrolet Chevelle Laguna Colonnade Hardtop -- Green --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725498884179",
+    "variant_sku": "GL39100-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1992-ford-f-150-nite-edition-black-greenlight?variant=41725428334675": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1992 Ford F-150 - Nite Edition -- Black --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725428334675",
+    "variant_sku": "GL39100-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1972-cadillac-sedan-deville-blue-black-greenlight?variant=41725338976339": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1972 Cadillac Sedan Deville -- Blue/Black --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725338976339",
+    "variant_sku": "GL39100-D",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1963-chevrolet-impala-sport-coupe-maroon-greenlight?variant=41725312696403": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1963 Chevrolet Impala Sport Coupe -- Maroon --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725312696403",
+    "variant_sku": "GL39100-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1964-ford-thunderbird-hardtop-red-greenlight?variant=41725310664787": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1964 Ford Thunderbird Hardtop -- Maroon --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725310664787",
+    "variant_sku": "GL39100-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-volkswagen-type-2-kombi-dutch-national-police-greenlight?variant=41725309091923": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Volkswagen Type 2 Kombi -- Dutch National Police --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725309091923",
+    "variant_sku": "GL36050-5",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1975-volkswagen-rabbit-white-greenlight?variant=41725308534867": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1975 Volkswagen Rabbit -- White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725308534867",
+    "variant_sku": "GL36050-4",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-volkswagen-beetle-classic-michelin-tyres-greenlight?variant=41725308305491": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Volkswagen Beetle Classic -- Michelin Tyres --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725308305491",
+    "variant_sku": "GL36050-3",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1973-vw-type-2-kombi-westfalia-campmobile-flower-power-greenlight?variant=41725308043347": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 VW Type 2 Kombi Westfalia Campmobile -- Flower Power --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725308043347",
+    "variant_sku": "GL36050-2",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1969-volkswagen-type-2-kombi-double-cab-pickup-red-white-greenlight?variant=41725307322451": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1969 Volkswagen Type 2 Kombi Double Cab Pickup -- Red/White --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725307322451",
+    "variant_sku": "GL36050-1",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-monster-truck-1975-ford-f-250-earthquake-greenlight?variant=41725303455827": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Monster Truck -- 1975 Ford F-250 -- Earthquake --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725303455827",
+    "variant_sku": "GL49040-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-monster-truck-1978-ford-f-250-above-beyond-greenlight?variant=41725299425363": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Monster Truck -- 1978 Ford F-250 -- Above & Beyond --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725299425363",
+    "variant_sku": "GL49040-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-monster-truck-1996-ford-f-250-bigfoot-5-greenlight?variant=41725298475091": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Monster Truck -- 1996 Ford F-250 -- Bigfoot #5 --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725298475091",
+    "variant_sku": "GL49040-E",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-monster-truck-1974-ford-f-250-bigfoot-1-greenlight?variant=41725298344019": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Monster Truck -- 1974 Ford F-250 -- Bigfoot #1 --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725298344019",
+    "variant_sku": "GL49040-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-monster-truck-1972-chevrolet-c20-big-bear-greenlight?variant=41725297819731": {
+    "checked": "2026-12-24T09:12:46.262081+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Monster Truck -- 1972 Chevrolet C20 -- Big Bear --  Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41725297819731",
+    "variant_sku": "GL49040-F",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
   }
 }

@@ -3685,6 +3685,18 @@
       "photo": null
     },
     {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-997P-PPIG",
+      "name": "1:64 Porsche 911 (997) PANDEM -- Pink Pig Tribute -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-997-pandem-pink-pig-tribute-inno64?variant=46397461561427",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -7763,6 +7775,16 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1974-porsche-911-carrera-rsr-3-0-wallys-jeans-para64?variant=42296381276243"
+    },
+    {
+      "manufacturer": "Almost Real",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "6K0000201",
+      "variant_id": 46029357940819,
+      "title": "1:64 RWB 993 (Porsche 911) -- \"Army Girl\" Purple -- AR Kaizo",
+      "variant": "Default Title",
+      "vendor": "AR Kaizo",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-993-porsche-911-army-girl-purple-ar-kaizo?variant=46029357940819"
     }
   ]
 }
