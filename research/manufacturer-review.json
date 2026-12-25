@@ -3962,6 +3962,18 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64-TL054-YL",
+      "name": "Tarmac Works 1:64 Porsche 993 Remastered Gunther Werks in Yellow",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-993-remastered-gunther-werks-in-yellow?variant=43520202899712",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -8139,6 +8151,16 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-sunny-hakotora-pick-up-truck-inazuma-work?variant=43786828710144"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-400R-SIL",
+      "variant_id": 43737385861376,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R33) NISMO 400R in Sonic Silver",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r33-nismo-400r-in-sonic-silver?variant=43737385861376"
     }
   ]
 }
