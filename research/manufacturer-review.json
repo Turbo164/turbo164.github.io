@@ -3974,6 +3974,114 @@
     },
     {
       "manufacturer": "Tarmac Works",
+      "productCode": "T64G-007-SL",
+      "name": "Tarmac Works 1:64 Toyota Chaser (JZX100) in Silver Metallic Special Edition",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-toyota-chaser-jzx100-in-silver-metallic-special-edition?variant=43318502752512",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-RWB997-OBF",
+      "name": "1:64 RWB 997 (Porsche 911) -- Black w/Orange Flames -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-997-porsche-911-black-w-orange-flames-inno64?variant=68413551575123",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-F036-LH2",
+      "name": "Tarmac Works 1:64 Mercedes-AMG F1 W11 EQ Performance, Barcelona Pre-season Testing 2020 Lewis Hamilton",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-mercedes-amg-f1-w11-eq-performance-barcelona-pre-season-testing-2020-lewis-hamilton?variant=43594350395648",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-LBMIURA-01",
+      "name": "1:64 Lamborghini Miura GT LB-Silhouette WORKS  -- #58 White -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-miura-gt-lb-silhouette-works-58-white-inno64?variant=68413544988755",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR017",
+      "name": "1:64 Peterbilt 379 -- White -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-peterbilt-379-white-ixo-models-truck?variant=50539678957651",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640451",
+      "name": "1:64 Honda S2000 PANDEM -- Silver -- Pop Race PR640451",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-pandem-silver-pop-race?variant=68023912235091",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-RWB997-CDE26",
+      "name": "1:64 RWB 997 (Porsche 911) -- \u201cMusashi Yamato\u201d White - EVENT EXCLUSIVE -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-997-porsche-911-musashi-yamato-white-event-exclusive-inno64?variant=68415688736851",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "IXO Models",
+      "productCode": "U64TR016",
+      "name": "1:64 GMC Astro 95 -- Green / Blue / Black -- IXO Models Truck",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-gmc-astro-95-green-blue-black-ixo-models-truck?variant=50539672600659",
+      "vendor": "IXO Models",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640335",
+      "name": "1:64 Nissan Fairlady 280ZX PANDEM -- ADVAN -- Pop Race PR640335",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-280zx-pandem-advan-pop-race?variant=68023874846803",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
       "variant": "Default Title",
@@ -8161,6 +8269,56 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r33-nismo-400r-in-sonic-silver?variant=43737385861376"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64R-R34-AD",
+      "variant_id": 43539842957568,
+      "title": "INNO64 1:64 Nissan Skyline (ER34) Super Silhouette \"LBWK\" with \"ADVAN\" Livery",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-er34-super-silhouette-lbwk-with-advan-livery?variant=43539842957568"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJR642041C",
+      "variant_id": 43551971049728,
+      "title": "Hobby Japan 1:64 Subaru Impreza WRC 1997 #3 (TOUR DE COURSE) / WINNER",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-impreza-wrc-1997-3-tour-de-course-winner?variant=43551971049728"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJR642041A",
+      "variant_id": 43481614811392,
+      "title": "Hobby Japan 1:64 Subaru Impreza WRC 1997 #3 Monte Carlo",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-impreza-wrc-1997-3-monte-carlo?variant=43481614811392"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ643008DA",
+      "variant_id": 43484011790592,
+      "title": "Hobby Japan 1:64 Toyota SPRINTER TRUENO GT APEX AE86 / INITIAL D VS Takeshi Nakazato With Takumi Fujiwara Figure",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-toyota-sprinter-trueno-gt-apex-ae86-initial-d-vs-takeshi-nakazato-with-takumi-fujiwara-figure?variant=43484011790592"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ643008DB",
+      "variant_id": 43484014936320,
+      "title": "Hobby Japan 1:64 Toyota SPRINTER TRUENO GT APEX AE86 / INITIAL D VS Ryosuke Takahashi With Takumi Fujiwara Figure",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-toyota-sprinter-trueno-gt-apex-ae86-initial-d-vs-ryosuke-takahashi-with-takumi-fujiwara-figure?variant=43484014936320"
     }
   ]
 }
