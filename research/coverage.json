@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-25T09:08:21.568145+07:00",
+  "time": "2026-12-25T16:51:03.411160+07:00",
   "pilot_only": false,
   "version": "8.0",
   "catalog_master_commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "catalog_master_count": 715,
   "official_exact_candidates": 59,
   "independent_exact_candidates": 0,
-  "new_leads": 73,
+  "new_leads": 86,
   "historical_master_present": false,
-  "cumulative_count": 11494,
-  "review_candidates": 5144,
-  "elapsed_research_seconds": 1618,
+  "cumulative_count": 11580,
+  "review_candidates": 5230,
+  "elapsed_research_seconds": 1448,
   "catalog_count": 715,
-  "lead_count": 11494,
+  "lead_count": 11580,
   "sources": [
     [
       "https://www.modelcarshouston.com",
@@ -24,19 +24,20 @@
     [
       "https://www.anthonysdiecasts.com.au",
       "new manufacturer/SKU pairs",
-      55,
+      84,
       "new source listings",
-      73
+      86
     ],
     [
       "V7 research replay",
       {
-        "live exact match for publication review": 8,
+        "live exact match for publication review": 9,
         "existing catalog SKU": 291,
         "multi_or_random": 21,
-        "source unavailable": 4,
-        "pending live recheck": 16,
-        "accessory": 2
+        "source unavailable": 2,
+        "accessory": 2,
+        "exact SKU missing or ambiguous at source": 1,
+        "pending live recheck": 16
       }
     ],
     [
@@ -126,82 +127,15 @@
     [
       "wholesale",
       "new listing leads",
-      31,
+      41,
       0,
       "product links",
-      46
+      26
     ],
     [
       "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
-      44
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      39
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      40
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      45
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      45
+      "no parseable product links",
+      42
     ],
     [
       "hobbysearch",
@@ -211,49 +145,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1994guide.html",
+      "https://southtexasdiecast.com/hwguide/2001guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1995guide.html",
+      "https://southtexasdiecast.com/hwguide/2002guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1996guide.html",
+      "https://southtexasdiecast.com/hwguide/2003guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1997guide.html",
+      "https://southtexasdiecast.com/hwguide/2004guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1998guide.html",
+      "https://southtexasdiecast.com/hwguide/2010_2019_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/1999guide.html",
+      "https://southtexasdiecast.com/hwguide/a_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2000_2009_guide.html",
+      "https://southtexasdiecast.com/hwguide/a_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/2000guide.html",
+      "https://southtexasdiecast.com/hwguide/b_ccguide.html",
       0
     ],
     [
@@ -271,43 +205,43 @@
     [
       "V4.1",
       "new page inspections",
-      73,
+      86,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      63698,
+      64325,
       "exact scale/SKU matches",
-      663
+      672
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      3766
+      3791
     ],
     [
       "V4.5",
       "independent storefront searches",
-      554,
+      916,
       "wholesale SKU backlog",
       1948,
       "new search records inspected",
-      554
+      916
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      327,
+      330,
       "excluded or duplicate",
       345
     ],
     [
       "V5.0",
       "official exact variant matches",
-      125,
+      126,
       "errors",
       99
     ],
@@ -347,26 +281,27 @@
       "historical master available",
       false,
       "combined records",
-      11494,
+      11580,
       "cross-source candidates",
       0
     ]
   ],
   "v7_research_replay": {
-    "live exact match for publication review": 8,
+    "live exact match for publication review": 9,
     "existing catalog SKU": 291,
     "multi_or_random": 21,
-    "source unavailable": 4,
-    "pending live recheck": 16,
-    "accessory": 2
+    "source unavailable": 2,
+    "accessory": 2,
+    "exact SKU missing or ambiguous at source": 1,
+    "pending live recheck": 16
   },
   "publication": "no eligible additions",
-  "run_id": "51706886479",
+  "run_id": "51765836625",
   "run_attempt": "1",
   "commit": "5061c4c09331803f984381077b726c5cae28c59d",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-25T02:35:20.654990+00:00"
+  "report_completed_at": "2026-12-25T10:15:12.327770+00:00"
 }
