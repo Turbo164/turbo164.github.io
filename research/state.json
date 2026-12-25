@@ -7,9 +7,9 @@
   "Johnny Lightning": 1,
   "Auto World fingerprint": "d4cfc4b33073083410ff05faa46a179a111a74a698c35aa1a5b9897e4d57a78c",
   "Auto World": 1,
-  "Tarmac Works verify cursor": 1384,
+  "Tarmac Works verify cursor": 1399,
   "Hobby Japan verify cursor": 97,
-  "Johnny Lightning verify cursor": 509,
+  "Johnny Lightning verify cursor": 518,
   "Auto World verify cursor": 130,
   "ARBOX verify cursor": 5,
   "https://www.tarmacworks.com/collections/1-64-scale fingerprints": [
@@ -500,14 +500,14 @@
   "https://www.modelcarshouston.com/collections/ignition-model": 1,
   "https://www.modelcarshouston.com/collections/greenlight": 1,
   "https://www.modelcarshouston.com/collections/m2-machines": 1,
-  "collection_rotation": 8,
-  "v61 extra last wholesale": "1967b91be08fecdcb41c75502bd86a01706c9bf5bdf0888add20a0eccd12e4ea",
-  "v61 extra wholesale": 31,
-  "v61 historical cursor": 33,
+  "collection_rotation": 9,
+  "v61 extra last wholesale": "437adb7c8442ee37738cd008396e297d7ee8d03dc587c907db7bebb4b1356349",
+  "v61 extra wholesale": 41,
+  "v61 historical cursor": 41,
   "MINI GT verify cursor": 184,
   "DCP/First Gear verify cursor": 59,
-  "INNO64 verify cursor": 295,
-  "Pop Race verify cursor": 451,
+  "INNO64 verify cursor": 307,
+  "Pop Race verify cursor": 458,
   "Kilo Works verify cursor": 0,
   "M2 Machines verify cursor": 141,
   "Almost Real verify cursor": 21,
@@ -516,16 +516,16 @@
   "Trends Hobby verify cursor": 23,
   "MotorHelix verify cursor": 106,
   "Model Model verify cursor": 20,
-  "BM Creations verify cursor": 109,
+  "BM Creations verify cursor": 120,
   "Diecast Masters verify cursor": 46,
   "Majorette verify cursor": 108,
   "CM Model verify cursor": 45,
   "Liomio verify cursor": 5,
   "Hot Wheels verify cursor": 2017,
-  "Ignition Model verify cursor": 47,
+  "Ignition Model verify cursor": 48,
   "Schuco & Tarmac Works verify cursor": 2,
   "IXO Models verify cursor": 105,
-  "Maisto verify cursor": 40,
+  "Maisto verify cursor": 41,
   "Bburago verify cursor": 14,
   "Sun Star verify cursor": 2,
   "Shoom64 Models verify cursor": 1,
@@ -542,10 +542,10 @@
   "Works Model verify cursor": 17,
   "XCarToys verify cursor": 0,
   "Motor City Classics verify cursor": 1,
-  "Minichamps verify cursor": 24,
+  "Minichamps verify cursor": 26,
   "American Diorama verify cursor": 2,
   "Autoart verify cursor": 11,
-  "wholesale search cursor": 1649,
+  "wholesale search cursor": 255,
   "Kyosho verify cursor": 35,
   "Muscle Machines verify cursor": 41,
   "Panzerkampf verify cursor": 0,
@@ -563,39 +563,39 @@
   "Code 3 verify cursor": 0,
   "v63_source_health": {
     "https://www.modelcarshouston.com/collections/ignition-model": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 250
     },
     "https://www.kaidohouse.com/collections/diecast": {
-      "checked": "2026-12-24T23:59:47.226883+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "error": "adaptive skip: blocked source"
     },
     "https://www.autoworldstore.com/collections/die-cast-1": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 123
     },
     "https://www.autoworldstore.com/collections/diecast": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 86
     },
     "https://www.tarmacworks.com/collections/1-64-scale": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 245
     },
     "https://www.modelcarshouston.com/collections/hobby-japan-minicar-project": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 250
     },
     "https://www.autoworldstore.com/collections/johnny-lightning-1-64-scale": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 103
     },
     "https://www.autoworldstore.com/collections/auto-world-1-64-scale": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 77
     },
     "https://www.modelcarshouston.com/collections/mini-gt": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 250
     },
     "https://www.modelcarshouston.com/collections/m2-machines": {
@@ -615,11 +615,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     "https://www.kaidohouse.com/collections/all": {
-      "checked": "2026-12-24T23:59:47.226883+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "error": "adaptive skip: blocked source"
     },
     "https://www.tarmacworks.com/collections/all": {
-      "checked": "2026-12-25T04:55:19.664836+07:00",
+      "checked": "2026-12-25T09:08:21.568145+07:00",
       "products": 250
     },
     "https://www.modelcarshouston.com/collections/greenlight": {
@@ -732,7 +732,7 @@
   ],
   "https://www.autoworldstore.com/collections/diecast": 1,
   "Kaido House verify cursor": 90,
-  "v63_retailer_rotation": 4,
+  "v63_retailer_rotation": 5,
   "Forces of Valor verify cursor": 0,
   "v64_cooldown": {
     "https://www.modelcarshouston.com/collections/pop-race": {
@@ -7506,7 +7506,7 @@
       "record": null
     }
   },
-  "v7_replay_cursor": 59,
+  "v7_replay_cursor": 9,
   "https://www.tarmacworks.com/collections/all fingerprints": [
     "9fcfe12c088b08f5f3c52dfe1333885b757200643f1227ea5705f1c2bbd0d67c",
     "591cb83e6843fde4354fbfdc97de1a0cd1140c81d01ef8b0d76ea1b535e7a2e0",
@@ -7518,15 +7518,15 @@
   ],
   "https://www.tarmacworks.com/collections/all": 1,
   "mixed_store_pages": {
-    "https://www.modelcarshouston.com": 9,
-    "https://www.anthonysdiecasts.com.au": 45
+    "https://www.modelcarshouston.com": 10,
+    "https://www.anthonysdiecasts.com.au": 46
   },
   "INNO Models verify cursor": 228,
   "Inno Models verify cursor": 97,
   "One Model verify cursor": 6,
   "Honda verify cursor": 0,
   "Model-Model verify cursor": 38,
-  "Mini GT verify cursor": 647,
+  "Mini GT verify cursor": 659,
   "Highway Replicas verify cursor": 23,
   "PARA64 verify cursor": 51,
   "Oz Wheels verify cursor": 59,
@@ -7534,7 +7534,7 @@
   "AR Box verify cursor": 13,
   "MOTORHELIX verify cursor": 0,
   "AUTOart verify cursor": 5,
-  "CM-Model verify cursor": 54,
+  "CM-Model verify cursor": 55,
   "Motorhelix verify cursor": 83,
   "Make Up Co., Ltd. verify cursor": 8,
   "QubeCarz verify cursor": 9,
@@ -7546,11 +7546,11 @@
   "Polistil verify cursor": 4,
   "Biante verify cursor": 37,
   "Authentic Collectables verify cursor": 8,
-  "Greenlight verify cursor": 136,
+  "Greenlight verify cursor": 137,
   "Shelby Collectibles verify cursor": 0,
   "Centauria / IXO Models verify cursor": 9,
   "Whelart verify cursor": 0,
-  "Classic Carlectables verify cursor": 0,
+  "Classic Carlectables verify cursor": 1,
   "CMC verify cursor": 0,
   "Hung Hing Collectibles verify cursor": 0,
   "ACE Models verify cursor": 1,
