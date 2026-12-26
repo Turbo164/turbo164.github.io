@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-26T00:01:55.428288+07:00",
+    "checked": "2026-12-26T16:23:26.582401+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 49
+    "v43_attempts": 50
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-26T00:01:55.428288+07:00",
+    "checked": "2026-12-26T16:23:26.582401+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 49
+    "v43_attempts": 50
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-26T00:01:55.428288+07:00",
+    "checked": "2026-12-26T16:23:26.582401+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 49
+    "v43_attempts": 50
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-26T00:01:55.428288+07:00",
+    "checked": "2026-12-26T16:23:26.582401+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 49
+    "v43_attempts": 50
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -109704,6 +109704,1176 @@
     "variant_id": "40981374435411",
     "variant_sku": "PR64-997-LWGU",
     "vendor": "Pop Race",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-dodge-viper-acr-extreme-white-w-blue-stripes-tarmac-works?variant=40830606704723": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Dodge Viper ACR Extreme -- White w/Blue Stripes -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40830606704723",
+    "variant_sku": "T64G-TL028-CE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rat-fink-we-haul-it-all-4-wheel-enclosed-car-transport-trailer-auto-world?variant=40830609457235": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rat-Fink: We Haul it All -- 4-Wheel Enclosed Car Trailer -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40830609457235",
+    "variant_sku": "AWSP106",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1960-volkswagen-vw-delivery-van-bazooka-bubble-gum-m2-machines?variant=40830631542867": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1960 Volkswagen (VW) Delivery Van -- Bazooka Bubble Gum -- M2 Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40830631542867",
+    "variant_sku": "M231500-HS34",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1987-buick-gnx-white-muscle-machines-series-4?variant=40839402061907": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1987 Buick GNX -- White -- Muscle Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839402061907",
+    "variant_sku": "MMS-24",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-190e-2-5-16-evo-ii-1991-dtm-michael-schumacher-mini-gt?variant=40853836234835": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 190E 2.5 16 Evo II -- 1991 DTM Michael Schumacher -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40853836234835",
+    "variant_sku": "MGT00366",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-lc76-2014-japan-auto-federation-para64?variant=40845931020371": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser LC76 2014 -- Japan Auto Federation -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931020371",
+    "variant_sku": "PA-65317",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lbwk-nissan-e-r34-super-silhouette-skyline-gtr-5-red-black-cm-model?variant=40830670602323": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan R34 Skyline GTR LBWK Super Silhouette -- #5 Red/Black -- CM-Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40830670602323",
+    "variant_sku": "CM64-ER34-01",
+    "vendor": "CM-Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-18-2022-pierre-gasly-scuderia-alphatauri-at03-spark-f1?variant=40843824234579": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Pierre Gasly -- #10 Scuderia Alphatauri AT03 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843824234579",
+    "variant_sku": "Y252",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2021-jamie-whincup-last-solo-drive-red-bull-ampol-racing-biante?variant=40847609790547": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2021 Jamie Whincup -- Last Solo Drive -- Red Bull Ampol Racing -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847609790547",
+    "variant_sku": "B64H21Z",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-camaro-gen3-supercar-2022-testing-livery-authentic?variant=40848800546899": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Camaro Gen3 Supercar -- 2022 Testing Livery -- Authentic Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40848800546899",
+    "variant_sku": "ACD64C22A",
+    "vendor": "Authentic Collectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-the-a-team-van-1983-gmc-vandura-greenlight?variant=40829698670675": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1983 GMC Vandura: The A-Team Van -- 1983-87 TV Series -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40829698670675",
+    "variant_sku": "GL44790-B",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-paul-morris-sirromet-wines-classic-carlectables?variant=40828135342163": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Paul Morris -- Sirromet Wines -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828135342163",
+    "variant_sku": "64075",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1949-mercury-custom-coupe-dark-red-muscle-machines-series-4?variant=40839401537619": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1949 Mercury Custom Coupe -- Dark Red w/Flames -- Muscle Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839401537619",
+    "variant_sku": "MMS-22",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-corvette-c8-r-4-2020-imsa-24-hrs-of-daytona-mini-gt?variant=40847518761043": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Corvette C8.R -- #4 2020 IMSA 24 Hrs of Daytona -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847518761043",
+    "variant_sku": "MGT00254",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-lc76-2014-international-red-cross-para64?variant=40845930987603": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser LC76 2014 -- International Red Cross -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845930987603",
+    "variant_sku": "PA-55318",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-esteban-ocon-bahrain-gp-alpine-a522-spark-f1?variant=40843824169043": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Esteban Ocon -- Bahrain GP -- #31 Alpine A522 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843824169043",
+    "variant_sku": "Y251",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-camaro-gen3-supercar-2021-bathurst-1000-launch-authentic?variant=40848798613587": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Camaro Gen3 Supercar -- 2021 Bathurst 1000 Launch -- Authentic Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40848798613587",
+    "variant_sku": "ACD64C21A",
+    "vendor": "Authentic Collectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-andrew-jones-garry-rogers-motorsport-classic-carlectables?variant=40828134555731": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Andrew Jones *SIGNED* -- Garry Rogers -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828134555731",
+    "variant_sku": "64091",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1966-chevrolet-c60-flatbed-1961-cadillac-muscle-machines-transports?variant=40839334461523": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1966 Chevrolet C60 Flatbed & 1961 Cadillac -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839334461523",
+    "variant_sku": "MMTS-13",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-urus-arancio-borealis-orange-mini-gt?variant=40847513911379": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Urus -- Arancio Borealis Orange -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847513911379",
+    "variant_sku": "MGT00360",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fn2-euro-race-livery-para64?variant=40845930922067": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic Type R (FN2 Euro) -- Race Livery -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845930922067",
+    "variant_sku": "PA-55397",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-fernando-alonso-bahrain-gp-alpine-a522-spark-f1?variant=40843823579219": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Fernando Alonso -- Bahrain GP -- #14 Alpine A522 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843823579219",
+    "variant_sku": "Y250",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-cameron-mcconville-garry-rogers-motorsport-classic-carlectables?variant=40828132065363": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Cameron McConville -- Garry Rogers Motorsport -- Classic Carlectables Signed on Backing Card",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828132065363",
+    "variant_sku": "64090-S",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1950-ford-coe-flatbed-1964-shelby-cobra-muscle-machines-transports?variant=40839332790355": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1950 Ford COE Flatbed & 1964 Shelby Cobra -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839332790355",
+    "variant_sku": "MMTS-15",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr-anniversary-blossom-yellow-mini-gt-porsche?variant=40847513583699": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR Anniversary -- Blossom Yellow -- Mini GT Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847513583699",
+    "variant_sku": "MGT00358",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fn2-euro-white-w-carbon-hood-para64?variant=40845930594387": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic Type R (FN2 Euro) -- White w/Carbon Hood -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845930594387",
+    "variant_sku": "PA-65398",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-zhou-guanyu-77-alfa-romeo-c42-spark-f1?variant=40843838062675": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Zhou GuanYu -- #24 Alfa Romeo C42 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843838062675",
+    "variant_sku": "Y261",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-cameron-mcconville-garry-rogers-motorsport-classic-carlectables?variant=40828132098131": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Cameron McConville -- Garry Rogers Motorsport -- Classic Carlectables Not Signed",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828132098131",
+    "variant_sku": "64090",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1950-ford-coe-flatbed-1966-ford-gt-40-muscle-machines-transports?variant=40839331872851": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1950 Ford COE Flatbed & 1966 Ford GT-40 -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839331872851",
+    "variant_sku": "MMTS-12",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bentley-flying-spur-neptune-blue-mini-gt?variant=40847513485395": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bentley Flying Spur -- Neptune Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847513485395",
+    "variant_sku": "MGT00351",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-71-short-wheel-base-2014-2023-autosalon-para64?variant=40845929087059": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser 71 Short Wheel Base 2014 -- 2023 Autosalon -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845929087059",
+    "variant_sku": "PA-55563",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-valterri-bottas-77-alfa-romeo-c42-spark-f1?variant=40843835179091": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Valterri Bottas -- #77 Alfa Romeo C42 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843835179091",
+    "variant_sku": "Y260",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-greg-ritter-ford-performance-racing-classic-carlectables?variant=40828128723027": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Greg Ritter -- Ford Performance Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828128723027",
+    "variant_sku": "64076",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1953-mack-b-61-flatbed-1941-willys-gasser-muscle-machines-transports?variant=40839331119187": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1953 Mack B-61 Flatbed & 1941 Willys Gasser -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839331119187",
+    "variant_sku": "MMTS-11",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r34-v-spec-ii-digital-camouflage-purple-mini-gt?variant=40843860607059": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R34) V-Spec II -- Digital Camouflage Purple -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843860607059",
+    "variant_sku": "MGT00446",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-71-short-wheel-base-2014-sandy-taupe-para64?variant=40845929054291": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Land Cruiser 71 Short Wheel Base 2014 -- Sandy Taupe -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845929054291",
+    "variant_sku": "PA-65564",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-george-russell-mercedes-amg-w13-e-spark-f1?variant=40843831967827": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 George Russell -- #63 Mercedes-AMG W13 E -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843831967827",
+    "variant_sku": "Y257",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-jason-bright-ford-performance-racing-classic-carlectables?variant=40828128165971": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Jason Bright -- Ford Performance Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828128165971",
+    "variant_sku": "64077",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-jdm-flatbed-rwb-porsche-993-911-muscle-machines-transports?variant=40839329808467": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 JDM Flatbed & RWB Porsche 993 911 -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839329808467",
+    "variant_sku": "MMTS-10",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-pagani-zonda-hp-barchetta-rosso-dubai-red-mini-gt?variant=40843865456723": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Pagani Zonda HP Barchetta -- Rosso Dubai (Red) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843865456723",
+    "variant_sku": "MGT00432",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-2023-type-r-fl5-sonic-grey-pearl-para64?variant=40845928988755": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic 2023 Type R FL5 -- Sonic Grey Pearl -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845928988755",
+    "variant_sku": "PA-65584",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-lewis-hamilton-mercedes-amg-w13-e-spark-f1?variant=40843829542995": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Lewis Hamilton -- #44 Mercedes-AMG W13 E -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843829542995",
+    "variant_sku": "Y256",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-steve-owen-britek-motorsport-classic-carlectables?variant=40828126724179": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Steve Owen -- Britek Motorsport -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828126724179",
+    "variant_sku": "64088",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1953-mack-b-61-flatbed-1968-dodge-dart-muscle-machines-transports?variant=40839327187027": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1953 Mack B-61 Flatbed & 1968 Dodge Dart -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839327187027",
+    "variant_sku": "MMTS-09",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-defender-110-1989-camel-trophy-amazon-team-france-mini-gt?variant=40843863031891": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover Defender 110 -- 1989 Camel Trophy Amazon Team France -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843863031891",
+    "variant_sku": "MGT00463",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-2023-type-r-fl5-boost-blue-pearl-para64?variant=40845928955987": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic 2023 Type R FL5 -- Boost Blue Pearl -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845928955987",
+    "variant_sku": "PA-65583",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-sergio-perez-red-bull-rb18-spark-f1?variant=40843826724947": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Sergio Perez -- #11 Red Bull RB18 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843826724947",
+    "variant_sku": "Y255",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-jason-bargwanna-larkham-motorsport-classic-carlectables?variant=40828125478995": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Jason Bargwanna -- Larkham Motorsport -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828125478995",
+    "variant_sku": "64092",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1950-ford-coe-flatbed-1932-roadster-muscle-machines-transports?variant=40839325843539": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1950 Ford COE Flatbed & 1932 Roadster -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839325843539",
+    "variant_sku": "MMTS-08",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m4-gt3-96-2022-imsa-daytona-24-hrs-mini-gt?variant=40843862081619": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M4 GT3 -- #96 2022 IMSA Daytona 24 Hrs -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843862081619",
+    "variant_sku": "MGT00462",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2018-australian-gt-championship-24-kfc-audi-r8-lms-para64?variant=40845928857683": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2018 Australian GT Championship -- #24 KFC Audi R8 LMS -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845928857683",
+    "variant_sku": "PA-55263",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2022-max-verstappen-red-bull-rb18-spark-f1?variant=40843824791635": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2022 Max Verstappen -- #1 Red Bull RB18 -- Spark F1 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843824791635",
+    "variant_sku": "Y254",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-mark-winterbottom-larkham-motorsport-classic-carlectables?variant=40828125315155": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Mark Winterbottom -- Larkham Motorsport -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828125315155",
+    "variant_sku": "64093",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1966-chevrolet-c60-flatbed-1969-el-camino-muscle-machines-transports?variant=40839324893267": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1966 Chevrolet C60 Flatbed & 1969 El Camino -- Muscle Machines Transports Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839324893267",
+    "variant_sku": "MMTS-07",
+    "vendor": "Muscle Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-targa-4s-heritage-design-edition-cherry-red-mini-gt?variant=40843861885011": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 Targa 4S Heritage Design Edition -- Cherry Red -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843861885011",
+    "variant_sku": "MGT00461",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-paul-dumbrell-team-perkins-racing-classic-carlectables?variant=40828095758419": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Paul Dumbrell -- Team Perkins Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828095758419",
+    "variant_sku": "64074",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-lb-works-limited-edition-matt-silver-mini-gt?variant=40843860508755": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador LB-WORKS -- Limited Edition Matt Silver -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843860508755",
+    "variant_sku": "MGT00449",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-greg-murphy-supercheap-auto-racing-classic-carlectables?variant=40828091072595": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Greg Murphy -- Supercheap Auto Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828091072595",
+    "variant_sku": "64080",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-version-st-2023-seiran-blue-mini-gt?variant=40843860279379": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady Z Version ST 2023 -- Seiran Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843860279379",
+    "variant_sku": "MGT00452",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-russell-ingall-stone-brothers-racing-classic-carlectables?variant=40828077703251": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Russell Ingall -- Stone Brothers Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828077703251",
+    "variant_sku": "64087",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lincoln-capri-1954-black-mini-gt?variant=40843860050003": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lincoln Capri 1954 -- Black -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843860050003",
+    "variant_sku": "MGT00448",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2004-russell-ingall-championship-runner-up-classic-carlectables?variant=41238701211731": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2004 Russell Ingall -- Championship Runner Up -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41238701211731",
+    "variant_sku": "64072",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hyundai-kona-n-sonic-blue-mini-gt?variant=40843854807123": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Hyundai KONA N -- Sonic Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843854807123",
+    "variant_sku": "MGT00454",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-paul-weel-supercheap-auto-racing-classic-carlectables?variant=40828073574483": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Paul Weel -- Supercheap Auto Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828073574483",
+    "variant_sku": "64081",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-992-gt3-white-mini-gt?variant=40843854774355": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 (992) GT3 -- White -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843854774355",
+    "variant_sku": "MGT00478",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2006-james-courtney-stone-brothers-racing-classic-carlectables?variant=41238701146195": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2006 James Courtney -- Stone Brothers Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41238701146195",
+    "variant_sku": "64104",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-corvette-z06-2023-torch-red-mini-gt?variant=40843853889619": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Corvette Z06 2023 -- Torch Red -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843853889619",
+    "variant_sku": "MGT00477",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-steven-ellery-team-betta-electrical-classic-carlectables?variant=40828066791507": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Steven Ellery -- Team Betta Electrical -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828066791507",
+    "variant_sku": "64070",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ford-gt-alan-mann-heritage-edition-mini-gt?variant=40843852415059": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ford GT -- Alan Mann Heritage Edition -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843852415059",
+    "variant_sku": "MGT00476",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-craig-lowndes-championship-runner-up-classic-carlectables?variant=40828065185875": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Craig Lowndes -- Championship Runner-Up -- Classic Carlectables Signed on Backing Card",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828065185875",
+    "variant_sku": "64098-S",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-sto-blue-laufey-mini-gt?variant=40843851661395": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Hurac\u00e1n STO -- Blue Laufey -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843851661395",
+    "variant_sku": "MGT00475",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-craig-lowndes-championship-runner-up-classic-carlectables?variant=40828065218643": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Craig Lowndes -- Championship Runner-Up -- Classic Carlectables Not Signed",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828065218643",
+    "variant_sku": "64098",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ford-gt-mk-ii-ford-performance-mini-gt?variant=40843865915475": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ford GT MK II -- Ford Performance -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40843865915475",
+    "variant_sku": "MGT00429",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2005-glenn-seton-westpoint-dick-johnson-racing-classic-carlectables?variant=40822046228563": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2005 Glenn Seton -- Westpoint Dick Johnson Racing -- Classic Carlectables Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40822046228563",
+    "variant_sku": "64079",
+    "vendor": "Classic Carlectables",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lancia-delta-hf-integrale-evoluzione-martini-racing-mini-gt?variant=40845932331091": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lancia Delta HF Integrale Evoluzione -- Martini Racing -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845932331091",
+    "variant_sku": "MGT00300",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lancia-delta-hf-integrale-1992-rally-1000-lakes-winner-3-mini-gt?variant=40845932068947": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lancia Delta HF Integrale -- Martini 1992 Rally 1000 Lakes Winner #3 -- Min Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845932068947",
+    "variant_sku": "MGT00322",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1991-mark-skaife-macau-gp-2-nissan-skyline-gt-r-r32-mini-gt?variant=40845932003411": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1991 Mark Skaife Macau GP -- #2 Nissan Skyline GT-R (R32) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845932003411",
+    "variant_sku": "MGT00377",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-190e-2-5-16-evolution-ii-1991-dtm-78-lohr-mini-gt?variant=40845931577427": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 190E 2.5 16 Evolution II -- 1991 DTM #78 Lohr -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931577427",
+    "variant_sku": "MGT00395",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r34-v-spec-n1-white-mini-gt?variant=40845931544659": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R34) V-Spec N1 -- White -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931544659",
+    "variant_sku": "MGT00397",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m4-gt3-1-2022-12h-mugello-winner-mini-gt?variant=40845931511891": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M4 GT3 -- #1 2022 12H Mugello Winner -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931511891",
+    "variant_sku": "MGT00439",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bentley-continental-gt-speed-anthracite-satin-mini-gt?variant=40845931413587": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bentley Continental GT Speed -- Anthracite Satin -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931413587",
+    "variant_sku": "MGT00442",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-chevrolet-corvette-z06-2023-accelerate-yellow-mini-gt?variant=40845931380819": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Chevrolet Corvette Z06 2023 -- Accelerate Yellow -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931380819",
+    "variant_sku": "MGT00441",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bugatti-chiron-super-sport-white-mini-gt?variant=40845931315283": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bugatti Chiron Super Sport -- White -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931315283",
+    "variant_sku": "MGT00440",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-pagani-huayra-roadster-black-mini-gt?variant=40845931216979": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Pagani Huayra Roadster -- Black -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40845931216979",
+    "variant_sku": "MGT00417",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-ap2-mugen-monte-carlo-blue-pearl-mini-gt?variant=40839831421011": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 (AP2) MUGEN -- Monte Carlo Blue Pearl -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40839831421011",
+    "variant_sku": "MGT00493-R",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r34-m-spec-silica-breath-gold-mini-gt?variant=40837705957459": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R34) M-Spec -- Silica Breath Gold -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40837705957459",
+    "variant_sku": "MGT00348",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m4-gt3-2021-presentation-livery-mini-gt?variant=40837705171027": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M4 GT3 2021 -- Presentation Livery -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40837705171027",
+    "variant_sku": "MGT00347",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-fairlady-z-motul-v1-kaidohouse-x-mini-gt?variant=40837704351827": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO Fairlady Z -- MOTUL V1 -- Kaido House x Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40837704351827",
+    "variant_sku": "KHMG035",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-510-wagon-wagon-fire-v1-kaidohouse-x-mini-gt?variant=40837703729235": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO 510 Wagon -- Wagon Fire V1 -- Kaido House x Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40837703729235",
+    "variant_sku": "KHMG020",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-510-street-tanto-v1-white-kaidohouse-x-mini-gt?variant=40828154740819": {
+    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun 510 Street -- Tanto V1 (White) -- Kaido House x Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40828154740819",
+    "variant_sku": "KHMG041",
+    "vendor": "Mini GT",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }
