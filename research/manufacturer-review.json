@@ -4285,6 +4285,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2797",
+      "name": "Ignition Model 1:64 Nissan Skyline (R35) GT-R Pandem in Yellow Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r35-gt-r-pandem-in-yellow-metallic?variant=42375282983168",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640161",
+      "name": "1:64 Nissan Skyline GT-R (KPGC10) Hakosuka V8 -- Coke Zero - Japan -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-kpgc10-hakosuka-v8-coca-cola-black-japan-pop-race?variant=44514652160083",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64-TL053-BLW",
+      "name": "Tarmac Works 1:64 Porsche 997 Old New Blue & White Edition",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-porsche-997-old-new-blue-white-edition?variant=42526052647168",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2767",
+      "name": "*PREORDER* Ignition Model 1:64 Nissan Skyline (R35) GT-R Pandem in Orange / Black",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r35-gt-r-pandem-in-orange-black?variant=42511526658304",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64G-018-PU",
+      "name": "Tarmac Works 1:64 Nissan Silvia S14 Vertex Edition in Purple Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-tarmac-works-1-64-nissan-silvia-s14-vertex-edition-in-purple-metallic?variant=42526027940096",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2766",
+      "name": "Ignition Model 1:64 Nissan Skyline (R35) GT-R Pandem in Green / Black",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r35-gt-r-pandem-in-green-black?variant=42511525839104",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -8553,6 +8625,16 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r33-in-championship-blue?variant=43416284791040"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-RS500-MGP22HT",
+      "variant_id": 43914958307584,
+      "title": "INNO64 1:64 FORD SIERRA RS500 COSWORTH #7 \"Hutchison Telecom\" Macau Guia Race 1989 Macau Grand Prix 2022 Special Edition",
+      "variant": "Default Title",
+      "vendor": "Inno Models",
+      "url": "https://www.modelcarshouston.com/products/inno64-1-64-ford-sierra-rs500-corswoth-7-hutchison-telecom-macau-guia-race-1989-macau-grand-prix-2022-special-edition?variant=43914958307584"
     }
   ]
 }
