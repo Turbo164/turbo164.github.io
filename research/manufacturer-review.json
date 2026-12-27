@@ -4441,6 +4441,66 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2408",
+      "name": "Ignition Model 1:64 Toyota 86 Pandem Widebody V3 in White",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/ignition-model-1-64-toyota-86-pandem-widebody-v3-in-white?variant=42276332732672",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64-043-SOUZA",
+      "name": "Tarmac Works 1:64 Audi R8 LMS 2019 GT World Challenge Asia Esports Championship 2020 #26",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/tarmac-works-1-64-audi-r8-lms-2019-gt-world-challenge-asia-esports-championship-2020-26?variant=42479756804352",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2383",
+      "name": "Ignition Model 1:64 Nissan Liberty Walk Silhouette Works 35GT-RR in Matte Gold",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/nissan-liberty-walk-silhouette-works-35gt-rr-in-matte-gold?variant=40939207721133",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2381",
+      "name": "Ignition Model 1:64 Nissan Skyline GT-R 35GT-RR LBWK in Titanium Gray",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-35gt-rr-lbwk-in-titanium-gray?variant=40738410496173",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "productCode": "T64-041-CC",
+      "name": "Tarmac Works 1:64 Toyota Hilux SuperUtes Series 2018 Ben Walsh",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-toyota-hilux-superutes-series-2018-ben-walsh?variant=40416987283629",
+      "vendor": "Tarmac Works",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -8829,6 +8889,56 @@
       "variant": "Default Title",
       "vendor": "Hobby Japan Minicar Project",
       "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-todo-juku-tomoyuki-tachi-diorama-set-with-driver-figure?variant=42154536042752"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64G-TL021-GR",
+      "variant_id": 40534560211117,
+      "title": "Tarmac Works 1:64 Pagani Zonda Cinque in Verde Firenze",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.modelcarshouston.com/products/preorder-pagani-zonda-cinque-in-verde-firenze?variant=40534560211117"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-1600GT-YL",
+      "variant_id": 40984408555693,
+      "title": "INNO Models 1:64 Toyota Celica 1600GT (TA22) in Yellow",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-toyota-celica-1600gt-ta22-in-yellow?variant=40984408555693"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641020SW",
+      "variant_id": 42177626210560,
+      "title": "Hobby Japan 1:64 Honda S2000 Type-S (AP2) in Grand Prix White with Red Interior",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-s2000-type-s-ap2-in-grand-prix-white-with-red-interior?variant=42177626210560"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-EAT-MGP21CB",
+      "variant_id": 41976408572160,
+      "title": "INNO Models 1:64 Honda Civic Si E-AT #24 \"CABIN\" Macau Guia Race 1988 2nd 1600cc Class - Tomohiko Tsutsumi",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-civic-si-e-at-24-cabin-macau-guia-race-1988-2nd-1600cc-class-tomohiko-tsutsumi?variant=41976408572160"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-CL7-MGPAC",
+      "variant_id": 41976407720192,
+      "title": "INNO Models 1:64 Honda Accord Euro-R (CL7) #66 \"N. Technology\" Macau World Touring Car Championship 2008 - Andre Couto",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-accord-euro-r-cl7-66-n-technology-macau-world-touring-car-championship-2008-andre-couto?variant=41976407720192"
     }
   ]
 }

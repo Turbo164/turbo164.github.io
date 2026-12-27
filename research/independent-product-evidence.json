@@ -400024,5 +400024,821 @@
     "manufacturer_requested": "MINI GT",
     "matches": [],
     "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Tarmac Works|T64G-TL021-GR|https://www.modelcarshouston.com/products/preorder-pagani-zonda-cinque-in-verde-firenze?_pos=1&_psq=T64G-TL021-GR&_psid=84266fe8d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Tarmac Works",
+    "matches": [
+      {
+        "sku": "T64G-TL021-GR",
+        "variant_id": 40534560211117,
+        "title": "Tarmac Works 1:64 Pagani Zonda Cinque in Verde Firenze",
+        "variant": "Default Title",
+        "vendor": "Tarmac Works",
+        "url": "https://www.modelcarshouston.com/products/preorder-pagani-zonda-cinque-in-verde-firenze?variant=40534560211117"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-1600GT-YL|https://www.modelcarshouston.com/products/preorder-toyota-celica-1600gt-ta22-in-yellow?_pos=1&_psq=IN64-1600GT-YL&_psid=80251f1b0&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-1600GT-YL",
+        "variant_id": 40984408555693,
+        "title": "INNO Models 1:64 Toyota Celica 1600GT (TA22) in Yellow",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/preorder-toyota-celica-1600gt-ta22-in-yellow?variant=40984408555693"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Japan|HJ641020SW|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-s2000-type-s-ap2-in-grand-prix-white-with-red-interior?_pos=1&_psq=HJ641020SW&_psid=4fb454c1d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Japan",
+    "matches": [
+      {
+        "sku": "HJ641020SW",
+        "variant_id": 42177626210560,
+        "title": "Hobby Japan 1:64 Honda S2000 Type-S (AP2) in Grand Prix White with Red Interior",
+        "variant": "Default Title",
+        "vendor": "Hobby Japan Minicar Project",
+        "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-s2000-type-s-ap2-in-grand-prix-white-with-red-interior?variant=42177626210560"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2408|https://www.modelcarshouston.com/products/ignition-model-1-64-toyota-86-pandem-widebody-v3-in-white?_pos=1&_psq=IG2408&_psid=35002d687&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2408",
+        "variant_id": 42276332732672,
+        "title": "Ignition Model 1:64 Toyota 86 Pandem Widebody V3 in White",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/ignition-model-1-64-toyota-86-pandem-widebody-v3-in-white?variant=42276332732672"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-lc71-2014-red-para64?_pos=1&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-land-cruiser-71-short-wheel-base-2014-2023-autosalon-para64?_pos=2&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-1984-toyota-celica-xx-a60-super-red-para64?_pos=3&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-prius-2023-reservoir-blue-para64?_pos=4&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-hilux-1984-single-cab-red-para64?_pos=5&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-landcruiser-70-2023-gdj76w-matte-black-hobby-japan-hj642090mbk?_pos=6&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-toyota-prius-2023-cutting-edge-silver-para64?_pos=7&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-mercedes-amg-gt3-evo-2022-24h-spa-50th-red-pig-livery-para64?_pos=8&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fn2-euro-championship-white-para64?_pos=9&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55603|model|https://www.anthonysdiecasts.com.au/products/1-64-mercedes-amg-gt-63-s-jupiter-red-para64?_pos=10&_psq=Paragon+Models+2023+Toyota+Prius+Supersonic+Red+Metallic+with+Black+Top+and+Sun+Roof+and+Sun+Roof+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=e020a308d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-350z-option-stream-edition?_pos=1&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=2&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-white?_pos=3&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-mines-r34-millennium-jade?_pos=4&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-blue-metallic?_pos=5&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-nsx-initial-d-go-hojo-vs-keisuke-takahashi?_pos=6&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-hiroshi-tamura-collection-shusho-the-final-chapter-set-special-edition?_pos=7&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bcnr33-nismo-400r-in-red?_pos=8&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-992-77-ao-racing-skeleton-rexy-2026-imsa-petit-le-mans-glow-in-the-dark?_pos=9&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|B499077|model|https://www.modelcarshouston.com/products/motorhelix-1-64-honda-civic-type-r-ek9-js-racing-in-white?_pos=10&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=e835e8a9d&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/amt-1979-pontiac-firebird-turbo-custom-snap-1-25-scale-model-kit?_pos=1&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/amt-1955-chevy-cameo-pickup-coca-cola-1-25-scale-model-kit?_pos=2&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/pre-order-amt-1972-chevy-racers-wedge-pickup-coke-1-25-scale-model-kit-due-december-2025-copy?_pos=3&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/pre-order-auto-world-xtraction-1969-ford-mustang-john-wick-all-new-tooling-ho-scale-slot-car-due-october-2026?_pos=4&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/pre-order-amt-1989-batmobile-w-seated-batman-figure-1-25-scale-model-kit-due-september-2025?_pos=5&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/johnny-lightning-street-freaks-2011-chevrolet-camaro-sunset-metallic-orange-1-64-scale-diecast?_pos=6&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=7&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/johnny-lightning-2022-release-3-american-heroes-version-b-2-pack-1-64-scale-diecast?_pos=8&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-aw-exclusive-1-64-diecast-due-september-2025?_pos=9&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|B499077|model|https://www.autoworldstore.com/products/mpc-1969-dodge-country-charger-r-t-1-25-scale-model-kit?_pos=10&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=2455dd720&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-ferrari-f40-gt-italian-gt-championship-1993-5-tarmac-works-x-ixo-models-hobby64?_pos=1&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-lb-kaido-works-nissan-r32-skyline-hobby-expo-china-2026-cldc-special-edition-tarmac-works-hobby64?_pos=2&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/american-diorama-1-64-figures-set-racing-legends-mijo-exclusives?_pos=3&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-nob-taniguchi-special-spec-tarmac-works-global64?_pos=4&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-nissan-gt-r-nismo-gt3-gt-world-challenge-asia-2025-beijing-street-circuit-500-winner-team-5zigen-tarmac-works-hobby64?_pos=5&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-uras-skyline-er34-blue-tarmac-works-global64?_pos=6&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-aston-martin-dbs-superleggera-brown-metallic-tarmac-works-x-ixo-models-global64-1?_pos=7&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/tarmac-works-x-one-piece-model-car-collection-vol-1-6-cars-set-with-volkswagen-type-ii-t2-panel-van-special-edition-collab64?_pos=8&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-black-toc-members-only-model-global64?_pos=9&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|B499077|model|https://www.tarmacworks.com/products/1-64-honda-civic-type-r-fk8-nasa-western-endurance-racing-championship-2021-72-student-driver-by-daniel-wu-tarmac-works-hobby64?_pos=10&_psq=Takara+Tomy+1%3A64+Tumbler+-+Desert+Camouflage+--+Batman%3A+The+Dark+Knight+--+Takara+Tomy&_psid=7190a71ea&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/1-18-honda-civic-fl5-95-spoon-sports-blue-yellow-kyosho-samurai?_pos=1&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/1-18-honda-civic-si-e-at-gr-a-95-spoon-sports-honda-day-inno18?_pos=2&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/1-18-honda-civic-si-e-at-gr-a-tuned-by-spoon-sports-1985-inno18?_pos=3&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/1-64-spoon-sports-parking-garage-diorama-display-with-leds-g-fans-710023?_pos=4&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-2023-type-r-fl5-spoon-sports-livery-para64?_pos=5&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Paragon Models|PA-55348|model|https://www.anthonysdiecasts.com.au/products/pre-order-1-18-acura-nsx-by-jonisbal-spoon-sports-honda-gt-spirit?_pos=6&_psq=Paragon+Models+2001+Honda+Civic+Type+R+EP3+Blue+and+Yellow+with+Black+Hood+%22Spoon+Sports%22+1%2F64+Diecast+Model+Car+by+Paragon+Models&_psid=adae93c2a&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Paragon Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Tarmac Works|T64-043-SOUZA|https://www.modelcarshouston.com/products/tarmac-works-1-64-audi-r8-lms-2019-gt-world-challenge-asia-esports-championship-2020-26?_pos=1&_psq=T64-043-SOUZA&_psid=d56d6c9c0&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Tarmac Works",
+    "matches": [
+      {
+        "sku": "T64-043-SOUZA",
+        "variant_id": 42479756804352,
+        "title": "Tarmac Works 1:64 Audi R8 LMS 2019 GT World Challenge Asia Esports Championship 2020 #26",
+        "variant": "Default Title",
+        "vendor": "Tarmac Works",
+        "url": "https://www.modelcarshouston.com/products/tarmac-works-1-64-audi-r8-lms-2019-gt-world-challenge-asia-esports-championship-2020-26?variant=42479756804352"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2383|https://www.modelcarshouston.com/products/nissan-liberty-walk-silhouette-works-35gt-rr-in-matte-gold?_pos=1&_psq=IG2383&_psid=db6676139&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2383",
+        "variant_id": 40939207721133,
+        "title": "Ignition Model 1:64 Nissan Liberty Walk Silhouette Works 35GT-RR in Matte Gold",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/nissan-liberty-walk-silhouette-works-35gt-rr-in-matte-gold?variant=40939207721133"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-nsx-initial-d-go-hojo-vs-keisuke-takahashi?_pos=1&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=2&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-350z-option-stream-edition?_pos=3&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-type-r-fk8-mugen-in-championship-white?_pos=4&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-toyota-sprinter-trueno-gt-apex-ae86-dk-tsuchiya-street-tuning-1998?_pos=5&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-type-r-fk8-mugen-in-racing-blue-pearl?_pos=6&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-toyota-sprinter-trueno-gt-apex-ae86-dk-tsuchiya-street-car-2011?_pos=7&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/motorhelix-1-64-honda-civic-type-r-ek9-js-racing-in-white?_pos=8&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-mazda-rx-7-veilside-fast-and-furious-edition-in-orange?_pos=9&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-992-77-ao-racing-skeleton-rexy-2026-imsa-petit-le-mans-glow-in-the-dark?_pos=10&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=6415eeb72&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-EAT-MGP21CB|https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-civic-si-e-at-24-cabin-macau-guia-race-1988-2nd-1600cc-class-tomohiko-tsutsumi?_pos=1&_psq=IN64-EAT-MGP21CB&_psid=bc829bd83&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-EAT-MGP21CB",
+        "variant_id": 41976408572160,
+        "title": "INNO Models 1:64 Honda Civic Si E-AT #24 \"CABIN\" Macau Guia Race 1988 2nd 1600cc Class - Tomohiko Tsutsumi",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-civic-si-e-at-24-cabin-macau-guia-race-1988-2nd-1600cc-class-tomohiko-tsutsumi?variant=41976408572160"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2381|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-35gt-rr-lbwk-in-titanium-gray?_pos=1&_psq=IG2381&_psid=c0ef03b4e&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2381",
+        "variant_id": 40738410496173,
+        "title": "Ignition Model 1:64 Nissan Skyline GT-R 35GT-RR LBWK in Titanium Gray",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-35gt-rr-lbwk-in-titanium-gray?variant=40738410496173"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|JEC Models|JEC-GEM-PU|https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r32-1-unisia-jecs-jtcc-1993-m-hasemi-h-fukuyama?_pos=1&_psq=JEC-GEM-PU&_psid=5bd3c5002&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|JEC Models|JEC-GEM-PU|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-skyline-gt-r-bnr32-unisia-jecs-skyline-1-1993-jtc-with-mr-hasemi-figure?_pos=2&_psq=JEC-GEM-PU&_psid=5bd3c5002&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|JEC Models|JEC-GEM-PU|https://www.modelcarshouston.com/products/preorder-inno-models-1-64-nissan-skyling-gts-r-r32-5-unisia-jecs-macau-guia-race-1992-masahiro-hasemi?_pos=3&_psq=JEC-GEM-PU&_psid=5bd3c5002&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/amt-star-wars-a-new-hope-tie-fighter-1-48-scale-model-kit?_pos=1&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/auto-world-thunderjet-slot-car-rear-tires-thin-white-wall-12-ho-scale-1?_pos=2&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-hobby-exclusive-1955-chevrolet-bel-air-red-white-1-64-scale-diecast-due-april-2025?_pos=3&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-aw-exclusive-1-64-diecast-due-september-2025?_pos=4&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/auto-world-thunderjet-slot-car-rear-tires-wide-white-wall-12-ho-scale?_pos=5&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/johnny-lightning-hobby-exclusive-1991-toyota-mr2-1-64-scale-diecast?_pos=6&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=7&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/auto-world-store-modelers-6-piece-tool-set?_pos=8&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=9&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Hobby Fans|HF64-FJ40-03BG|model|https://www.autoworldstore.com/products/pre-order-auto-world-1981-chevy-silverado-fleetside-lowered-custom-cream-w-5-color-stripe-graphics-1-64-diecast-due-august-2025?_pos=10&_psq=Hobby+Fans+1%3A64+Toyota+Land+Cruiser+FJ40+--+Beige+--+Hobby+Fans&_psid=e9402b244&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Hobby Fans",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=1&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-1971-amc-gremlin-zingers-metallic-passion-purple-1-64-scale-diecast-due-late-october-2025?_pos=2&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-amt-1972-chevy-racers-wedge-pickup-coke-1-25-scale-model-kit-due-december-2025-copy?_pos=3&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-mpc-1982-ford-bronco-4-wheeler-hot-wheels-1-25-scale-model-kit-due-late-september-2026?_pos=4&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/amt-1965-chevy-el-camino-w-camper-1-25-scale-model-kit?_pos=5&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-auto-world-1961-dodge-phoenix-lowrider-purple-sky-metallic-w-lowrider-graphics-1-64-diecast-due-october-2025?_pos=6&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/mpc-1972-chevy-racers-wedge-pick-up-1-25-scale-model-kit?_pos=7&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/amt-1969-chevy-camaro-yenko-1-25-scale-model-kit?_pos=8&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-auto-world-1965-chevy-impala-aw-exclusive-1-64-diecast-due-september-2025?_pos=9&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|JEC Models|JEC-GEM-PU|model|https://www.autoworldstore.com/products/pre-order-auto-world-monopoly-1935-auburn-851-speedster-monopoly-1-18-scale-diecast-due-october-2022?_pos=10&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=71bea5d5c&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|SpecCast|UBC058|model|https://www.modelcarshouston.com/products/mitsubishi-lancer-evo-ix-wagon-ralliart-red?_pos=1&_psq=SpecCast+Unverferth+630+Grain+Wagon+Red+1%2F64+Diecast+Model+by+SpecCast&_psid=44595befd&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "SpecCast",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/1-64-koenigsegg-agera-rs-dark-blue-carbon-fiber-orange-accents-tarmac-works-global64?_pos=1&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-purple?_pos=2&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-11-global64?_pos=3&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/tarmac-works-1-64-porsche-911-gt3-cup-type-996-presentation-twoc-members-only-model-global64?_pos=4&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-black-toc-members-only-model-global64?_pos=5&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-nurburgring-24h-2024-33-tarmac-works-x-ixo-models-hobby64?_pos=6&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/1-64-porsche-956-le-mans-1984-47-schuco-x-tarmac-works-collab64?_pos=7&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-alain-prost-5-global64?_pos=8&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/1-64-pagani-zonda-r-matte-exposed-carbon-fiber-tarmac-works-global64?_pos=9&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|JEC Models|JEC-GEM-PU|model|https://www.tarmacworks.com/products/ignition-model-1-64-mazda-rx-7-fd3s-re-amemiya-green-metallic?_pos=10&_psq=JEC+Models+1%3A64+Koenigsegg+Gemera+--+Carbon+Purple+--+JEC+Models&_psid=ae8f052c8&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "JEC Models",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Muscle Machines|MMS-8|https://www.modelcarshouston.com/products/autoart-racing-brake-disc-clock-8-pot-caliper-diameter-380-mm?_pos=1&_psq=MMS-8&_psid=485557541&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Muscle Machines",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Tarmac Works|T64-041-CC|https://www.modelcarshouston.com/products/preorder-toyota-hilux-superutes-series-2018-ben-walsh?_pos=1&_psq=T64-041-CC&_psid=b0dd9ce3b&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Tarmac Works",
+    "matches": [
+      {
+        "sku": "T64-041-CC",
+        "variant_id": 40416987283629,
+        "title": "Tarmac Works 1:64 Toyota Hilux SuperUtes Series 2018 Ben Walsh",
+        "variant": "Default Title",
+        "vendor": "Tarmac Works",
+        "url": "https://www.modelcarshouston.com/products/preorder-toyota-hilux-superutes-series-2018-ben-walsh?variant=40416987283629"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-CL7-MGPAC|https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-accord-euro-r-cl7-66-n-technology-macau-world-touring-car-championship-2008-andre-couto?_pos=1&_psq=IN64-CL7-MGPAC&_psid=9eb2043d0&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-CL7-MGPAC",
+        "variant_id": 41976407720192,
+        "title": "INNO Models 1:64 Honda Accord Euro-R (CL7) #66 \"N. Technology\" Macau World Touring Car Championship 2008 - Andre Couto",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-accord-euro-r-cl7-66-n-technology-macau-world-touring-car-championship-2008-andre-couto?variant=41976407720192"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=1&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/amt-1966-ford-mustang-fastback-2-2-1-25-scale-model-kit?_pos=2&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=3&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/amt-1979-pontiac-firebird-turbo-custom-snap-1-25-scale-model-kit?_pos=4&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-aw-exclusive-1-64-diecast-due-september-2025?_pos=5&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/johnny-lightning-1968-dodge-coronet-r-t-convertible-2025-mcacn-event-car-1-64-diecast?_pos=6&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/amt-1969-ford-galaxie-hardtop-1-25-scale-model-kit?_pos=7&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/amt-star-wars-a-new-hope-tie-fighter-1-48-scale-model-kit?_pos=8&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/pre-order-auto-world-1976-cadillac-coupe-de-ville-phoenician-ivory-1-64-diecast-due-april-2026?_pos=9&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Authentic Collectables|ACD64F22P|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1971-dodge-challenger-r-t-butterscotch-w-white-top-1-64-scale-diecast-due-october-2025?_pos=10&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=d5378a975&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-mercedes-amg-gt3-bathurst-12h-2026-77-initial-d-craft-bamboo-racing-with-tarmac-cards-tarmac-works-hobby64?_pos=1&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-18-porsche-911-gt3-r-gt-world-challenge-asia-2025-phantom-global-racing-13-tarmac-works-x-ixo-models-hobby18?_pos=2&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-honda-civic-type-r-fk8-nasa-western-endurance-racing-championship-2022-7-student-driver-tarmac-works-hobby64?_pos=3&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/curitiba64-1-64-porsche-917-kh-test-car-22?_pos=4&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-ferrari-f40-gt-italian-gt-championship-1993-5-tarmac-works-x-ixo-models-hobby64?_pos=5&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-lb-kaido-works-nissan-r32-skyline-hobby-expo-china-2026-cldc-special-edition-tarmac-works-hobby64?_pos=6&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-mercedes-amg-gt4-greater-bay-area-gt-cup-gt-4-macau-2025-12-mooneyes-tarmac-works-hobby64?_pos=7&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-ford-escort-rs-cosworth-tour-de-corse-rallye-de-france-1993-winner-3-tarmac-works-hobby64?_pos=8&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2025-13-cinnamoroll-uno-racing-adderly-fong-with-tarmac-cards-tarmac-works-hobby64?_pos=9&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Authentic Collectables|ACD64F22P|model|https://www.tarmacworks.com/products/1-64-vertex-toyota-aristo-jzs161-black-toc-members-only-model-global64?_pos=10&_psq=Authentic+Collectables+1%3A64+2022+Bathurst+--+%2317+Davison%2FDavison+Retro+Livery+--+Authentic+Collectables&_psid=718396b14&_ss=e": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "manufacturer_requested": "Authentic Collectables",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
   }
 }

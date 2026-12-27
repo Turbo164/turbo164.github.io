@@ -20398,7 +20398,7 @@
     "status": "official discovery only; exact variant verification pending"
   },
   "tarmacworks|T64T-TL001-MU": {
-    "checked": "2026-12-21T03:26:06.399244+07:00",
+    "checked": "2026-12-28T06:27:38.681405+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
   },
@@ -20620,6 +20620,16 @@
   },
   "tarmacworks|T64G-018-PU": {
     "checked": "2026-12-27T13:49:42.511273+07:00",
+    "hits": [],
+    "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|T64-043-SOUZA": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
+    "hits": [],
+    "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|T64-041-CC": {
+    "checked": "2026-12-28T06:27:38.681405+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
   }
