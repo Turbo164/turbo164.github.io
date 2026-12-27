@@ -399505,5 +399505,524 @@
     "manufacturer_requested": "INNO64",
     "matches": [],
     "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-240Z-BLU|https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-s30-in-blue-with-carbon-fiber-hood?_pos=1&_psq=IN64-240Z-BLU&_psid=90711c8ff&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-240Z-BLU",
+        "variant_id": 42935069802752,
+        "title": "INNO64 1:64 Nissan Fairlady Z (S30) in Blue with Carbon Fiber Hood",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-s30-in-blue-with-carbon-fiber-hood?variant=42935069802752"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2499|https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-matte-purple-metallic?_pos=1&_psq=IG2499&_psid=21a11774e&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2499",
+        "variant_id": 40966452641965,
+        "title": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Matte Purple Metallic",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-matte-purple-metallic?variant=40966452641965"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Japan|HJ641017FP|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-orange-metallic?_pos=1&_psq=HJ641017FP&_psid=cdcec5d94&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Hobby Japan",
+    "matches": [
+      {
+        "sku": "HJ641017FP",
+        "variant_id": 42163091833088,
+        "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with JDM Style in Orange Metallic",
+        "variant": "Default Title",
+        "vendor": "Hobby Japan Minicar Project",
+        "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-orange-metallic?variant=42163091833088"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|MINI GT|MGT01185|https://www.anthonysdiecasts.com.au/products/1-64-2025-formula-drift-555-halloween-nissan-lb-super-silhouette-s15-mini-gt?_pos=1&_psq=MGT01185&_psid=0a2ca89ac&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MINI GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Pop Race|PR640365|https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-sunoco-blue-yellow-pop-race?_pos=1&_psq=PR640365&_psid=5ffa4b35d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Pop Race",
+    "matches": [
+      {
+        "sku": "PR640365",
+        "variant_id": 46003055984723,
+        "title": "1:64 Honda Civic EG6 Pandem -- Sunoco Blue/Yellow -- Pop Race",
+        "variant": "Default Title",
+        "vendor": "Pop Race",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-sunoco-blue-yellow-pop-race?variant=46003055984723"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|MotorHelix|M69055|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=1&_psq=MotorHelix+2008+Alfa+Romeo+8C+Competizione+Blue+Metallic+1%2F64+Diecast+Model+Car+by+MotorHelix&_psid=c41e2a196&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MotorHelix",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|MotorHelix|M69055|model|https://www.autoworldstore.com/products/pre-order-auto-world-pettys-garage-2017-ford-mustang-gt-tribute-edition-silver-body-w-petty-blue-sides-1-64-diecast-due-march-2025?_pos=2&_psq=MotorHelix+2008+Alfa+Romeo+8C+Competizione+Blue+Metallic+1%2F64+Diecast+Model+Car+by+MotorHelix&_psid=c41e2a196&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MotorHelix",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|MotorHelix|M69055|model|https://www.autoworldstore.com/products/johnny-lightning-1968-dodge-coronet-r-t-convertible-2025-mcacn-event-car-1-64-diecast?_pos=3&_psq=MotorHelix+2008+Alfa+Romeo+8C+Competizione+Blue+Metallic+1%2F64+Diecast+Model+Car+by+MotorHelix&_psid=c41e2a196&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MotorHelix",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Tarmac Works|T64G-026-ME1|https://www.tarmacworks.com/products/tarmac-works-1-64-datsun-bluebird-510-wagon-moon-equipped-global64?_pos=1&_psq=T64G-026-ME1&_psid=5fff55e06&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Tarmac Works",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-240Z-RED|https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-240z-s30-zero-fighter-air-craft-livery?_pos=1&_psq=IN64-240Z-RED&_psid=3a8467be6&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2492|https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-blue-metallic?_pos=1&_psq=IG2492&_psid=4636c0147&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2492",
+        "variant_id": 40966447268013,
+        "title": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Blue Metallic",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-blue-metallic?variant=40966447268013"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-porsche-rwb-993-in-green-metallic?_pos=1&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-blackbird-964-black-%E6%B9%BE%E5%B2%B8midnight?_pos=2&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-toyota-supra-a80-trd-3000gt-in-gun-metallic?_pos=3&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-lb-works-f40-in-white?_pos=4&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-toyota-supra-rz-jza80-max-orido-street-version-in-red?_pos=5&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-toyota-supra-a80-trd-3000gt-in-black?_pos=6&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-toyota-supra-3-0gt-limited-ma70-in-black?_pos=7&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-180sx-type-x-rps13-in-white?_pos=8&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-180sx-type-x-rps13-in-purple-metallic?_pos=9&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C28|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-fairlady-z-s30-blue-%E6%B9%BE%E5%B2%B8midnight-devils-z-with-mr-akio-asakura-figure?_pos=10&_psq=C28&_psid=53c12123d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Japan|HJ641017FY|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-yellow-metallic?_pos=1&_psq=HJ641017FY&_psid=f03c5775b&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Hobby Japan",
+    "matches": [
+      {
+        "sku": "HJ641017FY",
+        "variant_id": 42163090096384,
+        "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with JDM Style in Yellow Metallic",
+        "variant": "Default Title",
+        "vendor": "Hobby Japan Minicar Project",
+        "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-yellow-metallic?variant=42163090096384"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|MINI GT|MGT01167|https://www.anthonysdiecasts.com.au/products/1-64-nissan-z-veilside-ffz400-seiran-blue-mini-gt-mgt01167?_pos=1&_psq=MGT01167&_psid=268812c3f&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MINI GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/amt-1970-camaro-z28-full-bumper-1-25-scale-model-kit?_pos=1&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/pre-order-amt-1996-chevy-camaro-z28-convertible-1-25-scale-model-kit-due-september-2025?_pos=2&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/pre-order-amt-1970-1-2-chevy-camaro-z28-motorhead-1-25-scale-model-kit-due-september-2026?_pos=3&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/revell-1985-camaro-z28-1-24-scale-model-kit?_pos=4&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/amt-1968-camaro-z-28-1-25-scale-model-kit?_pos=5&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C28|https://www.autoworldstore.com/products/amt-1970-1-2-chevy-camaro-z-28-1-25-scale-model-kit?_pos=6&_psq=C28&_psid=fe1f2d3d3&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Pop Race|PR640442|https://www.anthonysdiecasts.com.au/products/1-64-yangwang-u9-silver-pop-race?_pos=1&_psq=PR640442&_psid=a1ea01656&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Pop Race",
+    "matches": [
+      {
+        "sku": "PR640442",
+        "variant_id": 45270289121363,
+        "title": "1:64 Yangwang U9 -- Silver -- Pop Race",
+        "variant": "Default Title",
+        "vendor": "Pop Race",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-yangwang-u9-silver-pop-race?variant=45270289121363"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-porsche-928-s-safety-car-blister-tarmac-works-x-ixo-models-global64?_pos=1&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-porsche-928-s-safety-car-tarmac-works-x-ixo-models-global64?_pos=2&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/minichamps-1-64-mercedes-amg-petronas-f1-team-f1-w16-e-performance-andrea-kimi-antonelli-china-gp-2025?_pos=3&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/minichamps-1-64-mercedes-amg-petronas-f1-team-f1-w16-e-performance-andrea-kimi-antonelli-3rd-place-canada-gp-2025?_pos=4&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-alain-prost-5-global64?_pos=5&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-coupe-black-series-green-special-edition-tarmac-works-global64?_pos=6&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-mercedes-amg-gt4-greater-bay-area-gt-cup-gt-4-macau-2025-12-mooneyes-tarmac-works-hobby64?_pos=7&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-gt3-12h-zandvoort-2014-33-winner-tarmac-works-hobby64?_pos=8&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-mercedes-amg-gt3-shanghai-8-hours-initial-d-presentation-climax-racing-tarmac-works-hobby64?_pos=9&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C28|https://www.tarmacworks.com/products/1-64-mercedes-benz-sls-amg-gt3-macau-gt-cup-fia-gt-world-cup-2015-1-winner-maro-engel-tarmac-works-hobby64?_pos=10&_psq=C28&_psid=7508ec31a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Spark|64SP007C|https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-3-0-rs-red-w-gold-stripe-spark?_pos=1&_psq=64SP007C&_psid=3c6b80316&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Spark",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG2498|https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-light-blue?_pos=1&_psq=IG2498&_psid=42261db3d&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG2498",
+        "variant_id": 40770249261229,
+        "title": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Light Blue",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-light-blue?variant=40770249261229"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-white?_pos=1&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=2&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-mines-r34-millennium-jade?_pos=3&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-porsche-rwb-993-in-green-metallic?_pos=4&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-skyline-2000-turbo-gt-es-c211-in-white?_pos=5&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/nissan-skyline-2000gt-es-c210-white?_pos=6&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-r34-gt-r-z-tune-in-silver?_pos=7&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-skyline-2000-turbo-gt-es-c211-in-black?_pos=8&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-skyline-2000-gt-es-c210-in-silver?_pos=9&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Takara Tomy|C21|https://www.modelcarshouston.com/products/preorder-ignition-model-1-18-nissan-skyline-2000-gt-es-c210-in-red?_pos=10&_psq=C21&_psid=7d3f44534&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Japan|HJ641017GBL|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-engine-model-in-captiva-blue-pearl?_pos=1&_psq=HJ641017GBL&_psid=6144fa9a2&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Hobby Japan",
+    "matches": [
+      {
+        "sku": "HJ641017GBL",
+        "variant_id": 42163057983744,
+        "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with Engine Model in Captiva Blue Pearl",
+        "variant": "Default Title",
+        "vendor": "Hobby Japan Minicar Project",
+        "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-engine-model-in-captiva-blue-pearl?variant=42163057983744"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Takara Tomy|C21|https://www.autoworldstore.com/products/amt-1961-chevy-impala-ss-1-25-scale-model-kit?_pos=1&_psq=C21&_psid=4654f20af&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|MINI GT|MGT01157|https://www.anthonysdiecasts.com.au/products/1-64-2025-formula-drift-555-nissan-lb-super-silhouette-s15-silvia-mini-gt?_pos=1&_psq=MGT01157&_psid=e68fa598a&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MINI GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Tarmac Works|T64G-019-BL|https://www.tarmacworks.com/products/tarmac-works-1-64-land-rover-defender-90-matt-blue-grey-global64?_pos=1&_psq=T64G-019-BL&_psid=e7407d25b&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Tarmac Works",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2025-13-cinnamoroll-uno-racing-adderly-fong-with-tarmac-cards-tarmac-works-hobby64?_pos=1&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-pearl-white?_pos=2&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/1-64-lb-kaido-works-nissan-r32-skyline-hobby-expo-china-2026-cldc-special-edition-tarmac-works-hobby64?_pos=3&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/minichamps-1-64-mercedes-amg-petronas-f1-team-f1-w16-e-performance-andrea-kimi-antonelli-china-gp-2025?_pos=4&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/tarmac-works-1-64-mercedes-benz-190-e-2-3-16-race-of-champion-1984-11-global64?_pos=5&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/ignition-model-1-64-pandem-supra-a90-matte-blue-gray-metallic?_pos=6&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/1-64-porsche-911-gt3-r-dtm-champion-2025-90-ayhancan-guven-tarmac-works-x-ixo-models-hobby64?_pos=7&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/tarmac-works-1-64-ferrari-f355-challenge-macau-super-car-race-1994-winner-01-charles-kwan-special-edition-hobby64?_pos=8&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/1-64-mercedes-amg-gt4-greater-bay-area-gt-cup-gt-4-macau-2025-12-mooneyes-tarmac-works-hobby64?_pos=9&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Takara Tomy|C21|https://www.tarmacworks.com/products/minichamps-1-64-mercedes-amg-petronas-f1-team-f1-w16-e-performance-andrea-kimi-antonelli-3rd-place-canada-gp-2025?_pos=10&_psq=C21&_psid=998fdf599&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Takara Tomy",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Pop Race|PR640312|https://www.anthonysdiecasts.com.au/products/1-64-shelby-mustang-gt500-silver-chrome-pop-race?_pos=1&_psq=PR640312&_psid=fab182d20&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Pop Race",
+    "matches": [
+      {
+        "sku": "PR640312",
+        "variant_id": 45270716350547,
+        "title": "1:64 Shelby Mustang GT500 -- Silver Chrome -- Pop Race Ford",
+        "variant": "Default Title",
+        "vendor": "Pop Race",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-shelby-mustang-gt500-silver-chrome-pop-race?variant=45270716350547"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Hobby Japan|HJ642016DA|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-todo-juku-tomoyuki-tachi-diorama-set-with-driver-figure?_pos=1&_psq=HJ642016DA&_psid=ab04a232b&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Hobby Japan",
+    "matches": [
+      {
+        "sku": "HJ642016DA",
+        "variant_id": 42154536042752,
+        "title": "Hobby Japan 1:64 Honda Civic (EK9) Todo-Juku / Tomoyuki Tachi Diorama Set with Driver Figure",
+        "variant": "Default Title",
+        "vendor": "Hobby Japan Minicar Project",
+        "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-todo-juku-tomoyuki-tachi-diorama-set-with-driver-figure?variant=42154536042752"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Spark|64SP007B|https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-2-8-rsr-green-w-black-stripe-spark?_pos=1&_psq=64SP007B&_psid=0111cd0f0&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "Spark",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|MINI GT|MGT01128|https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-nismo-bcnr33-crs-dark-metal-gray-mini-gt-mgt01128?_pos=1&_psq=MGT01128&_psid=aa78c96eb&_ss=e": {
+    "checked": "2026-12-28T02:24:03.160712+07:00",
+    "manufacturer_requested": "MINI GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
   }
 }

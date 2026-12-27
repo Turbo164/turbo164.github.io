@@ -4369,6 +4369,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2499",
+      "name": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Matte Purple Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-matte-purple-metallic?variant=40966452641965",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640365",
+      "name": "1:64 Honda Civic EG6 Pandem -- Sunoco Blue/Yellow -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-eg6-pandem-sunoco-blue-yellow-pop-race?variant=46003055984723",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2492",
+      "name": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Blue Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-blue-metallic?variant=40966447268013",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640442",
+      "name": "1:64 Yangwang U9 -- Silver -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-yangwang-u9-silver-pop-race?variant=45270289121363",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG2498",
+      "name": "Ignition Model 1:64 Mazda RX-7 (FC3S) RE Amemiya in Light Blue",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-mazda-rx-7-fc3s-re-amemiya-in-light-blue?variant=40770249261229",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640312",
+      "name": "1:64 Shelby Mustang GT500 -- Silver Chrome -- Pop Race Ford",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-shelby-mustang-gt500-silver-chrome-pop-race?variant=45270716350547",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -8707,6 +8779,56 @@
       "variant": "Default Title",
       "vendor": "Hobby Japan Minicar Project",
       "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-brz-zd-s-edition-in-crystal-black-silica?variant=42202548568320"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-240Z-BLU",
+      "variant_id": 42935069802752,
+      "title": "INNO64 1:64 Nissan Fairlady Z (S30) in Blue with Carbon Fiber Hood",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-s30-in-blue-with-carbon-fiber-hood?variant=42935069802752"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641017FP",
+      "variant_id": 42163091833088,
+      "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with JDM Style in Orange Metallic",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-orange-metallic?variant=42163091833088"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641017FY",
+      "variant_id": 42163090096384,
+      "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with JDM Style in Yellow Metallic",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-jdm-style-in-yellow-metallic?variant=42163090096384"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641017GBL",
+      "variant_id": 42163057983744,
+      "title": "Hobby Japan 1:64 Honda Civic (EG6) SiR \u2161 with Engine Model in Captiva Blue Pearl",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-sir-%E2%85%B1-with-engine-model-in-captiva-blue-pearl?variant=42163057983744"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ642016DA",
+      "variant_id": 42154536042752,
+      "title": "Hobby Japan 1:64 Honda Civic (EK9) Todo-Juku / Tomoyuki Tachi Diorama Set with Driver Figure",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-civic-eg6-todo-juku-tomoyuki-tachi-diorama-set-with-driver-figure?variant=42154536042752"
     }
   ]
 }
