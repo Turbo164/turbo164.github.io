@@ -4357,6 +4357,18 @@
       "photo": null
     },
     {
+      "manufacturer": "Mini GT",
+      "productCode": "MGT00367",
+      "name": "MINIGT 1:64 Honda S2000 (AP2) MUGEN in New Formula Red",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-honda-s2000-ap2-mugen-in-new-formula-red?variant=42523531280640",
+      "vendor": "MINI GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -8635,6 +8647,66 @@
       "variant": "Default Title",
       "vendor": "Inno Models",
       "url": "https://www.modelcarshouston.com/products/inno64-1-64-ford-sierra-rs500-corswoth-7-hutchison-telecom-macau-guia-race-1989-macau-grand-prix-2022-special-edition?variant=43914958307584"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641047SW",
+      "variant_id": 42202553549056,
+      "title": "Hobby Japan 1:64 Subaru BRZ (ZD) STi Performance Edition in Crystal White Pearl",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-brz-zd-sti-performance-edition-in-crystal-white-pearl?variant=42202553549056"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641047SBK",
+      "variant_id": 42202551419136,
+      "title": "Hobby Japan 1:64 Subaru BRZ (ZD) STi Performance Edition in Crystal Black Silica",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-brz-zd-sti-performance-edition-in-crystal-black-silica?variant=42202551419136"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-240Z-DG",
+      "variant_id": 43076889280768,
+      "title": "INNO64 1:64 Nissan Fairlady Z (S30) in Dark Grey",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-fairlady-z-s30-in-dark-grey?variant=43076889280768"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641047AW",
+      "variant_id": 42202543292672,
+      "title": "Hobby Japan 1:64 Subaru BRZ (ZD) S Edition in Crystal White Pearl",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-brz-zd-s-edition-in-crystal-white-pearl?variant=42202543292672"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R32-RAZO",
+      "variant_id": 42935071047936,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R32) #11 \"RAZO TAMPIO\" Japan Super N1 Endurance Race 1994",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r32-11-razo-tampio-japan-super-n1-endurance-race-1994?variant=42935071047936"
+    },
+    {
+      "manufacturer": "Hobby Japan",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "HJ641047ABK",
+      "variant_id": 42202548568320,
+      "title": "Hobby Japan 1:64 Subaru BRZ (ZD) S Edition in Crystal Black Silica",
+      "variant": "Default Title",
+      "vendor": "Hobby Japan Minicar Project",
+      "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-brz-zd-s-edition-in-crystal-black-silica?variant=42202548568320"
     }
   ]
 }

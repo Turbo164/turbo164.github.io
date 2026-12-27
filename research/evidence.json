@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "checked": "2026-12-27T21:11:52.102647+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 51
+    "v43_attempts": 52
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "checked": "2026-12-27T21:11:52.102647+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 51
+    "v43_attempts": 52
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "checked": "2026-12-27T21:11:52.102647+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 51
+    "v43_attempts": 52
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "checked": "2026-12-27T21:11:52.102647+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 51
+    "v43_attempts": 52
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -115892,6 +115892,500 @@
     "variant_id": "40449367375955",
     "variant_sku": "IN64-300ZX-YLPG",
     "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-brz-zd-s-sti-performance-crystal-white-pearl-hobby-japan?variant=40408684822611": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru BRZ (ZD) S STI Performance -- Crystal White Pearl -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408684822611",
+    "variant_sku": "HJ641047SW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-300zx-z32-aztec-red-inno64?variant=40384085196883": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady 300ZX (Z32) -- Aztec Red -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384085196883",
+    "variant_sku": "IN64-300ZX-AZRE",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-impreza-wrx-2009-silver-bm-creations?variant=40298177069139": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru Impreza WRX 2009 -- Silver -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298177069139",
+    "variant_sku": "64B0172",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-ap2-mugen-new-formula-red-mini-gt?variant=40405080637523": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 (AP2) MUGEN -- New Formula Red -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40405080637523",
+    "variant_sku": "MGT00367",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr3-clubsport-2012-orange-para64-porsche?variant=40383738937427": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR3 Clubsport 2012 -- Orange -- PARA64 Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383738937427",
+    "variant_sku": "PA-65385",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2020-le-mans-24-hour-3rd-place-conway-kobayashi-lopez-spark?variant=40405023916115": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2020 Le Mans 24 Hour 3rd Place -- Conway/Kobayashi/Lopez -- Spark Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40405023916115",
+    "variant_sku": "Y221",
+    "vendor": "Spark Models",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1958-plymouth-belvedere-white-w-flames-greenlight?variant=40412410708051": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1958 Plymouth Belvedere -- White w/Flames -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40412410708051",
+    "variant_sku": "GL30362",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-brz-zd-s-sti-performance-crystal-black-siliva-hobby-japan?variant=40408682299475": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru BRZ (ZD) S STI Performance -- Crystal Black Siliva -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408682299475",
+    "variant_sku": "HJ641047SBK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-240z-s30-dark-grey-inno64?variant=40384081723475": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady 240Z (S30) -- Dark Grey -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384081723475",
+    "variant_sku": "IN64-240Z-DG",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-x-10-white-bm-creations?variant=40847533441107": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO X (10) -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40847533441107",
+    "variant_sku": "64B0246",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-190e-2-5-16-evolution-ii-65-amg-1990-dtm-mini-gt?variant=40405077098579": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 190E 2.5-16 Evolution II -- #65 AMG 1990 DTM -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40405077098579",
+    "variant_sku": "MGT00342",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr3-clubsport-2012-oak-green-para64-porsche?variant=40383738085459": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR3 Clubsport 2012 -- Oak Green -- PARA64 Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383738085459",
+    "variant_sku": "PA-65381",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-brz-zd-s-crystal-white-pearl-hobby-japan?variant=40408671486035": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru BRZ (ZD) S -- Crystal White Pearl -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408671486035",
+    "variant_sku": "HJ641047AW",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-11-razo-tampio-1994-japan-super-n1-inno64?variant=40384077791315": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) #11 \"Razo Tampio\" - 1994 Japan Super N1 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384077791315",
+    "variant_sku": "IN64-R32-RAZO",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-e70-black-bm-creations?variant=40298175430739": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla E70 -- Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298175430739",
+    "variant_sku": "64B0218",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-mr2-mk1-1985-pop-up-lights-black-metallic-para64?variant=40383736578131": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota MR2 MK1 1985 (Pop-Up Lights) -- Black Metallic -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383736578131",
+    "variant_sku": "PA-65421",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-brz-zd-s-chrystal-black-silica-hobby-japan?variant=40408663031891": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru BRZ (ZD) S -- Chrystal Black Silica -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408663031891",
+    "variant_sku": "HJ641047ABK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-sprinter-trueno-ae86-tecart-white-black-inno64?variant=40384059310163": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Sprinter Trueno AE86 Corolla -- TECART White/Black -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384059310163",
+    "variant_sku": "IN64-AE86T-TECART",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-ae100-1996-champagne-bm-creations?variant=40298171170899": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla AE100 1996 -- Champagne -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298171170899",
+    "variant_sku": "64B0252",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-mr2-mk1-1985-closed-lights-super-silver-metallic-para64?variant=40383735365715": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota MR2 MK1 1985 (Closed Lights) -- Super Silver Metallic -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383735365715",
+    "variant_sku": "PA-65363",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-levin-ae86-purple-black-w-carbon-bonnet-hobby-japan?variant=40408660148307": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla Levin AE86 -- Purple/Black w/Carbon Bonnet -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408660148307",
+    "variant_sku": "HJ641035CP",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-300zx-z32-japanese-police-car-inno64?variant=40384055509075": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady 300ZX (Z32) -- Japanese Police Car -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384055509075",
+    "variant_sku": "IN64-300ZX-JPC",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-hiace-2015-dark-navy-bm-creations?variant=40298169991251": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Hiace 2015 KDH200V -- Dark Navy -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298169991251",
+    "variant_sku": "64B0146",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr-yellowbird-1987-racing-blue-para64?variant=40383721209939": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR Yellowbird 1987 -- Racing Blue -- PARA64 Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383721209939",
+    "variant_sku": "PA-65297",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-levin-ae86-silver-black-w-carbon-bonnet-hobby-japan?variant=40408659427411": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla Levin AE86 -- Silver/Black w/Carbon Bonnet -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408659427411",
+    "variant_sku": "HJ641035CSK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-240z-s30-dark-blue-metallic-inno64?variant=40384052133971": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Fairlady 240Z (S30) -- Dark Blue Metallic -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40384052133971",
+    "variant_sku": "IN64-240Z-DBM",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-hiace-2015-dark-purple-bm-creations?variant=40298168025171": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Hiace 2015 KDH200V -- Dark Purple -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298168025171",
+    "variant_sku": "64B0233",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr-yellowbird-1987-grand-prix-white-para64?variant=40383719506003": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR Yellowbird 1987 -- Grand Prix White -- PARA64 Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40383719506003",
+    "variant_sku": "PA-65296",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-levin-ae86-red-black-w-carbon-bonnet-hobby-japan?variant=40408657035347": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla Levin AE86 -- Red/Black w/Carbon Bonnet -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408657035347",
+    "variant_sku": "HJ641035CRK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corona-exiv-25-stp-advan-jtcc-1995-inno64?variant=40298183589971": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corona EXIV -- #25 \"STP ADVAN\" JTCC 1995 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298183589971",
+    "variant_sku": "IN64-EXIV-AD",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1988-discovery-1-silver-bm-creations?variant=40298167664723": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1998 Discovery 1 -- Silver -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298167664723",
+    "variant_sku": "64B0186",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-levin-ae86-white-black-w-carbon-bonnet-hobby-japan?variant=40408650022995": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla Levin AE86 -- White/Black w/Carbon Bonnet -- Hobby Japan Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40408650022995",
+    "variant_sku": "HJ641035CWK",
+    "vendor": "Hobby Japan",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-celica-1600gt-ta22-red-inno64?variant=40298182475859": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Celica 1600GT (TA22) -- Red -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298182475859",
+    "variant_sku": "IN64-1600GT-RED",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1988-discovery-1-green-bm-creations?variant=40298165960787": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1998 Discovery 1 -- Green -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298165960787",
+    "variant_sku": "64B0184",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1992-range-rover-classic-lse-red-bm-creations?variant=40298162552915": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1992 Range Rover Classic LSE -- Red -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298162552915",
+    "variant_sku": "64B0180",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1992-range-rover-classic-lse-green-bm-creations?variant=40298161307731": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1992 Range Rover Classic LSE -- Green -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298161307731",
+    "variant_sku": "64B0182",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-ex2000-turbo-red-bm-creations?variant=40298159571027": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EX2000 Turbo -- Red -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298159571027",
+    "variant_sku": "64B0210",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-ex2000-turbo-white-bm-creations?variant=40298159308883": {
+    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EX2000 Turbo -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40298159308883",
+    "variant_sku": "64B0208",
+    "vendor": "BM Creations",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }
