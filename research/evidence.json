@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "checked": "2026-12-27T07:19:47.397254+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 50
+    "v43_attempts": 51
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "checked": "2026-12-27T07:19:47.397254+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 50
+    "v43_attempts": 51
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "checked": "2026-12-27T07:19:47.397254+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 50
+    "v43_attempts": 51
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-26T16:23:26.582401+07:00",
+    "checked": "2026-12-27T07:19:47.397254+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 50
+    "v43_attempts": 51
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -113578,6 +113578,890 @@
     "variant_id": "40629674246227",
     "variant_sku": "2020-CG-R2A-6",
     "vendor": "Johnny Lightning",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-championship-blue-inno64?variant=40563099140179": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) -- Bayside Blue -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563099140179",
+    "variant_sku": "IN64-R33-CBL",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/motorhelix-1-64-honda-nsx-r-custom-gt-customized-in-blue-white?variant=52679433781504": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda NSX-R Custom GT Customized in Blue & White Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "52679433781504",
+    "variant_sku": "M65522",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-x-10-red-bm-creations?variant=40563116605523": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO X (10) -- Red -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563116605523",
+    "variant_sku": "64B0249",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-gt-lb-works-digital-camouflage-mini-gt?variant=40547974578259": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Hurac\u00e1n GT LB-WORKS -- Digital Camouflage -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40547974578259",
+    "variant_sku": "MGT00398",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-2015-bathurst-winner-lowndes-richards-red-bull-racing-biante?variant=40574882545747": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 2015 Bathurst Winner -- Lowndes/Richards -- Red Bull Racing -- Biante Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40574882545747",
+    "variant_sku": "B64H15L",
+    "vendor": "Biante",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-automotive-double-scissor-lift-shell-oil-chase-version-greenlight?variant=40577954971731": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Automotive Double Scissor Lift -- Shell Oil -- CHASE VERSION -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40577954971731",
+    "variant_sku": "GL16160-C-CHASE",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1982-holden-wb-v8-ute-cameo-yellow-cooee-classics?variant=40572665135187": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1982 Holden WB V8 Ute -- Cameo Yellow -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572665135187",
+    "variant_sku": "CC146",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-nismo-400r-super-clear-red-ii-inno64?variant=40563098550355": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) NISMO 400R -- Super Clear Red II -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563098550355",
+    "variant_sku": "IN64-400R-SCR",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.modelcarshouston.com/products/motorhelix-1-64-honda-nsx-r-custom-gt-customized-in-electroplating-gun-gray?variant=52679414612224": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "MotorHelix 1:64 Honda NSX-R Custom GT Customized in Electroplating Gun Gray Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "52679414612224",
+    "variant_sku": "M65535",
+    "vendor": "MotorHelix",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-iv-4-black-bm-creations?variant=40563115229267": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO IV (4) -- Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563115229267",
+    "variant_sku": "64B0279",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hyundai-elantra-n-499-caround-racing-hyundai-n-festival-mini-gt?variant=40547971727443": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Hyundai Elantra N -- #499 Caround Racing Hyundai N-Festival -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40547971727443",
+    "variant_sku": "MGT00403",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-automotive-double-scissor-lift-shell-oil-greenlight?variant=40577953562707": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Automotive Double Scissor Lift -- Shell Oil -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40577953562707",
+    "variant_sku": "GL16160-C",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1982-holden-wb-v8-ute-pilot-vehicle-glacier-white-cooee-classics?variant=40572665102419": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1982 Holden WB V8 Ute Pilot Vehicle -- Glacier White -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572665102419",
+    "variant_sku": "CC144",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-nismo-400r-lightning-yellow-inno64?variant=40563097534547": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) NISMO 400R -- Lightning Yellow -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563097534547",
+    "variant_sku": "IN64-400R-LYL",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1992-range-rover-classic-lse-white-bm-creations?variant=40563113984083": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1992 Range Rover Classic LSE -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563113984083",
+    "variant_sku": "64B0178",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911991-gt2-rs-weissach-package-black-mini-gt?variant=40547964059731": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911(991) GT2 RS Weissach Package -- Black -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40547964059731",
+    "variant_sku": "MGT00401",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1982-holden-wb-v8-panel-van-oyster-metallic-cooee-classics?variant=40572664774739": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1982 Holden WB V8 Panel Van -- Oyster Metallic -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664774739",
+    "variant_sku": "CC145",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r33-midnight-purple-inno64?variant=40563096420435": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R33) -- Midnight Purple -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563096420435",
+    "variant_sku": "IN64-R33-MP",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-1998-discovery-1-white-bm-creations?variant=40563112738899": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover 1998 Discovery 1 -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563112738899",
+    "variant_sku": "64B0192",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-s2000-ap2-lime-green-metallic-mini-gt?variant=40547961405523": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda S2000 (AP2) -- Lime Green Metallic -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40547961405523",
+    "variant_sku": "MGT00396",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1972-holden-hq-sandman-v8-panel-van-azure-blue-cooee-classics?variant=40572664709203": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1972 Holden HQ Sandman V8 Panel Van -- Azure Blue -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664709203",
+    "variant_sku": "CC148",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1989-bathurst-skaife-richards-nissan-skyline-gts-r-r31-inno64?variant=40561442979923": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1989 Bathurst Skaife/Richards -- Nissan Skyline GTS-R (R31) -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40561442979923",
+    "variant_sku": "IN64-R31-NMA89",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-defender-110-pickup-white-bm-creations?variant=40563111723091": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover Defender 110 Pickup -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563111723091",
+    "variant_sku": "64B0198",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bugatti-chiron-pur-sport-blue-mini-gt?variant=40547958521939": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bugatti Chiron Pur Sport -- Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40547958521939",
+    "variant_sku": "MGT00379",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-taxi-yellow-cabs-cooee-classics?variant=40572664381523": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon Taxi -- Yellow Cabs -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664381523",
+    "variant_sku": "CC019",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-land-rover-defender-110-pickup-green-bm-creations?variant=40563111362643": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Land Rover Defender 110 Pickup -- Green -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563111362643",
+    "variant_sku": "64B0196",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-510-wagon-bre-v2-kaidohouse-x-mini-gt?variant=40542818074707": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO 510 Wagon -- BRE V2 -- Kaido House x Mini GT KHMG027 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542818074707",
+    "variant_sku": "KHMG027",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-taxi-rsl-cabs-cooee-classics?variant=40572664315987": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon Taxi -- RSL Cabs -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664315987",
+    "variant_sku": "CC020",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-subaru-impreza-wrx-gc8-type-r-white-bm-creations?variant=40563109134419": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru Impreza WRX GC8  Type-R -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40563109134419",
+    "variant_sku": "64B0231",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-510-wagon-bre-v1-kaidohouse-x-mini-gt?variant=40542815551571": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO 510 Wagon -- BRE V1 -- Kaido House x Mini GT KHMG026 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542815551571",
+    "variant_sku": "KHMG026",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-silver-top-taxi-cooee-classics?variant=40572664250451": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon Taxi -- Silver Top Cabs -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664250451",
+    "variant_sku": "CC017",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-fairlady-z-blue-kaidohouse-x-mini-gt?variant=40542806016083": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO Fairlady Z -- Blue -- Kaido House x Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542806016083",
+    "variant_sku": "KHMG024",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-gt-ute-raw-orange-cooee-classics?variant=40572664053843": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon GT Ute -- Raw Orange -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664053843",
+    "variant_sku": "CC140",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-kaido-fairlady-z-dark-red-kaidohouse-x-mini-gt?variant=40542805688403": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun KAIDO Fairlady Z -- Dark Red -- Kaido House x Mini GT KHMG023 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542805688403",
+    "variant_sku": "KHMG023",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-sedan-victorian-police-car-cooee-classics?variant=40572664021075": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon Sedan -- Victorian Police Car -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572664021075",
+    "variant_sku": "CC151",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-510-pro-street-greddy-pearl-white-kaidohouse-x-mini-gt?variant=40542802935891": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun 510 Pro Street -- GREDDY Pearl White -- Kaido House x Mini GT 016 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542802935891",
+    "variant_sku": "KHMG016",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1971-ford-xy-falcon-panel-van-amoco-cooee-classics?variant=40572663857235": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1971 Ford XY Falcon Panel Van -- Amoco -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572663857235",
+    "variant_sku": "CC024",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-datsun-510-pro-street-greddy-gun-metal-grey-kaidohouse-x-mini-gt?variant=40542801133651": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Datsun 510 Pro Street -- GREDDY Gun Metal Grey -- Kaido House x Mini GT 017 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542801133651",
+    "variant_sku": "KHMG017",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1969-ford-xw-falcon-surferoo-ute-orange-cooee-classics?variant=40572662808659": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1969 Ford XW Falcon Surferoo Ute -- Orange -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572662808659",
+    "variant_sku": "CC139",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-rr-r35-lb-silhouette-ver-2-passion-pink-lbwk-mini-gt?variant=40542796873811": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-RR (R35) -- LB-Silhouette Ver.2 Passion Pink LBWK -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542796873811",
+    "variant_sku": "MGT00418",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-ford-xw-falcon-gs-fairmont-v8-wagon-sno-white-cooee-classics?variant=40572662022227": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 Ford XW Falcon GS Fairmont V8 Wagon -- Sno White -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572662022227",
+    "variant_sku": "CC142",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-targa-4s-gentian-blue-metallic-mini-gt?variant=40542794645587": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 Targa 4S -- Gentian Blue Metallic -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542794645587",
+    "variant_sku": "MGT00412",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-ford-xw-falcon-gs-fairmont-v8-wagon-silver-fox-cooee-classics?variant=40572661989459": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 Ford XW Falcon GS Fairmont V8 Wagon -- Silver Fox -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572661989459",
+    "variant_sku": "CC143",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ruf-ctr-1987-blossom-yellow-mini-gt-porsche?variant=40542792581203": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RUF CTR 1987 -- Blossom Yellow -- Mini GT Porsche Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542792581203",
+    "variant_sku": "MGT00419",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-ford-xw-falcon-gt-ute-sno-white-cooee-classics?variant=40572660121683": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 Ford XW Falcon GT Ute -- Sno White -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572660121683",
+    "variant_sku": "CC141",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mazda-eunos-roadster-na-mx-5-miata-sunburst-yellow-mini-gt?variant=40542791729235": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mazda Eunos Roadster NA (MX-5) Miata -- Sunburst Yellow -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542791729235",
+    "variant_sku": "MGT00393",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1969-ford-xw-falcon-panel-van-mobilgas-cooee-classics?variant=40572659859539": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1969 Ford XW Falcon Panel Van -- Mobilgas -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572659859539",
+    "variant_sku": "CC023",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-svj-verde-mantis-green-mini-gt?variant=40542791139411": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador SVJ -- Verde Mantis (Green) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542791139411",
+    "variant_sku": "MGT00391",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-ford-xw-falcon-sedan-police-car-cooee-classics?variant=40572659269715": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 Ford XW Falcon Sedan -- Police Car -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572659269715",
+    "variant_sku": "CC152",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-992-gt3-gt-silver-metallic-mini-gt?variant=40542790942803": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 (992) GT3 GT -- Silver Metallic -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542790942803",
+    "variant_sku": "MGT00390",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1972-john-goss-ford-xy-falcon-gtho-phase-3-cooee-classics?variant=40572657205331": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1972 John Goss -- Ford XY Falcon GTHO Phase 3 -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572657205331",
+    "variant_sku": "CC149",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-shelby-gt500-se-widebody-ford-race-red-mini-gt?variant=40542790516819": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Shelby GT500 SE Widebody -- Ford Race Red -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542790516819",
+    "variant_sku": "MGT00389",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1972-norm-beechey-ford-xy-falcon-gtho-phase-3-cooee-classics?variant=40572657041491": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1972 Norm Beechey -- Ford XY Falcon GTHO Phase 3 -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572657041491",
+    "variant_sku": "CC150",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-supra-a90-v1-0-pandem-770-team-cusco-racing-mini-gt?variant=40542788255827": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Supra (A90) -- V1.0 Pandem - #770 Team Cusco Racing -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542788255827",
+    "variant_sku": "MGT00364",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-bruce-mcphee-ford-xw-falcon-gtho-phase-2-cooee-classics?variant=40572656943187": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 Bruce McPhee -- #63E Ford XW Falcon GTHO Phase 2 -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572656943187",
+    "variant_sku": "CC001",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-aventador-svj-roadster-oro-elios-gold-mini-gt?variant=40542785962067": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Aventador SVJ Roadster -- Oro Elios (Gold) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542785962067",
+    "variant_sku": "MGT00363",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-fred-gibsons-1971-ford-xy-gtho-phase-3-xy-ute-on-trailer-cooee-classics?variant=40572654157907": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Fred Gibson's 1971 Ford XY GTHO & XY Ute w/Trailer -- Road Ragers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40572654157907",
+    "variant_sku": "CC153",
+    "vendor": "Aussie Road Ragers",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lancia-stratos-hf-stradale-rosso-arancio-red-mini-gt?variant=40542785634387": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lancia Stratos HF Stradale -- Rosso Arancio (Red) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542785634387",
+    "variant_sku": "MGT00365",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-s15-silvia-lb-super-silhouette-23-2021-formula-drift-mini-gt?variant=40542783733843": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan S15 Silvia LB-Super Silhouette -- #23 2021 Formula Drift -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542783733843",
+    "variant_sku": "MGT00434",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-gt-rr-r35-lb-silhouette-ver-2-apple-green-lbwk-mini-gt?variant=40542780358739": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan GT-RR (R35) -- LB-Silhouette Ver.2 Apple Green LBWK -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542780358739",
+    "variant_sku": "MGT00437",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-992-carrera-s-miami-blue-mini-gt?variant=40542779244627": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 (992) Carrera S -- Miami Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542779244627",
+    "variant_sku": "MGT00435",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-taycan-turbo-s-volcano-grey-metallic-mini-gt?variant=40542775803987": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche Taycan Turbo S -- Volcano Grey Metallic -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542775803987",
+    "variant_sku": "MGT00433",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m4-m-performance-g82-alpine-white-mini-gt-1?variant=40542775410771": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M4 M-Performance (G82) -- Alpine White -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542775410771",
+    "variant_sku": "MGT00346",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hyundai-kona-n-performance-blue-mini-gt?variant=40542775083091": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Hyundai KONA N -- Performance Blue -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542775083091",
+    "variant_sku": "MGT00450",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bugatti-chiron-pur-sport-yellow-mini-gt?variant=40542774853715": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Bugatti Chiron Pur Sport -- Yellow -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542774853715",
+    "variant_sku": "MGT00428",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lamborghini-huracan-gt-lb-works-arancio-borealis-orange-mini-gt?variant=40542774526035": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lamborghini Hurac\u00e1n GT LB-WORKS -- Arancio Borealis (Orange) -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542774526035",
+    "variant_sku": "MGT00355",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-turbo-s-gt-silver-metallic-mini-gt?variant=40542774394963": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Porsche 911 Turbo S GT -- Silver Metallic -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542774394963",
+    "variant_sku": "MGT00354",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-supra-a90-hks-2020-tokyo-auto-salon-mini-gt?variant=40542774329427": {
+    "checked": "2026-12-27T07:19:47.397254+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Supra (A90) -- HKS 2020 Tokyo Auto Salon -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40542774329427",
+    "variant_sku": "MGT00350",
+    "vendor": "Mini GT",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }

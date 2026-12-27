@@ -4273,6 +4273,18 @@
       "photo": null
     },
     {
+      "manufacturer": "Mini GT",
+      "productCode": "MGT00396",
+      "name": "MINIGT 1:64 Honda S2000 (AP2) in Lime Green Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/preorder-minigt-1-64-honda-s2000-ap2-in-lime-green-metallic?variant=42794574348544",
+      "vendor": "MINI GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -8531,6 +8543,16 @@
       "variant": "Default Title",
       "vendor": "Hobby Japan Minicar Project",
       "url": "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-subaru-wrx-sti-ra-r-full-option-with-engine-display-model-in-crystal-white-pearl?variant=42885245174016"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-R33-CBL",
+      "variant_id": 43416284791040,
+      "title": "INNO64 1:64 Nissan Skyline GT-R (R33) in Championship Blue",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/preorder-inno64-1-64-nissan-skyline-gt-r-r33-in-championship-blue?variant=43416284791040"
     }
   ]
 }
