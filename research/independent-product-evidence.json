@@ -401059,5 +401059,608 @@
     "manufacturer_requested": "MINI GT",
     "matches": [],
     "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG1945|https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-yellow?_pos=1&_psq=IG1945&_psid=2a04fad74&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG1945",
+        "variant_id": 37961575301293,
+        "title": "Ignition Model 1:64 Honda NSX NA1 Titanium Matte Yellow",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-yellow?variant=37961575301293"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|42650A|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r33-in-red-metallic?_pos=1&_psq=42650A&_psid=cd8b29e51&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|ERTL TOMY|44407|model|https://www.autoworldstore.com/products/auto-world-six-car-interlocking-display-case-1-64-scale?_pos=1&_psq=ERTL+TOMY+Case+IH+Axial-Flow+AF11+Combine+with+16-Row+Corn+Head+and+Draper+Grain+Head+Red+1%2F64+Diecast+Model+by+ERTL+TOMY&_psid=6cff2cc0b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "ERTL TOMY",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|ERTL TOMY|44407|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=2&_psq=ERTL+TOMY+Case+IH+Axial-Flow+AF11+Combine+with+16-Row+Corn+Head+and+Draper+Grain+Head+Red+1%2F64+Diecast+Model+by+ERTL+TOMY&_psid=6cff2cc0b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "ERTL TOMY",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=1&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-auto-world-2011-chevrolet-camaro-rs-rally-yellow-1-64-diecast-due-march-2025?_pos=2&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-auto-world-1964-ford-gt40-gloss-white-w-black-upper-front-1-64-diecast-due-march-2025?_pos=3&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-1974-pontiac-gto-black-w-flames-black-red-orange-yellow-1-64-scale-diecast-due-late-october-2025?_pos=4&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-auto-world-1965-ford-gt40-mk1-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=5&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-auto-world-1965-chevrolet-impala-willow-green-1-64-diecast-due-october-2025?_pos=6&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-amt-1965-pontiac-grand-prix-show-and-go-1-25-scale-model-kit-due-late-march-2026?_pos=7&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRFER64005|model|https://www.autoworldstore.com/products/pre-order-amt-1965-dodge-coronet-500-hardtop-hemi-1-25-scale-model-kit-due-late-february-2026?_pos=8&_psq=BBR+Ferrari+296+GTB+Giallo+Modena+Yellow+with+Black+Top+1%2F64+Diecast+Model+Car+by+BBR&_psid=69b1b0982&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG1950|https://www.modelcarshouston.com/products/coming-soon-mazda-rx-7-fd3s-re-amemiya-orange-metallic?_pos=1&_psq=IG1950&_psid=9c2d35aef&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG1950",
+        "variant_id": 37729371717805,
+        "title": "Ignition Model 1:64 Mazda RX-7 FD3S RE Amemiya Orange Metallic",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/coming-soon-mazda-rx-7-fd3s-re-amemiya-orange-metallic?variant=37729371717805"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-EF3-MGP20KS|https://www.modelcarshouston.com/products/coming-soon-honda-civic-ef3-26-trampio-kawai-steel-mgp-1989?_pos=1&_psq=IN64-EF3-MGP20KS&_psid=d7eb71f05&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-EF3-MGP20KS",
+        "variant_id": 37728919486637,
+        "title": "INNO Models 1:64 Honda Civic EF3 #26 \"Trampio Kawai Steel\" MGP 1989",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/coming-soon-honda-civic-ef3-26-trampio-kawai-steel-mgp-1989?variant=37728919486637"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Pop Race|PR640310|https://www.anthonysdiecasts.com.au/products/1-64-honda-nsx-r-gt-spoon-blue-yellow-pop-race?_pos=1&_psq=PR640310&_psid=f006917b7&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Pop Race",
+    "matches": [
+      {
+        "sku": "PR640310",
+        "variant_id": 44062416633939,
+        "title": "1:64 Honda NSX-R GT -- SPOON Blue/Yellow -- Pop Race",
+        "variant": "Default Title",
+        "vendor": "Pop Race",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-honda-nsx-r-gt-spoon-blue-yellow-pop-race?variant=44062416633939"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG1946|https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-gray?_pos=1&_psq=IG1946&_psid=15b2e1842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG1946",
+        "variant_id": 37729363329197,
+        "title": "Ignition Model 1:64 Honda NSX NA1 Titanium Matte Gray",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-gray?variant=37729363329197"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-RS200-MGP20AD|https://www.modelcarshouston.com/products/coming-soon-toyota-altezza-rs200-7-team-advan-mgp-2003?_pos=1&_psq=IN64-RS200-MGP20AD&_psid=0b1d22317&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|43065E|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r33-in-red-metallic?_pos=1&_psq=43065E&_psid=86d2bd173&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|43065E|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r33-400r-in-pearl-white?_pos=2&_psq=43065E&_psid=86d2bd173&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|43065E|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-r34-z-tune-in-bayside-blue?_pos=3&_psq=43065E&_psid=86d2bd173&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|43065E|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r33-purple-metallic?_pos=4&_psq=43065E&_psid=86d2bd173&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|GreenLight|43065E|https://www.modelcarshouston.com/products/preorder-nissan-skyline-gt-r-r34-r-tune-in-purple?_pos=5&_psq=43065E&_psid=86d2bd173&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "GreenLight",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG1944|https://www.modelcarshouston.com/products/ignition-model-1-64-honda-nsx-na1-in-red-metallic?_pos=1&_psq=IG1944&_psid=2bfc2a453&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG1944",
+        "variant_id": 44077031686400,
+        "title": "Ignition Model 1:64 Honda NSX NA1 in Red Metallic",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/ignition-model-1-64-honda-nsx-na1-in-red-metallic?variant=44077031686400"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|INNO64|IN64-P10-MGP20HS|https://www.modelcarshouston.com/products/coming-soon-nissan-primera-7-team-hasemi-motosport-mgp-1994?_pos=1&_psq=IN64-P10-MGP20HS&_psid=8a60e7b75&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "INNO64",
+    "matches": [
+      {
+        "sku": "IN64-P10-MGP20HS",
+        "variant_id": 37729135329453,
+        "title": "INNO Models 1:64 Nissan Primera #7 \"Team Hasemi Motosport\" MGP 1994",
+        "variant": "Default Title",
+        "vendor": "INNO Models",
+        "url": "https://www.modelcarshouston.com/products/coming-soon-nissan-primera-7-team-hasemi-motosport-mgp-1994?variant=37729135329453"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-350z-option-stream-edition?_pos=1&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-992-77-ao-racing-skeleton-rexy-2026-imsa-petit-le-mans-glow-in-the-dark?_pos=2&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=3&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/the-free-brand-guide-part-2-download?_pos=4&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/the-brand-guide?_pos=5&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-nsx-initial-d-go-hojo-vs-keisuke-takahashi?_pos=6&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-mazda-rx-7-veilside-fast-and-furious-edition-in-orange?_pos=7&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-toyota-sprinter-trueno-gt-apex-ae86-dk-tsuchiya-street-tuning-1998?_pos=8&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/preorder-almost-real-ar-box-1-64-porsche-911-gt3-r-2026-gt-world-challenge-asia-mandalika-911-test-car?_pos=9&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Diecast Masters|85693|model|https://www.modelcarshouston.com/products/motorhelix-1-64-honda-civic-type-r-ek9-js-racing-in-white?_pos=10&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=cc91d3fff&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-mines-r34-millennium-jade?_pos=1&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-mini-gt-1-64-porsche-911-gt3-r-992-77-ao-racing-skeleton-rexy-2026-imsa-petit-le-mans-glow-in-the-dark?_pos=2&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-white?_pos=3&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-blue-metallic?_pos=4&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-hiroshi-tamura-collection-shusho-the-final-chapter-set-special-edition?_pos=5&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bcnr33-nismo-400r-in-red?_pos=6&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-toyota-supra-fast-and-furious-edition-in-orange?_pos=7&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-minigt-1-64-mazda-rx-7-veilside-fast-and-furious-edition-in-orange?_pos=8&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-motorhelix-1-64-nissan-350z-option-stream-edition?_pos=9&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Mini GT|MGT01423-R|model|https://www.modelcarshouston.com/products/preorder-kyosho-1-64-minicar-book-edition-subaru-wrx-nbr2024-with-motn-led-base-compatible-in-blue-copy?_pos=10&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=03e704245&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/xtraction-commutator-springs-pair-5-pk?_pos=1&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/xtraction-pick-up-shoe-spring-pair-5pk?_pos=2&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/auto-world-store-modelers-6-piece-tool-set?_pos=3&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/pre-order-auto-world-28-blues-brothers-106-miles-to-chicago-slot-race-set-ho-scale-due-january-2025?_pos=4&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/amt-ford-c-900-gar-wood-load-packer-garbage-truck-1-25-scale-model-kit?_pos=5&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=6&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/auto-world-thunderjet-slot-car-rear-tires-thin-white-wall-12-ho-scale-1?_pos=7&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/xtraction-rear-axle-6pk?_pos=8&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/mpc-1967-pontiac-gto-1-25-scale-model-kit-1?_pos=9&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Diecast Masters|85693|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-1984-fiero-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=10&_psq=Diecast+Masters+1%3A64+CAT+272D2+Skid+Steer+Loader+%26+297D2+Compact+Track+Loader+--+Diecast+Masters&_psid=a39050bed&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Diecast Masters",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/amt-1966-ford-mustang-fastback-2-2-1-25-scale-model-kit?_pos=1&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-auto-world-1965-ford-gt40-mk1-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=2&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=3&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/amt-1978-ford-bronco-wild-hoss-1-25-scale-model-kit?_pos=4&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-aw-exclusive-1-64-diecast-due-september-2025?_pos=5&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-auto-world-monopoly-1935-auburn-851-speedster-monopoly-1-18-scale-diecast-due-october-2022?_pos=6&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/amt-star-wars-a-new-hope-tie-fighter-1-48-scale-model-kit?_pos=7&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-1984-fiero-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=8&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-auto-world-1964-ford-gt40-gloss-white-w-black-upper-front-1-64-diecast-due-march-2025?_pos=9&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|Mini GT|MGT01423-R|model|https://www.autoworldstore.com/products/pre-order-amt-boss-nova-funny-car-1-25-scale-model-kit-due-may-2024?_pos=10&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=077d6bc8f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.anthonysdiecasts.com.au|Pop Race|PR640265|https://www.anthonysdiecasts.com.au/products/1-64-2022-formula-drift-daigo-saito-toyota-gr86-pandem-pop-race?_pos=1&_psq=PR640265&_psid=049ce9a6f&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Pop Race",
+    "matches": [
+      {
+        "sku": "PR640265",
+        "variant_id": 44514755051603,
+        "title": "1:64 2022 Formula Drift - Daigo Saito -- Toyota GR86 Pandem -- Pop Race",
+        "variant": "Default Title",
+        "vendor": "Pop Race",
+        "url": "https://www.anthonysdiecasts.com.au/products/1-64-2022-formula-drift-daigo-saito-toyota-gr86-pandem-pop-race?variant=44514755051603"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-nissan-silvia-s15-greddy-mijo-exclusive-global64?_pos=1&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-64-lb-kaido-works-nissan-r32-skyline-hobby-expo-china-2026-cldc-special-edition-tarmac-works-hobby64?_pos=2&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-64-nissan-skyline-gt-r-r34-millenium-jade-j-collection-collab64?_pos=3&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-64-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2025-13-cinnamoroll-uno-racing-adderly-fong-with-tarmac-cards-tarmac-works-hobby64?_pos=4&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-64-nissan-gt-r-nismo-gt3-gt-world-challenge-asia-2025-beijing-street-circuit-500-winner-team-5zigen-tarmac-works-hobby64?_pos=5&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-64-nissan-s-cargo-red-tarmac-works-global64?_pos=6&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/tarmac-works-1-64-vertex-nissan-silvia-s13-blue-grey-global64?_pos=7&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-43-audi-r8-lms-gt3-evo-ii-macau-gt-cup-fia-gt-world-cup-2023-50-with-special-packaging-story-booklet-tarmac-works-hobby43-copy?_pos=8&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/1-18-porsche-911-gt3-r-gt-world-challenge-asia-2025-phantom-global-racing-13-tarmac-works-x-ixo-models-hobby18?_pos=9&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.tarmacworks.com|Mini GT|MGT01423-R|model|https://www.tarmacworks.com/products/minichamps-x-tarmac-works-1-64-porsche-718-spyder-rs-vanadium-grey-metallic-collab64?_pos=10&_psq=Mini+GT+%28Pre-Order%29+1%3A64+Nissan+LB-Silhouette+WORKS+GT+35GT-RR+Ver.1+--+ADVAN+--+Mini+GT+MGT01423&_psid=3c7fff53b&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Mini GT",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|Ignition Model|IG1866|https://www.modelcarshouston.com/products/toyota-supra-jza80-rz-gold?_pos=1&_psq=IG1866&_psid=879b5c460&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "Ignition Model",
+    "matches": [
+      {
+        "sku": "IG1866",
+        "variant_id": 37810766872749,
+        "title": "Ignition Model 1:64 Toyota Supra JZA80 RZ Gold",
+        "variant": "Default Title",
+        "vendor": "Ignition Model",
+        "url": "https://www.modelcarshouston.com/products/toyota-supra-jza80-rz-gold?variant=37810766872749"
+      }
+    ],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.modelcarshouston.com|BBR|BBRDIE6416|model|https://www.modelcarshouston.com/products/preorder-ignition-model-1-64-nissan-skyline-gt-r-bnr34-mines-in-blue-metallic?_pos=1&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=1a8d5a6b2&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/johnny-lightning-classic-gold-2005-chevrolet-ssr-bermuda-blue-w-black-ss-stripes-1-64-scale-diecast?_pos=1&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-auto-world-1970-plymouth-sport-fury-aw-exclusive-1-64-diecast-due-september-2025?_pos=2&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-1974-pontiac-gto-black-w-flames-black-shades-of-blue-1-64-scale-diecast-due-late-october-2025?_pos=3&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-johnny-lightning-1984-fiero-auto-world-store-exclusive-1-64-diecast-due-april-2026?_pos=4&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-auto-world-pettys-garage-2017-ford-mustang-gt-tribute-edition-silver-body-w-petty-blue-sides-1-64-diecast-due-march-2025?_pos=5&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/johnny-lightning-street-freaks-2011-chevrolet-camaro-sunset-metallic-orange-1-64-scale-diecast?_pos=6&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-mpc-1981-chevy-camaro-pro-street-1-25-scale-model-kit-due-september-2026?_pos=7&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/auto-world-2025-release-2-classic-muscle-deluxe-2-pack-version-a-1-64-scale-diecast?_pos=8&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/pre-order-auto-world-2003-chevy-silverado-ss-arrival-blue-1-64-diecast-due-january-2027?_pos=9&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
+  },
+  "https://www.autoworldstore.com|BBR|BBRDIE6416|model|https://www.autoworldstore.com/products/johnny-lightning-1968-dodge-coronet-r-t-convertible-2025-mcacn-event-car-1-64-diecast?_pos=10&_psq=BBR+Maserati+MC12+Stradale+Blue+Metallic+with+White+Stripe+1%2F64+Diecast+Model+Car+by+BBR&_psid=394953842&_ss=e": {
+    "checked": "2026-12-28T20:52:56.223964+07:00",
+    "manufacturer_requested": "BBR",
+    "matches": [],
+    "status": "review only; manufacturer and edition require confirmation"
   }
 }

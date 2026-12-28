@@ -4597,6 +4597,90 @@
       "photo": null
     },
     {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG1945",
+      "name": "Ignition Model 1:64 Honda NSX NA1 Titanium Matte Yellow",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-yellow?variant=37961575301293",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG1950",
+      "name": "Ignition Model 1:64 Mazda RX-7 FD3S RE Amemiya Orange Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/coming-soon-mazda-rx-7-fd3s-re-amemiya-orange-metallic?variant=37729371717805",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640310",
+      "name": "1:64 Honda NSX-R GT -- SPOON Blue/Yellow -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-nsx-r-gt-spoon-blue-yellow-pop-race?variant=44062416633939",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG1946",
+      "name": "Ignition Model 1:64 Honda NSX NA1 Titanium Matte Gray",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/honda-nsx-na1-titanium-matte-gray?variant=37729363329197",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG1944",
+      "name": "Ignition Model 1:64 Honda NSX NA1 in Red Metallic",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/ignition-model-1-64-honda-nsx-na1-in-red-metallic?variant=44077031686400",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640265",
+      "name": "1:64 2022 Formula Drift - Daigo Saito -- Toyota GR86 Pandem -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-2022-formula-drift-daigo-saito-toyota-gr86-pandem-pop-race?variant=44514755051603",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Ignition Model",
+      "productCode": "IG1866",
+      "name": "Ignition Model 1:64 Toyota Supra JZA80 RZ Gold",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.modelcarshouston.com/products/toyota-supra-jza80-rz-gold?variant=37810766872749",
+      "vendor": "Ignition Model",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -9045,6 +9129,26 @@
       "variant": "Default Title",
       "vendor": "INNO Models",
       "url": "https://www.modelcarshouston.com/products/preorder-inno-models-1-64-honda-accord-euro-r-cl7-66-n-technology-macau-world-touring-car-championship-2008-andre-couto?variant=41976407720192"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-EF3-MGP20KS",
+      "variant_id": 37728919486637,
+      "title": "INNO Models 1:64 Honda Civic EF3 #26 \"Trampio Kawai Steel\" MGP 1989",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/coming-soon-honda-civic-ef3-26-trampio-kawai-steel-mgp-1989?variant=37728919486637"
+    },
+    {
+      "manufacturer": "INNO64",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "IN64-P10-MGP20HS",
+      "variant_id": 37729135329453,
+      "title": "INNO Models 1:64 Nissan Primera #7 \"Team Hasemi Motosport\" MGP 1994",
+      "variant": "Default Title",
+      "vendor": "INNO Models",
+      "url": "https://www.modelcarshouston.com/products/coming-soon-nissan-primera-7-team-hasemi-motosport-mgp-1994?variant=37729135329453"
     }
   ]
 }
