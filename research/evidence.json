@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 52
+    "v43_attempts": 53
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 52
+    "v43_attempts": 53
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 52
+    "v43_attempts": 53
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-27T21:11:52.102647+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 52
+    "v43_attempts": 53
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -118803,6 +118803,1241 @@
     ],
     "variant_id": "39500132483155",
     "variant_sku": "PA-65392",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-al13-wheels-dc-003-designed-for-rwb-models-tarmac-works-accessories?variant=42238425366611": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 AL13 Wheels DC 003 -- Chrome/Gun Metal Grey -- Tarmac Works Accessories Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42238425366611",
+    "variant_sku": "T64W-005-CH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-speed-racer-w-collectible-tin-display-mach-5-auto-world?variant=39337372942419": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Speed Racer w/Collectible Tin Display -- Mach 5 -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39337372942419",
+    "variant_sku": "JLSP120",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-35gt-rr-lb-silhouette-works-gt-light-blue-metallic-ignition-model?variant=39453713662035": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan 35GT-RR -- LB-Silhouette WORKS GT -- Light Blue Metallic -- Ignition Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39453713662035",
+    "variant_sku": "IG2385",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-1991-bathurst-1000-winner-skaife-richards-inno64?variant=39456912736339": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1991 Bathurst Winner Skaife/Richards -- Nissan Skyline GTR (R32) -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39456912736339",
+    "variant_sku": "IN64-R32-1TK91",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-1964-ford-econoline-gasser-edelbrock?variant=39406807220307": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1964 Ford Econoline Gasser -- Edelbrock -- M2 Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406807220307",
+    "variant_sku": "M231600-GS07",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-vii-7-orange-bm-creations?variant=39366363643987": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO VII (7) -- Orange -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366363643987",
+    "variant_sku": "64B0130",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-hks-toyota-gr-supra-2019-sema-presentation-mini-gt?variant=41000359002195": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 HKS Toyota GR Supra - 2019 SEMA Presentation -- Mini GT MGT00212 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41000359002195",
+    "variant_sku": "MGT00212",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-finemores-specialised-transport-highway-replicas-kenworth-truck?variant=40802576302163": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Finemore's Specialised Transport -- Highway Replicas Truck Finemores Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40802576302163",
+    "variant_sku": "12018",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2019-australian-gt-championship-24-kfc-audi-r8-lms-para64?variant=39439492448339": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2019 Australian GT Championship -- #24 KFC Audi R8 LMS -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492448339",
+    "variant_sku": "PA-55276",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1967-ford-mustang-shelby-gt500-eleanor-gone-in-60-seconds-greenlight?variant=42377224552531": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Eleanor - Gone in 60 Seconds - 1967 Ford Mustang Shelby GT500 -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42377224552531",
+    "variant_sku": "GL44742",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rotiform-hur-wheels-designed-for-rwb-models-tarmac-works-accessories?variant=39453607919699": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rotiform HUR Wheels -- Gold -- Tarmac Works Accessories Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39453607919699",
+    "variant_sku": "T64W-006-GL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-lotus-esprit-w-tin-display-james-bond-the-spy-who-loved-me-auto-world?variant=39337371992147": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Lotus Esprit w/Tin Display -- James Bond The Spy Who Loved Me -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39337371992147",
+    "variant_sku": "JLDR014",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-35gt-rr-lb-silhouette-works-gt-green-metallic-ignition-model?variant=39453713104979": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan 35GT-RR -- LB-Silhouette WORKS GT - Green Metallic -- Ignition Model Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39453713104979",
+    "variant_sku": "IG2384",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-12-1993-jtc-calsonic-racing-team-inno64?variant=42930834440275": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) -- #12 1993 JTC Calsonic Racing Team -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930834440275",
+    "variant_sku": "IN64-R32-CASET93",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-1985-chevrolet-camaro-iroc-z-chevrolet-performance?variant=39406811283539": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines -- 1985 Chevrolet Camaro IROC-Z -- Chevrolet Performance Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406811283539",
+    "variant_sku": "M231500-HS17",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-vii-7-blue-bm-creations?variant=40981357789267": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO VII (7) -- Blue -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40981357789267",
+    "variant_sku": "64B0088",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-190e-2-5-16-evolution-ii-5-mini-gt?variant=40796072247379": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz 190E 2.5-16 Evolution II #5 -- Mini GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40796072247379",
+    "variant_sku": "MGT00196-L",
+    "vendor": "Mini GT",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rednorth-transport-road-train-additional-trailer-and-dolly-highway-replicas-truck?variant=40802592161875": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rednorth Transport Road Train -- Trailer and Dolly Only -- Highway Replicas Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40802592161875",
+    "variant_sku": "12983",
+    "vendor": "Highway Replicas",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2019-fia-macau-gt-team-phoenix-5-audi-r8-para64?variant=39439492382803": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 2019 FIA Macau GT -- Team Phoenix #5 Audi R8 -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492382803",
+    "variant_sku": "PA-55256",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-amg-gt3-gt-2020-asia-esports-matt-solomon-tarmac-works?variant=41312593018963": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-AMG GT3 GT -- 2020 Asia ESPORTS -- Matt Solomon -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41312593018963",
+    "variant_sku": "T64-008-JUICE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-speed-racer-w-collectible-tin-display-racer-x-shooting-star-auto-world?variant=39337371795539": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Speed Racer w/Collectible Tin Display - Racer X Shooting Star -- Auto World Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39337371795539",
+    "variant_sku": "JLSP121",
+    "vendor": "Auto World",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-matte-blue-gray-metallic-ignition-model-ig2334?variant=39360433422419": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra A90 PANDEM - Matte Blue Gray Metallic -- Ignition Model IG2334 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360433422419",
+    "variant_sku": "IG2334",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-1-1991-jtc-calsonic-racing-team-inno64?variant=42930834243667": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R (R32) -- #1 1991 JTC Calsonic Racing Team -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42930834243667",
+    "variant_sku": "IN64-R32-CASET91",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-1960-vw-delivery-van-shorty-twinkies?variant=39406811775059": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines -- 1960 VW Delivery Van Shorty -- Twinkies Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406811775059",
+    "variant_sku": "M231500-HS13",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-vii-7-silver-bm-creations?variant=40981357166675": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO VII (7) -- Silver -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40981357166675",
+    "variant_sku": "64B0086",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-galant-vr-4-sophia-white-para64?variant=39439492317267": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Galant VR-4 -- Sophia White -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492317267",
+    "variant_sku": "PA-65106",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-ford-mustang-gt4-imsa-2018-tarmac-works?variant=39448192254035": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Ford Mustang GT4 -- #7 IMSA 2018 SportsCar Challenge -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39448192254035",
+    "variant_sku": "T64G-011-IMSA",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-green-metallic-ignition-model-ig2336?variant=39360433225811": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra A90 PANDEM -- Green Metallic -- Ignition Model IG2336 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360433225811",
+    "variant_sku": "IG2336",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-r32-gtr-1991-24hr-spa-winner-25-team-zexel-inno64?variant=39419057012819": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline R32 GTR -- 1991 24hr Spa Winner -- #25 Team Zexel -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39419057012819",
+    "variant_sku": "IN64-R32-ZEX91",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-1960-vw-delivery-van-shorty-empi?variant=39406812430419": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines -- 1960 VW Delivery Van Shorty -- EMPI Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406812430419",
+    "variant_sku": "M231500-HS11",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-vii-7-yellow-bm-creations?variant=40981356347475": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO VII (7) -- Yellow -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40981356347475",
+    "variant_sku": "64B0084",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-galant-vr-4-cosmic-blue-para64?variant=39439492186195": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Galant VR-4 -- Cosmic Blue -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492186195",
+    "variant_sku": "PA-65105",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr-supra-a90-cusco-tarmac-works?variant=39404723961939": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota GR Supra A90 -- CUSCO -- Tarmac Works x Kyosho Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39404723961939",
+    "variant_sku": "T64K-002-CUS",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-blue-metallic-ignition-model-ig2331?variant=39360432930899": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra A90 PANDEM -- Blue Metallic -- Ignition Model IG2331 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360432930899",
+    "variant_sku": "IG2331",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fd2-twin-ring-motegi-safety-car-2014-inno64?variant=39419056521299": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Civic Type-R FD2 -- Twin Ring Motegi Safety Car 2014 -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39419056521299",
+    "variant_sku": "IN64-FD2-TRMSC",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-1963-ford-econoline-hurst-shifters?variant=39406813347923": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1963 Ford Econoline -- Hurst Shifters -- M2 Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406813347923",
+    "variant_sku": "M231500-HS12",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-2001-subaru-impreza-wrx-custom-green-bm-creations?variant=39366349520979": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Subaru Impreza WRX 2001 -- Green -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366349520979",
+    "variant_sku": "64B0070",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-maybach-gls-white-para64?variant=39439492120659": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Maybach GLS -- White -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492120659",
+    "variant_sku": "PA-65302",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-aston-martin-dbs-superleggera-yellow-metallic-tarmac-works?variant=39391636029523": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Aston Martin DBS Superleggera -- Yellow Metallic -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39391636029523",
+    "variant_sku": "T64G-004-LG",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rwb-993-matte-gold-ignition-model-porsche-ig2157?variant=39333974540371": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 RWB 993 -- Matte Gold -- Ignition Model Porsche IG2157 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39333974540371",
+    "variant_sku": "IG2157",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s13-rocket-bunny-v2-blue-metallic-inno64?variant=41275125235795": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia S13 Rocket Bunny V2 -- Blue Metallic -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41275125235795",
+    "variant_sku": "IN64-S13V2-BLUM",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1966-chevrolet-corvette-427-m2-machines-auto-drivers-release-70?variant=39406798602323": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1966 Chevrolet Corvette 427 -- Edelbrock Silver -- M2 Machines Auto Drivers Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406798602323",
+    "variant_sku": "M2AD-70-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-ii-black-bm-creations?variant=39366340083795": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO II (2) -- Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366340083795",
+    "variant_sku": "64B0066",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-maybach-gls-black-para64?variant=39439492055123": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Maybach GLS -- Black -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439492055123",
+    "variant_sku": "PA-65301",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-corolla-levin-ae92-jtcc-1993-\u6d45\u91ce\u6b66\u592b-\u8429\u539f\u8aa0-tarmac-works?variant=39391631638611": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Corolla Levin AE92 -- #18 JTCC 1993 -- Comes w/Container -- Tarmac Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39391631638611",
+    "variant_sku": "T64-036-93JTC18",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-yellow-green-ignition-model-ig2337?variant=39331214590035": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra A90 PANDEM -- Yellow Green -- Ignition Model IG2337 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331214590035",
+    "variant_sku": "IG2337",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-ix-ralliart-wagon-red-inno64?variant=39381390491731": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IX (9) Ralliart Wagon -- Red -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39381390491731",
+    "variant_sku": "IN64-EVO9W-RARE",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1970-gmc-5500-truck-m2-machines-auto-trucks-release-63?variant=39406792966227": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1970 GMC 5500 Truck -- M2 Machines Auto Trucks Release 63 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406792966227",
+    "variant_sku": "M2AT-63-4",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-ii-silver-bm-creations?variant=39366337331283": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer EVO II (2) -- Silver -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366337331283",
+    "variant_sku": "64B0062",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-x5-toronto-red-para64?variant=39439491956819": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW X5 -- Toronto Red -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491956819",
+    "variant_sku": "PA-65185",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-volvo-850-estate-police-car-tarmac-works?variant=42238413078611": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Volvo 850 Estate -- Police Car -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "42238413078611",
+    "variant_sku": "T64-039-PC",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-pink-ignition-model-ig2339?variant=39331191488595": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Supra A90 PANDEM -- Pink -- Ignition Model IG2339 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331191488595",
+    "variant_sku": "IG2339",
+    "vendor": "Ignition Model",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-ix-ralliart-wagon-black-inno64?variant=39381390393427": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IX (9) Ralliart Wagon -- Black -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39381390393427",
+    "variant_sku": "IN64-EVO9W-RABL",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-auto-haulers-1970-dodge-l600-1969-plymouth-road-runner?variant=39406787854419": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines Auto Haulers - 1970 Dodge L600 & 1969 Plymouth Road Runner Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406787854419",
+    "variant_sku": "M2AH-R43-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-pajero-2nd-gen-jungle-pack-white-bm-creations?variant=39366326157395": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Pajero (2nd Gen) -- Jungle Pack -- White -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366326157395",
+    "variant_sku": "64B0055",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-x5-nardo-grey-para64?variant=39439491924051": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW X5 -- Nardo Grey -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491924051",
+    "variant_sku": "PA-65188",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-work-meister-cr01-gold-comes-w-wheel-stand-stickers-tarmac-works-accessories?variant=39360426934355": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Work Meister CR01 Gold w/Wheel Stand & Stickers - Tarmac Works Accessories Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360426934355",
+    "variant_sku": "T64W-004-GP",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-pandem-japan-police-livery-drift-car-inno64?variant=39381390164051": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Skyline GT-R R32 Pandem -- Japan Police Livery Drift Car -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39381390164051",
+    "variant_sku": "IN64-R32P-JPDC",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-auto-haulers-1971-chevrolet-c60-truck-1985-chevrolet-camaro?variant=39406785822803": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines Auto Haulers - 1971 Chevrolet C60 Truck & 1985 Chevrolet Camaro Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39406785822803",
+    "variant_sku": "M2AH-R41-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-pajero-2nd-gen-jungle-pack-matte-ivory-bm-creations?variant=39366325796947": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Pajero (2nd Gen) -- Jungle Pack -- Matte Ivory -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366325796947",
+    "variant_sku": "64B0046",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m8-coupe-java-green-para64?variant=39439491891283": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M8 Coupe -- Java Green -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491891283",
+    "variant_sku": "PA-65216",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-rays-te37-polished-comes-w-wheel-stand-stickers-tarmac-works-accessories?variant=39360426737747": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Rays TE37 Polished w/Wheel Stand & Stickers - Tarmac Works Accessories Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360426737747",
+    "variant_sku": "T64W-002-PL",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-nissan-silvia-s13-rocket-bunny-v2-coca-cola-inno64?variant=39381389705299": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Nissan Silvia S13 Rocket Bunny V2 -- Coca-Cola -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39381389705299",
+    "variant_sku": "COKE037",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-auto-haulers-1970-dodge-l600-1970-dodge-super-bee-hemi?variant=39338597908563": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines Auto Haulers -- 1970 Dodge L600 & 1970 Dodge Super Bee Hemi Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39338597908563",
+    "variant_sku": "M2AH-38-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-pajero-2nd-gen-jungle-pack-matte-green-bm-creations?variant=39366325403731": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Pajero (2nd Gen) -- Jungle Pack -- Matte Green -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366325403731",
+    "variant_sku": "64B0044",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m8-coupe-ceylon-gold-para64?variant=39439491825747": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M8 Coupe -- Ceylon Gold -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491825747",
+    "variant_sku": "PA-65217",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-volkswagen-beetle-blue-orange-gulf-tarmac-works-schuco?variant=39360426147923": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Volkswagen Beetle -- Blue/Orange Gulf -- Tarmac Works/Schuco Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360426147923",
+    "variant_sku": "T64S-006-GF",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-sunny-hakotora-pickup-truck-35-bre-datsun-inno64?variant=39373018038355": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Sunny \"Hakotora\" Pickup Truck -- #35 BRE Datsun -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39373018038355",
+    "variant_sku": "IN64-HKT-BRE35",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-auto-haulers-1990-ford-c-8000-1987-ford-mustang-gt?variant=39338578968659": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines Auto Haulers -- 1990 Ford C-8000 & 1987 Ford Mustang GT Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39338578968659",
+    "variant_sku": "M2AH-39-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-2nd-gen-pajero-jungle-pack-matte-black-bm-creations?variant=39366324060243": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Pajero (2nd Gen) -- Jungle Pack -- Matte Black -- BM Creations Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39366324060243",
+    "variant_sku": "64B0042",
+    "vendor": "BM Creations",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m3-g80-isle-of-man-green-para64?variant=39439491792979": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M3 G80 -- Isle of Man Green -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491792979",
+    "variant_sku": "PA-65201",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-benz-c63-amg-coupe-black-gumball-3000-2016-tarmac-works?variant=39360420773971": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-Benz C63 AMG Coup\u00e9 Black -- GUMBALL 3000 2016 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360420773971",
+    "variant_sku": "T64G-009-GB",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/pre-order-1-64-nissan-sunny-hakotora-pickup-truck-46-bre-datsun-inno64?variant=39373015253075": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "(Pre-Order) 1:64 Nissan Sunny \"Hakotora\" Pickup Truck -- #46 BRE Datsun -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39373015253075",
+    "variant_sku": "IN64-HKT-BRE46",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-m2-machines-auto-haulers-1958-dodge-coe-1944-jeep-mb?variant=39338570055763": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 M2 Machines Auto Haulers -- 1958 Dodge COE & 1944 Willys Jeep MB Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39338570055763",
+    "variant_sku": "M2AH-39-1",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-m3-g80-frozen-brilliant-white-para64?variant=39439491760211": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW M3 G80 -- Frozen Brilliant White -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491760211",
+    "variant_sku": "PA-65202",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evolution-wagon-black-ralliart-tarmac-works?variant=39360420249683": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IX (9) Wagon -- Black Ralliart -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39360420249683",
+    "variant_sku": "T64-042-RLA",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-honda-accord-euro-r-cl7-2012-macau-gp-j-badaraco-inno64?variant=39367915896915": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Honda Accord Euro-R (CL7) -- #1 2012 Macau GP -- J. Badaraco  -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39367915896915",
+    "variant_sku": "IN64-CL7-MGP20JB",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1968-chevrolet-camaro-z-28-m2-machines-auto-drivers-release-65?variant=39334014222419": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1968 Chevrolet Camaro Z/28 -- M2 Machines Auto Drivers Release 65 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39334014222419",
+    "variant_sku": "M2AD-65-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-audi-rsq8-turbo-matador-red-metallic-para64?variant=39439491727443": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Audi RSQ8 Turbo -- Matador Red Metallic -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491727443",
+    "variant_sku": "PA-65176",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mercedes-amg-gt3-sportscar-championship-2019-tarmac-works?variant=41312593739859": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mercedes-AMG GT3 SportsCar Championship 2019 -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41312593739859",
+    "variant_sku": "T64-008-19WSC33",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-lancer-evo-9-wagon-12-ohlins-inno64?variant=39354663764051": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Lancer Evolution IX 9 Wagon -- #12 OHLINS -- INNO64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39354663764051",
+    "variant_sku": "IN64-EVO9W-OHL",
+    "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1988-ford-mustang-gt-m2-machines-detroit-muscle-release-52?variant=39334011469907": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1988 Ford Mustang GT -- M2 Machines Detroit Muscle Release 52 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39334011469907",
+    "variant_sku": "M2DM-52-6",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-audi-rsq8-turbo-blue-para64?variant=39439491661907": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Audi RSQ8 Turbo -- Blue -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39439491661907",
+    "variant_sku": "PA-65175",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-toyota-altezza-macau-guia-race-2003-nobuteru-taniguchi-tarmac-works?variant=39331260825683": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Toyota Altezza - #7 Macau Guia Race 2003 Nobuteru Taniguchi -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331260825683",
+    "variant_sku": "T64-019-03MGP07",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1960-chrysler-300f-m2-machines-detroit-muscle-release-52?variant=39334011338835": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1960 Chrysler 300F -- M2 Machines Detroit Muscle Release 52 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39334011338835",
+    "variant_sku": "M2DM-52-3",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-x5-g05-black-rhd-para64?variant=39350264496211": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW X5 G05 -- Black RHD -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39350264496211",
+    "variant_sku": "PA-65183",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1989-toyota-corolla-levin-ae92-spa-24-hours-tarmac-works?variant=39331224256595": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1989 Toyota Corolla Levin AE92 -- #34 SPA 24 Hours -- Tarmac Works Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331224256595",
+    "variant_sku": "T64-036-89SPA34",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1964-dodge-camper-van-m2-machines-auto-thentics-release-59-auto-shows?variant=39334010749011": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1964 Dodge Camper Van -- M2 Machines Auto-Thentics Release 59 \"Auto-Shows\" Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39334010749011",
+    "variant_sku": "M2AT-59-4",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bmw-x5-g05-ametrine-rhd-para64?variant=39350264463443": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BMW X5 G05 -- Ametrine RHD -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39350264463443",
+    "variant_sku": "PA-65184",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-oz-sparco-terra-white-comes-w-wheel-stand-stickers-tarmac-works-accessories?variant=39331182641235": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 OZ Sparco Terra White - Comes w/Wheel Stand & Stickers - Tarmac Works Acces Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331182641235",
+    "variant_sku": "T64W-003-WH",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1987-ford-mustang-gt-twin-turbo-m2-machines?variant=39334000820307": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1987 Ford Mustang GT -- Twin Turbo -- M2 Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39334000820307",
+    "variant_sku": "31500-HS07",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-galant-vr-4-19-lombard-rally-rac-1989-para64?variant=39350264397907": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Galant VR-4 -- #19 Lombard Rally RAC 1989 -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39350264397907",
+    "variant_sku": "PA-55104",
+    "vendor": "PARA64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-bbs-lm-gold-comes-w-wheel-stand-stickers-tarmac-works-accessories?variant=39331180347475": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 BBS LM Gold - Comes w/Wheel Stand & Stickers - Tarmac Works Accessories Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39331180347475",
+    "variant_sku": "T64W-001-CE",
+    "vendor": "Tarmac Works",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1979-chevrolet-scottsdale-square-body-fire-chief-truck-m2-machines?variant=40484501487699": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1976 Chevrolet Scottsdale Square Body -- Fire Chief Truck -- M2 Machines Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "40484501487699",
+    "variant_sku": "31500-HS06",
+    "vendor": "M2 Machines",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-mitsubishi-galant-vr-4-rally-el-corte-ingles-1995-ponce-9-para64?variant=39350264365139": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 Mitsubishi Galant VR-4 -- Rally El Corte Ingles 1995 Ponce #9 -- PARA64 Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "39350264365139",
+    "variant_sku": "PA-55103",
     "vendor": "PARA64",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"

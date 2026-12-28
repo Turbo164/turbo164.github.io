@@ -19411,7 +19411,7 @@
     "status": "official discovery only; exact variant verification pending"
   },
   "tarmacworks|JC64-008-RD": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
   },
@@ -20403,7 +20403,7 @@
     "status": "official discovery only; exact variant verification pending"
   },
   "tarmacworks|T64R-074-RE": {
-    "checked": "2026-12-21T07:08:50.709513+07:00",
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
   },
@@ -20630,6 +20630,16 @@
   },
   "tarmacworks|T64-041-CC": {
     "checked": "2026-12-28T06:27:38.681405+07:00",
+    "hits": [],
+    "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|T64W-005-CH": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "hits": [],
+    "status": "official discovery only; exact variant verification pending"
+  },
+  "tarmacworks|T64-008-JUICE": {
+    "checked": "2026-12-28T11:36:40.760291+07:00",
     "hits": [],
     "status": "official discovery only; exact variant verification pending"
   }
