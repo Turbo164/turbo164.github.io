@@ -4753,6 +4753,42 @@
       "photo": null
     },
     {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640291",
+      "name": "1:64 Nissan R32 Skyline GTR -- JTC 1992 BP #11 -- Pop Race PR640291",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r32-skyline-gtr-jtc-1992-bp-11-pop-race-pr640291?variant=68023842177107",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640201",
+      "name": "1:64 Porsche 911 by Singer -- SCCS Homage - Yellow/Silver -- Pop Race PR640201",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-911-by-singer-sccs-homage-yellow-silver-pop-race?variant=68023855546451",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "KHMG218",
+      "name": "1:64 Toyota AE86 Sprinter Trueno Kaido Street V2 -- White/Black -- Kaido House KHMG218",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-ae86-sprinter-trueno-kaido-street-v2-white-black-kaido-house-khmg218?variant=50529601683539",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -9261,6 +9297,16 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-carrera-rsr-3-0-guards-red-para64?variant=44041317580883"
+    },
+    {
+      "manufacturer": "Spark",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "64S027",
+      "variant_id": 45722991984723,
+      "title": "1:64 1974 Le Mans 24h -- #68 Porsche 911 Carrera RSR -- Spark",
+      "variant": "Default Title",
+      "vendor": "Spark Models",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1974-le-mans-24h-68-porsche-911-carrera-rsr-spark?variant=45722991984723"
     }
   ]
 }

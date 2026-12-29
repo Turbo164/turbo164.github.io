@@ -1,18 +1,18 @@
 {
-  "time": "2026-12-29T12:48:51.277817+07:00",
+  "time": "2026-12-29T21:29:28.864395+07:00",
   "pilot_only": false,
   "version": "8.0",
   "catalog_master_commit": "747a46539b95572697b5e29c6e956880b47aa68f",
   "catalog_master_count": 717,
   "official_exact_candidates": 59,
   "independent_exact_candidates": 0,
-  "new_leads": 0,
+  "new_leads": 7,
   "historical_master_present": false,
-  "cumulative_count": 12596,
+  "cumulative_count": 12603,
   "review_candidates": 6241,
-  "elapsed_research_seconds": 1277,
+  "elapsed_research_seconds": 1357,
   "catalog_count": 717,
-  "lead_count": 12596,
+  "lead_count": 12603,
   "sources": [
     [
       "https://www.modelcarshouston.com",
@@ -31,10 +31,10 @@
     [
       "V7 research replay",
       {
-        "live exact match for publication review": 10,
         "existing catalog SKU": 291,
-        "multi_or_random": 21,
         "source unavailable": 2,
+        "live exact match for publication review": 10,
+        "multi_or_random": 21,
         "pending live recheck": 16,
         "accessory": 2
       }
@@ -104,6 +104,11 @@
       238
     ],
     [
+      "Kaido House",
+      "archive links",
+      0
+    ],
+    [
       "Hot Wheels",
       "blocked",
       "adaptive skip: blocked source"
@@ -126,15 +131,82 @@
     [
       "wholesale",
       "new listing leads",
-      41,
-      0,
+      1,
+      7,
       "product links",
-      3
+      44
     ],
     [
       "wholesale",
-      "no parseable product links",
-      42
+      "new listing leads",
+      2,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      3,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      4,
+      0,
+      "product links",
+      46
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      5,
+      0,
+      "product links",
+      47
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      6,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      7,
+      0,
+      "product links",
+      41
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      8,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      9,
+      0,
+      "product links",
+      48
+    ],
+    [
+      "wholesale",
+      "new listing leads",
+      10,
+      0,
+      "product links",
+      45
     ],
     [
       "hobbysearch",
@@ -143,99 +215,71 @@
     ],
     [
       "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_ccguide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_guide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_ccguide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_guide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_guide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/l_guide.html",
-      0
-    ],
-    [
-      "Hot Wheels",
-      "historical archive index pages",
-      98
+      "historical archive blocked",
+      "<urlopen error [Errno 101] Network is unreachable>"
     ],
     [
       "V6.1",
       "wholesale product pages attempted",
-      0,
+      7,
       "exact listing details",
-      2044
+      2051
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
     ],
     [
       "V4.1",
       "new page inspections",
-      0,
+      11,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      66025,
+      66173,
       "exact scale/SKU matches",
-      765
+      774
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      3931
+      3945
     ],
     [
       "V4.5",
       "independent storefront searches",
-      1114,
+      1091,
       "wholesale SKU backlog",
-      1948,
+      1955,
       "new search records inspected",
-      1114
+      1091
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      396,
+      399,
       "excluded or duplicate",
-      378
+      379
     ],
     [
       "V5.0",
@@ -280,26 +324,26 @@
       "historical master available",
       false,
       "combined records",
-      12596,
+      12603,
       "cross-source candidates",
       0
     ]
   ],
   "v7_research_replay": {
-    "live exact match for publication review": 10,
     "existing catalog SKU": 291,
-    "multi_or_random": 21,
     "source unavailable": 2,
+    "live exact match for publication review": 10,
+    "multi_or_random": 21,
     "pending live recheck": 16,
     "accessory": 2
   },
   "publication": "no eligible additions",
-  "run_id": "52459239432",
+  "run_id": "52541524918",
   "run_attempt": "1",
   "commit": "747a46539b95572697b5e29c6e956880b47aa68f",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2026-12-29T06:10:08.952700+00:00"
+  "report_completed_at": "2026-12-29T14:52:06.907464+00:00"
 }
