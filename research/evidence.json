@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "checked": "2026-12-29T06:37:57.430579+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 53
+    "v43_attempts": 54
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "checked": "2026-12-29T06:37:57.430579+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 53
+    "v43_attempts": 54
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "checked": "2026-12-29T06:37:57.430579+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 53
+    "v43_attempts": 54
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-28T11:36:40.760291+07:00",
+    "checked": "2026-12-29T06:37:57.430579+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 53
+    "v43_attempts": 54
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -120455,6 +120455,32 @@
     "variant_id": "32287405604947",
     "variant_sku": "IN64-NSX2-ORG",
     "vendor": "INNO64",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-v8-interceptor-mad-max-last-of-the-interceptors-1973-ford-falcon-xb?variant=41236019576915": {
+    "checked": "2026-12-29T06:37:57.430579+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1973 Ford Falcon XB -- V8 Interceptor Mad Max -- Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "41236019576915",
+    "variant_sku": "GL44770-A",
+    "vendor": "Greenlight",
+    "sku_match": true,
+    "status": "retailer product evidence; independent manufacturer confirmation required"
+  },
+  "https://www.anthonysdiecasts.com.au/products/1-64-1969-ford-mustang-boss-302-102-jim-richards?variant=44651454267475": {
+    "checked": "2026-12-29T06:37:57.430579+07:00",
+    "method": "product-json-v43",
+    "product_title": "1:64 1969 Ford Mustang Boss 302 -- #102 Jim Richards -- DDA/Greenlight Default Title",
+    "product_scales": [
+      "64"
+    ],
+    "variant_id": "44651454267475",
+    "variant_sku": "DDA51236",
+    "vendor": "DDA Collectibles",
     "sku_match": true,
     "status": "retailer product evidence; independent manufacturer confirmation required"
   }
