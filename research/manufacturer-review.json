@@ -4681,6 +4681,78 @@
       "photo": null
     },
     {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640237",
+      "name": "1:64 RWB 997 -- \"Tiffany\" Blue -- Pop Race Porsche 911",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-rwb-997-tiffany-blue-pop-race-porsche-911?variant=43212336070739",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "MINI GT",
+      "productCode": "MGT00869",
+      "name": "1:64 Nissan Skyline GT-R R32 NISMO -- Grey w/Matsuda Figure  -- Mini GT MGT00869",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-skyline-gt-r-r32-nismo-grey-w-matsuda-figure-mini-gt-mgt00869?variant=43312506142803",
+      "vendor": "Mini GT",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640194",
+      "name": "1:64 Nissan R32 Skyline GTR -- 1990 Macau Winner #23 Castrol -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r32-skyline-gtr-1990-macau-winner-23-castrol-pop-race?variant=43212380242003",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-FK8-WHI",
+      "name": "1:64 Honda Civic Type-R (FK8) -- White -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-honda-civic-type-r-fk8-white-inno64?variant=43080623882323",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640235",
+      "name": "1:64 Toyota GR86 PANDEM -- Silver/Black -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-gr86-pandem-silver-black-pop-race?variant=43212199493715",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640192",
+      "name": "1:64 Porsche 991 (992) Stinger GTR Carbon Edition -- Redline -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-porsche-991-992-stinger-gtr-carbon-edition-redline-pop-race?variant=43161668649043",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -9159,6 +9231,36 @@
       "variant": "Default Title",
       "vendor": "PARA64",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-1976-porsche-911-carrera-rsr-3-0-4-coca-cola-para64?variant=46004210270291"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64G-074-OR",
+      "variant_id": 42984818933843,
+      "title": "1:64 Nissan Fairlady Z VeilSide FFZ400 -- Orange -- Tarmac Works",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-fairlady-z-veilside-ffz400-orange-tarmac-works?variant=42984818933843"
+    },
+    {
+      "manufacturer": "Tarmac Works",
+      "reason": "duplicate candidate SKU; inspect variants manually",
+      "sku": "T64G-F064-LH1",
+      "variant_id": 42865714036819,
+      "title": "1:64 2023 Lewis Hamilton - Hungarian GP Pole -- Mercedes W14 -- Tarmac Works F1",
+      "variant": "Default Title",
+      "vendor": "Tarmac Works",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-2023-lewis-hamilton-hungarian-gp-pole-mercedes-w14-tarmac-works-f1?variant=42865714036819"
+    },
+    {
+      "manufacturer": "Paragon Models",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "PA-55796",
+      "variant_id": 44041317580883,
+      "title": "1:64 1975 Porsche 911 Carrera RSR 3.0 -- Guards Red -- PARA64",
+      "variant": "Default Title",
+      "vendor": "PARA64",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-porsche-911-carrera-rsr-3-0-guards-red-para64?variant=44041317580883"
     }
   ]
 }
