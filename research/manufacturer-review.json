@@ -4897,6 +4897,54 @@
       "photo": null
     },
     {
+      "manufacturer": "Pop Race",
+      "productCode": "PRDC003",
+      "name": "1:64 Nissan R33 Skyline GTR -- Dark Chrome Series -- Pop Race PRDC003",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-r33-skyline-gtr-dark-chrome-series-pop-race-prdc003?variant=45270206546003",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640432",
+      "name": "1:64 Nissan S13 Silvia PANDEM -- Purple EVA RT TEST TYPE-01 -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-nissan-s13-silvia-pandem-purple-eva-rt-test-type-01-pop-race?variant=45270058729555",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "INNO64",
+      "productCode": "IN64-IAM25-THAILAND",
+      "name": "1:64 Mazda RX7 PANDEM - 2025 Thailand BOX SET EVENT EXCLUSIVE -- INNO64",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-mazda-rx7-pandem-2025-thailand-box-set-event-exclusive-inno64?variant=68413903175763",
+      "vendor": "INNO64",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
+      "manufacturer": "Pop Race",
+      "productCode": "PR640311",
+      "name": "1:64 Toyota Supra (A90) PANDEM -- EVA RT TEST TYPE-01 GOODRIDE -- Pop Race",
+      "variant": "Default Title",
+      "sourceUrl": "https://www.anthonysdiecasts.com.au/products/1-64-toyota-supra-a90-pandem-eva-rt-test-type-01-goodride-pop-race?variant=45270624960595",
+      "vendor": "Pop Race",
+      "releaseStatus": "unconfirmed",
+      "editionType": "unconfirmed",
+      "verification": "NEEDS VERIFICATION",
+      "photo": null
+    },
+    {
       "manufacturer": "Tarmac Works",
       "productCode": "T64G-088-BL",
       "name": "1/64 URAS Skyline ER34 Blue - Tarmac Works GLOBAL64",
@@ -9455,6 +9503,16 @@
       "variant": "Default Title",
       "vendor": "QubeCarz",
       "url": "https://www.anthonysdiecasts.com.au/products/1-64-series-1-full-set-of-6-qubecarz-x-mini-gt?variant=44009465413715"
+    },
+    {
+      "manufacturer": "Spark",
+      "reason": "manufacturer mismatch or missing vendor",
+      "sku": "64S025",
+      "variant_id": 44641442299987,
+      "title": "1:64 1975 Le Mans 24h -- #68 Porsche 911 Carrera RSR -- Spark 64S025",
+      "variant": "Default Title",
+      "vendor": "Spark Models",
+      "url": "https://www.anthonysdiecasts.com.au/products/1-64-1975-le-mans-24h-68-porsche-911-carrera-rsr-spark-64s025?variant=44641442299987"
     }
   ]
 }
