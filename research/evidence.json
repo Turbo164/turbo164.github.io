@@ -6613,9 +6613,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/werk83-1-64-bmw-320i-stw-1995-champion?variant=47029071249665": {
-    "checked": "2026-12-30T17:15:26.371344+07:00",
+    "checked": "2026-12-31T07:17:42.016615+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 56
+    "v43_attempts": 57
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-honda-prelude-2-2si-vtec-bb4-late-version-in-milano-red?variant=44663549493504": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10580,9 +10580,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-macau-guia-race-2004-15-winner?variant=44353353580801": {
-    "checked": "2026-12-30T17:15:26.371344+07:00",
+    "checked": "2026-12-31T07:17:42.016615+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 56
+    "v43_attempts": 57
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-black-mica-with-engine-display?variant=43704577622272": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10611,9 +10611,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-bmw-320i-fia-wtcc-guia-race-of-macau-2005-1?variant=44353350369537": {
-    "checked": "2026-12-30T17:15:26.371344+07:00",
+    "checked": "2026-12-31T07:17:42.016615+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 56
+    "v43_attempts": 57
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-gsr-evo-8-in-white-solid-with-engine-display?variant=43704576770304": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -10876,9 +10876,9 @@
     "status": "retailer product evidence; independent manufacturer confirmation required"
   },
   "https://www.tarmacworks.com/products/catch22-1-64-320i-e46-super-production-macau-guia-race-2003-1-winner?variant=44005828657409": {
-    "checked": "2026-12-30T17:15:26.371344+07:00",
+    "checked": "2026-12-31T07:17:42.016615+07:00",
     "error": "HTTP Error 404: Not Found",
-    "v43_attempts": 56
+    "v43_attempts": 57
   },
   "https://www.modelcarshouston.com/products/preorder-hobby-japan-1-64-mitsubishi-lancer-evolution-x-in-phantom-black-pearl?variant=43567825518848": {
     "checked": "2026-11-25T09:40:43.073304+07:00",
@@ -120516,6 +120516,46 @@
   },
   "https://www.diecastmodelswholesale.com/laren-720s-gt3x-blue-metallic-with-black-top-stripes-1-64-diecast-model-car-by-cm-model/": {
     "checked": "2026-12-29T21:29:28.864395+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/lbwk-liberty-walk-lb-silhouette-works-miura-gt-christmas-2026-special-edition-red-metallic-with-graphics-1-64-diecast-model-car-by-inno-models/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/mazda-rx7-fd3s-re-amemiya-rhd-right-hand-drive-red-with-yellow-star-graphics-vietnam-diecast-expo-2026-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/porsche-911-gt3-r-992-911-wang-zhongwei-patrick-pilet-absolute-racing-gt-world-challenge-asia-okayama-2025-1-64-diecast-model-car-by-almost-real/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1988-ford-f-350-mini-pumper-fire-truck-white-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/lamborghini-urus-performante-jean-michel-basquiat-white-with-graphics-1-64-diecast-model-car-by-trends-hobby/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/shelby-mustang-gt500-green-with-white-stripes-and-graphics-vietnam-diecast-expo-2026-1-64-diecast-model-car-by-pop-race/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/1990-ford-f-350-mini-pumper-fire-truck-heroico-cuerpo-de-bomberos-distrito-federal-mexico-red-with-white-top-and-stripes-hobby-exclusive-series-1-64-diecast-model-car-by-greenlight/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
+    "method": "product-json-v43",
+    "status": "manual review required: no exact Shopify variant identifier"
+  },
+  "https://www.diecastmodelswholesale.com/porsche-911-gt3-r-992-92-klaus-bachler-alex-malykhin-joel-sturm-manthey-purerxcing-24-hours-of-le-mans-2024-1-64-diecast-model-car-by-trends-hobby/": {
+    "checked": "2026-12-31T07:17:42.016615+07:00",
     "method": "product-json-v43",
     "status": "manual review required: no exact Shopify variant identifier"
   }
