@@ -1,5 +1,5 @@
 {
-  "time": "2027-01-02T14:28:01.990504+07:00",
+  "time": "2027-01-02T22:02:12.607815+07:00",
   "pilot_only": false,
   "version": "8.0",
   "catalog_master_commit": "747a46539b95572697b5e29c6e956880b47aa68f",
@@ -10,7 +10,7 @@
   "historical_master_present": false,
   "cumulative_count": 12612,
   "review_candidates": 6241,
-  "elapsed_research_seconds": 1290,
+  "elapsed_research_seconds": 1260,
   "catalog_count": 717,
   "lead_count": 12612,
   "sources": [
@@ -31,10 +31,10 @@
     [
       "V7 research replay",
       {
-        "live exact match for publication review": 10,
         "existing catalog SKU": 291,
-        "multi_or_random": 21,
         "source unavailable": 2,
+        "live exact match for publication review": 10,
+        "multi_or_random": 21,
         "pending live recheck": 16,
         "accessory": 2
       }
@@ -125,83 +125,8 @@
     ],
     [
       "wholesale",
-      "new listing leads",
-      31,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      32,
-      0,
-      "product links",
-      46
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      33,
-      0,
-      "product links",
-      37
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      34,
-      0,
-      "product links",
-      44
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      35,
-      0,
-      "product links",
-      38
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      36,
-      0,
-      "product links",
-      38
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      37,
-      0,
-      "product links",
-      39
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      38,
-      0,
-      "product links",
-      42
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      39,
-      0,
-      "product links",
-      47
-    ],
-    [
-      "wholesale",
-      "new listing leads",
-      40,
-      0,
-      "product links",
-      42
+      "no parseable product links",
+      41
     ],
     [
       "hobbysearch",
@@ -211,49 +136,49 @@
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/h_guide.html",
+      "https://southtexasdiecast.com/hwguide/l_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/hwcollectible_guide.html",
+      "https://southtexasdiecast.com/hwguide/l_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/m_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/i_guide.html",
+      "https://southtexasdiecast.com/hwguide/m_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/n_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/j_guide.html",
+      "https://southtexasdiecast.com/hwguide/n_guide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_ccguide.html",
+      "https://southtexasdiecast.com/hwguide/number_ccguide.html",
       0
     ],
     [
       "Hot Wheels",
       "historical archive leads",
-      "https://southtexasdiecast.com/hwguide/k_guide.html",
+      "https://southtexasdiecast.com/hwguide/number_guide.html",
       0
     ],
     [
@@ -264,43 +189,63 @@
     [
       "V6.1",
       "wholesale product pages attempted",
-      2,
+      0,
       "exact listing details",
       2059
     ],
     [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      "Tarmac Works",
+      "verification blocked",
+      "HTTP Error 404: Not Found"
+    ],
+    [
       "V4.1",
       "new page inspections",
-      0,
+      4,
       "pending accessible queue exhausted"
     ],
     [
       "V4.6",
       "product links inspected",
-      68371,
+      68397,
       "exact scale/SKU matches",
-      821
+      824
     ],
     [
       "V4.9",
       "cached product requests avoided",
       0,
       "unique cached endpoints",
-      4092
+      4101
     ],
     [
       "V4.5",
       "independent storefront searches",
-      961,
+      968,
       "wholesale SKU backlog",
       1963,
       "new search records inspected",
-      961
+      968
     ],
     [
       "V4.7",
       "manufacturer-matched review candidates",
-      438,
+      440,
       "excluded or duplicate",
       386
     ],
@@ -353,20 +298,20 @@
     ]
   ],
   "v7_research_replay": {
-    "live exact match for publication review": 10,
     "existing catalog SKU": 291,
-    "multi_or_random": 21,
     "source unavailable": 2,
+    "live exact match for publication review": 10,
+    "multi_or_random": 21,
     "pending live recheck": 16,
     "accessory": 2
   },
   "publication": "no eligible additions",
-  "run_id": "53266170599",
+  "run_id": "53314426098",
   "run_attempt": "1",
   "commit": "747a46539b95572697b5e29c6e956880b47aa68f",
   "published": 0,
   "eligible_verified": 0,
   "research_status": "completed",
   "publication_step_outcome": "success",
-  "report_completed_at": "2027-01-02T07:49:32.554490+00:00"
+  "report_completed_at": "2027-01-02T15:23:13.044294+00:00"
 }
